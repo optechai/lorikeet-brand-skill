@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lorikeet: slide deck</title>
+<meta name="brand-profile" content="report">
+<!-- Lorikeet 16:9 deck on the research-report system, 1600 x 900 like the social 16:9 set.
+     Edit only the JSON block below: one object per slide. "utm" (top level) sets the closing buttons' UTM source, medium and campaign. "source" (top level) is the small footer source line, shown
+     only on data slides (stat, duo, chart, findings, verbatims); a slide can override it or hide it with "source": false.
+     Patterns:
+       cover, brief, findings, section, duo, stat, chart, quote, verbatims, statement, implications, method, product, closing
+     Grounds: "spectrum" pages use the real hero-spectrum / cta-spectrum images (blurred 18px + 16% grain, all-white
+     logo); every other page is the dotted #FAFAFA ground with white cards and the colour logo. Never a CSS gradient.
+     Preview: open in a browser (?slide=N shows one slide). PNGs: python3 ../lib/render.py deck deck.html out/
+     PDF: python3 ../lib/render.py pdf deck.html deck.pdf --size slide. Custom-coded HTML only (no PowerPoint). -->
+<script type="application/json" id="deck">
+{
+ "utm": {"source": "lorikeet", "medium": "deck", "campaign": "ghosted-briefing"},
+ "source": "Source: Lorikeet, Ghosted (November 2026). Survey of 1,000 US adults, October 28, 2026.",
+ "title": "Ghosted research briefing",
+ "slides": [
+  {
+   "pattern": "cover",
+   "pill": "November 2026 Report",
+   "title": "Most customers give weeks of warning before they leave.",
+   "deck": "What Customers Do Before They Leave, and Why Brands Miss It",
+   "bubble": {
+    "label": "In their own words",
+    "text": "“had reached out to me immediately i made my complaint to the brand, instead they decided to reply my message weeks after”"
+   }
+  },
+  {
+   "pattern": "brief",
+   "eyebrow": "Introduction",
+   "title": "Idea in brief",
+   "panels": [
+    {
+     "label": "The problem",
+     "text": "Customers of banks, insurers and health providers take weeks to leave, and they leave signals along the way. Most providers find out when the cancellation arrives."
+    },
+    {
+     "label": "The evidence",
+     "text": "In a survey of 1,000 US adults who left a fintech, insurance or health provider, 72% took a week or longer to go. 79% did something their provider could see. 87% weren’t contacted before they decided."
+    },
+    {
+     "label": "The response",
+     "text": "Watch for the signals customers already give. Get in touch before they decide, lead with fixing the problem, and remember what they’ve already told you."
+    }
+   ]
+  },
+  {
+   "pattern": "findings",
+   "title": "Key findings",
+   "items": [
+    {
+     "number": "72%",
+     "ring": 72,
+     "text": "took a week or longer to leave. 40% took more than a month."
+    },
+    {
+     "number": "79%",
+     "ring": 79,
+     "text": "did something their provider could see before they left, like using it less, asking how to cancel or moving money out."
+    },
+    {
+     "number": "87%",
+     "ring": 87,
+     "text": "weren’t contacted before they decided to leave. 64% never heard from their provider at all."
+    },
+    {
+     "number": "76% vs 40%",
+     "bars": [
+      76,
+      40
+     ],
+     "text": "Among customers still weighing it up, 76% stayed when their provider got in touch and fixed a problem. 40% stayed when it tried to sell them something else."
+    },
+    {
+     "number": "84%",
+     "ring": 84,
+     "text": "named one thing that would have kept them. The top answer was “fixing my problem the first time” (19%)."
+    },
+    {
+     "number": "84%",
+     "ring": 84,
+     "text": "say companies only pay attention to them when they try to leave."
+    }
+   ]
+  },
+  {
+   "pattern": "section",
+   "eyebrow": "Finding 01",
+   "title": "Customers take weeks to leave",
+   "lede": "Few customers leave on impulse. 7% left the same day they first thought about it. Most spent weeks deciding: 31% took one to four weeks, 28% one to three months and 12% longer than that."
+  },
+  {
+   "pattern": "chart",
+   "eyebrow": "Finding 01",
+   "title": "Time from first thinking about leaving to leaving",
+   "rows": [
+    [
+     "Same day",
+     7
+    ],
+    [
+     "1 to 6 days",
+     19
+    ],
+    [
+     "1 to 4 weeks",
+     31,
+     true
+    ],
+    [
+     "1 to 3 months",
+     28,
+     true
+    ],
+    [
+     "More than 3 months",
+     12,
+     true
+    ],
+    [
+     "Not sure",
+     2,
+     "muted"
+    ]
+   ],
+   "base": "Base: all respondents (n=1,000)."
+  },
+  {
+   "pattern": "stat",
+   "number": "87%",
+   "text": "weren’t contacted before they decided to leave.",
+   "sub": "64% never heard from their provider at all."
+  },
+  {
+   "pattern": "duo",
+   "eyebrow": "Finding 04",
+   "title": "When providers do get in touch, what they say matters",
+   "items": [
+    {
+     "number": "76%",
+     "text": "Among customers still weighing it up, 76% stayed when their provider fixed a problem."
+    },
+    {
+     "number": "40%",
+     "text": "40% stayed when it tried to sell them something else."
+    }
+   ]
+  },
+  {
+   "pattern": "quote",
+   "eyebrow": "In their own words",
+   "quote": "“Not have to explain myself every single time”",
+   "cite": "A respondent, finishing the sentence “I would have stayed if they had just...”"
+  },
+  {
+   "pattern": "verbatims",
+   "eyebrow": "Verbatims",
+   "title": "In their own words",
+   "quotes": [
+    "“fixed the problem I was facing before i made a decision”",
+    "“notified me that I was eligible for a lower rate than what I was paying and initiated the discount.”",
+    "“Suggested some alternative coverages before I had shopped around.”",
+    "“contacted me earlier on before increasing my monthly subscription”",
+    "“Actively listened to me and didn’t waste my time making me repeat myself.”",
+    "“Offered me a better plan with a lower rate or customized to my situation in my life.”"
+   ]
+  },
+  {
+   "pattern": "statement",
+   "eyebrow": "Finding 06",
+   "text": "Customers feel they only get attention on the way out"
+  },
+  {
+   "pattern": "implications",
+   "eyebrow": "What it means",
+   "title": "What leaders should do now",
+   "items": [
+    {
+     "head": "Treat the weeks before a cancellation as the retention window.",
+     "text": "72% of customers took a week or longer to leave. That is time to act."
+    },
+    {
+     "head": "Watch the signals you already have.",
+     "text": "79% did something their provider could see. Usage drops, cancellation questions, money moving out and repeat contacts are all in your systems today."
+    },
+    {
+     "head": "Get in touch before they decide.",
+     "text": "87% heard nothing before they made up their mind. A message that arrives after the decision is too late for most."
+    },
+    {
+     "head": "Lead with the fix.",
+     "text": "Fixing a problem had the highest stay rate of any kind of contact. Trying to sell something else had the lowest."
+    },
+    {
+     "head": "Stop making customers repeat themselves.",
+     "text": "30% of customers who got in touch about a problem had to explain their situation again each time."
+    }
+   ]
+  },
+  {
+   "pattern": "method",
+   "eyebrow": "About the survey",
+   "title": "Methodology",
+   "rows": [
+    [
+     "Sample",
+     "1,000 US adults who chose to leave or not renew a fintech, insurance or health product in the last 12 months"
+    ],
+    [
+     "Panel",
+     "a national online research panel"
+    ],
+    [
+     "Survey",
+     "16 questions, run by Lorikeet, with no brand and no mention of AI. Health questions asked about the service, never about conditions or treatment."
+    ],
+    [
+     "Data collected",
+     "October 28, 2026"
+    ],
+    [
+     "Margin of error",
+     "about ±3.1 points for the full sample, wider for subgroups (bases shown)"
+    ],
+    [
+     "Note",
+     "people recalling a decision from up to a year ago tend to blame the company, and online panelists lean tech-savvy. Results are unweighted."
+    ]
+   ]
+  },
+  {
+   "pattern": "product",
+   "title": "FAQ bots talk. Lorikeet delivers.",
+   "body": "FAQ bots know the articles, not the answers. When things go sideways they stall, deflect, or vanish. Lorikeet follows your SOPs, taps into your systems, and handles your highest-stakes workflows, without the bluff.",
+   "image": "../../assets/product/lorikeet-product-guardrails.jpg",
+   "caption": "Guardrails in Lorikeet"
+  },
+  {
+   "pattern": "closing",
+   "title": "If customers are leaving quietly, we should talk.",
+   "text": "Read the full Ghosted report at lorikeetcx.ai/content/ghosted"
+  }
+ ]
+}
+</script>
+<script>/* brandkit params: ?fonts=fallback  ?fontdir=file:///local/licensed/fonts */
+(function(){var q=new URLSearchParams(location.search),d=document.documentElement,s=q.get('size');
+var P={'a4':'A4','a4-landscape':'A4 landscape'};
+if(s&&P[s]){d.dataset.size=s;var st=document.createElement('style');st.textContent='@page{size:'+P[s]+';margin:0}';document.head.appendChild(st);}
+if(q.get('fonts')==='fallback')d.classList.add('fallback-fonts');if(q.get('probe')==='1')d.classList.add('probe');
+var f=q.get('fontdir');if(f){var t=document.createElement('style');t.textContent="@font-face{font-family:'PP Cirka';src:url('"+f+"/PPCirka-Regular.woff2')}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Regular.woff2');font-weight:400}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Medium.woff2');font-weight:500}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Bold.woff2');font-weight:700}";document.head.appendChild(t);}})();</script>
+<style>
+:root{--serif:'PP Cirka','LK Lining Figures',Georgia,'Times New Roman',serif;--sans:'ABC Ginto','ABC Ginto Normal','Helvetica Neue',Helvetica,Arial,sans-serif;
+  --blue:#4348DC;--blue-100:#CDCEF3;--blue-50:#E9E9F8;--blue-25:#F4F4FC;--pink:#E04BD6;
+  --ink:#1A1A1A;--ink-muted:#4D4D4D;--ink-soft:#808080;--panel:#F2F2F2;--shadow:0 4px 40px rgba(0,0,0,.07)}
+/* Georgia has old-style figures; the fallback takes digits from Times New Roman (lining) so numbers sit level */
+@font-face{font-family:'LK Lining Figures';src:local('Times New Roman'),local('TimesNewRomanPSMT'),local('Times');unicode-range:U+0030-0039}
+html.fallback-fonts{--serif:'LK Lining Figures',Georgia,'Times New Roman',serif;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif}
+@page{size:1600px 900px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#FAFAFA;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+.s{width:1600px;height:900px;position:relative;overflow:hidden;break-after:page;background-color:#FAFAFA;
+  background-image:radial-gradient(#DCDCDC 1.11px,transparent 1.33px);background-size:26.67px 26.67px}
+.s:last-child{break-after:auto}
+html.one .s:not(.on){display:none}
+.logo{position:absolute;left:64px;top:56px;height:38px;z-index:3}
+.f{position:absolute;left:64px;right:64px;top:132px;bottom:64px;z-index:2}
+/* spectrum ground: the real spectrum image pre-blurred 18px with 16% grain baked in (templates/lib/grounds.py), so the grain survives PDF export */
+.sp{background:#FAFAFA}
+.sp .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.img1{background-image:url(../../assets/grounds/lorikeet-slide-spectrum.jpg)}
+.img2{background-image:url(../../assets/grounds/lorikeet-slide-spectrum-cta.jpg)}
+.spectrum{background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) center/cover}
+.spectrum2{background:url(../../assets/grounds/lorikeet-spectrum-cta.jpg) center/cover}
+h1,h2,h3,.n,blockquote,.q{font-family:var(--serif);font-weight:400;word-spacing:.09em;font-variant-numeric:lining-nums}
+.pill{display:inline-flex;align-items:center;background:#FFFFFF;color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue-100);border-radius:999px;padding:11px 22px;font-size:19px;font-weight:500;line-height:1}
+.head h2{margin-top:22px;font-size:60px;line-height:1.06;letter-spacing:-.015em;max-width:1472px}
+.card{background:#FFFFFF;border-radius:20px;box-shadow:var(--shadow)}
+.col{display:flex;flex-direction:column}
+h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
+/* cover */
+.cover .f{display:grid;grid-template-rows:auto 1fr auto;color:#FFFFFF}
+.cover .pill{justify-self:start;box-shadow:none}
+.cover h1{align-self:end;font-size:104px;line-height:.95;letter-spacing:-.035em;max-width:1180px}
+.cover .deck{margin-top:22px;font-family:var(--serif);font-size:36px;line-height:1.2;letter-spacing:-.01em;opacity:.92}
+.cover .bot{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:end}
+.bub{border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:22px;line-height:1.4;background:rgba(255,255,255,.18);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);color:#FFFFFF}
+.bub small{display:block;font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;margin-bottom:6px;opacity:.85}
+/* brief */
+.brief{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;flex:1}
+.brief div{background:var(--panel);border-radius:20px;padding:44px 44px}
+.brief b{display:block;font-size:22px;font-weight:600;color:var(--blue)}
+.brief p{margin-top:20px;font-size:30px;line-height:1.42;color:var(--ink-muted)}
+/* findings grid on spectrum */
+.kf{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:18px;height:100%}
+.fd{position:relative;background:rgba(255,255,255,.9);border-radius:22px;padding:32px 34px;display:flex;flex-direction:column;justify-content:space-between}
+.fd .n{font-size:60px;line-height:1;color:var(--blue);letter-spacing:-.02em;padding-right:84px;white-space:nowrap}
+.fd p{font-size:23px;line-height:1.4;color:var(--ink-muted)}
+.glyph{position:absolute;top:28px;right:28px;width:64px;height:64px;overflow:visible}
+.g-track{fill:none;stroke:#E2E2EA;stroke-width:7}
+.g-arc{fill:none;stroke:var(--pink);stroke-width:7;stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
+.g-bar{fill:var(--pink)}.g-bar.dim{fill:var(--blue-100)}.g-base{stroke:#D6D6DE;stroke-width:1}
+/* section opener and statement: centred chapter */
+.chap .f{top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.chap h2{margin-top:30px;font-size:92px;line-height:1.02;letter-spacing:-.015em;max-width:1200px}
+.chap p{margin-top:32px;font-size:28px;line-height:1.5;color:var(--ink-muted);max-width:1000px}
+.stmt h2{font-size:104px;max-width:1300px}
+/* stat: one number and one sentence together, in the middle of a white card on the spectrum */
+.stat .c{position:absolute;inset:0;background:#FFFFFF;border-radius:32px;padding:64px;display:flex;align-items:center;gap:64px}
+.stat .n{font-size:300px;line-height:.95;color:var(--blue);letter-spacing:-.01em;flex:none}
+.stat .t{font-size:52px;line-height:1.2}
+.stat .k{margin-top:24px;font-size:34px;line-height:1.3;color:var(--ink-muted)}
+/* hero duo */
+/* hero duo: two white figure cards on a spectrum block (white text on the spectrum measured 2.0 to 3.1:1, below WCAG) */
+.duo{margin-top:44px;border-radius:22px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:16px;flex:1}
+.duo>div{background:#FFFFFF;border-radius:16px;padding:40px 48px;display:flex;flex-direction:column;justify-content:flex-end}
+/* contrast probe (render.py): hide white text on image grounds so the pixels behind it can be measured */
+html.probe .duo *,html.probe .srcl{color:transparent!important}
+html.probe .btn{visibility:hidden}
+.duo b{display:block;font-family:var(--serif);font-weight:400;font-size:170px;line-height:.85;letter-spacing:-.03em;color:var(--blue)}
+.duo p{margin-top:22px;font-size:24px;line-height:1.4;max-width:560px;color:var(--ink)}
+/* chart: report web bars, value | track | label */
+.chartcard{margin-top:36px;padding:44px 52px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.hb{display:grid;grid-template-columns:96px minmax(0,1fr) 330px;gap:28px;align-items:center;padding:11px 0}
+.hb-n{font-family:var(--serif);font-size:42px;color:var(--blue);line-height:1}
+.hb-t{height:20px;border-radius:999px;background:#F0F0F4;overflow:hidden}
+.hb-t i{display:block;height:100%;border-radius:999px;background:var(--blue-100)}
+.hb-t i.g{background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) left center/1200px}
+.hb-t i.m{background:#C9C9D3}
+.hb-l{font-size:24px;color:var(--ink-muted);line-height:1.3}
+.base{margin-top:18px;font-size:17px;color:var(--ink-soft)}
+/* quote: spectrum pull-quote block */
+.pq{margin-top:44px;flex:1;border-radius:22px;padding:64px 80px;color:#FFFFFF;display:flex;flex-direction:column;justify-content:center;gap:44px}
+.pq blockquote{font-size:92px;line-height:1.06;letter-spacing:-.015em;max-width:1250px}
+.pq cite{font-style:normal;font-size:24px;line-height:1.4}
+/* verbatims */
+.vq{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:18px;flex:1}
+.vq .q{background:#FFFFFF;box-shadow:inset 0 0 0 1px #EFEFF3;border-radius:20px;padding:34px 38px;font-size:32px;line-height:1.22}
+/* implications */
+.imp{margin-top:34px;padding:14px 48px;flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.ir{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:9px 0}
+.ir .no{font-family:var(--serif);font-size:34px;color:var(--pink);line-height:1}
+.ir h3{font-size:30px;line-height:1.2;letter-spacing:-.01em}
+.ir p{margin-top:6px;font-size:21px;line-height:1.45;color:var(--ink-muted)}
+/* methodology */
+.meth{margin-top:36px;padding:44px 52px;flex:1;align-content:space-evenly;display:grid;grid-template-columns:1fr 1fr;gap:26px 56px}
+.meth div{font-size:23px;line-height:1.5;color:var(--ink-muted)}
+.meth b{display:block;font-weight:500;color:var(--ink);margin-bottom:4px}
+/* product: skill-card layout, real product still only */
+.sk{position:absolute;inset:0;background:#F5F5F7;border-radius:28px;padding:12px;display:grid;grid-template-columns:1fr 680px;gap:12px}
+.sk .copy{padding:64px 56px;display:flex;flex-direction:column;justify-content:center}
+.sk h2{font-size:76px;line-height:1.05;letter-spacing:-.015em}
+.sk p{margin-top:32px;font-size:28px;line-height:1.55;color:#555555}
+.sk .cap{margin-top:32px;font-size:20px;color:var(--ink-soft)}
+.sk img{width:680px;height:680px;border-radius:22px;display:block;object-fit:cover}
+/* closing CTA on spectrum2 */
+.close .f{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#FFFFFF}
+.close h2{font-size:96px;line-height:1.02;letter-spacing:-.015em;max-width:1200px}
+.close p{margin-top:30px;font-size:26px;line-height:1.5;max-width:900px}
+.btns{margin-top:48px;display:flex;gap:16px;justify-content:center}
+.btn{display:inline-flex;align-items:center;height:68px;padding:0 36px;border-radius:999px;font-size:24px;font-weight:500;text-decoration:none}
+.btn.p{background:#FFFFFF;color:#1A1A1A}
+/* source line: only on data slides (stat, duo, chart, findings, verbatims); set "source" once for the deck, override or hide ("source": false) per slide */
+.srcl{position:absolute;left:64px;right:64px;bottom:24px;z-index:3;font-size:16px;line-height:1.3;color:#555555}
+.sp .srcl{color:#1A1A1A}
+.btn.g{background:rgba(255,255,255,.16);color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+</style>
+</head>
+<body>
+<main id="slides"></main>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('deck').textContent),M=document.getElementById('slides');
+var sq=function(t){return t.replace(/(\w)'(\w)/g,'$1\u2019$2').replace(/(^|[\s(\[])'/g,'$1\u2018').replace(/'/g,'\u2019').replace(/(^|[\s(\[])"/g,'$1\u201c').replace(/"/g,'\u201d')};
+var e=function(s){return sq(String(s)).replace(/&/g,'&amp;').replace(/</g,'&lt;')};
+var LOGO='<img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">',LOGOW='<img class="logo" src="../../assets/logos/lorikeet-logo-white.svg" alt="Lorikeet">';
+var sp=function(cls,img,inner){return '<section class="s sp '+cls+'"><div class="bg '+img+'"></div>'+LOGOW+inner+'</section>'};
+var dot=function(cls,inner){return '<section class="s '+cls+'">'+LOGO+'<div class="f col">'+inner+'</div></section>'};
+var head=function(s){return '<div class="head">'+(s.eyebrow?'<span class="pill">'+e(s.eyebrow)+'</span>':'')+(s.title?'<h2>'+e(s.title)+'</h2>':'')+'</div>'};
+var ring=function(v){return '<svg class="glyph" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="g-arc" stroke-dasharray="'+(v*1.3823).toFixed(1)+' 200"/></svg>'};
+var bars=function(a){var h=function(v){return (v/Math.max(a[0],a[1])*40.4).toFixed(1)};return '<svg class="glyph" viewBox="0 0 56 56" aria-hidden="true"><rect x="12" y="'+(52-h(a[0]))+'" width="12" height="'+h(a[0])+'" class="g-bar"/><rect x="32" y="'+(52-h(a[1]))+'" width="12" height="'+h(a[1])+'" class="g-bar dim"/><line x1="6" y1="52.5" x2="50" y2="52.5" class="g-base"/></svg>'};
+var link=function(url,content){var u=D.utm||{};return url+'?utm_source='+encodeURIComponent(u.source||'lorikeet')+'&amp;utm_medium='+encodeURIComponent(u.medium||'deck')+'&amp;utm_campaign='+encodeURIComponent(u.campaign||'lorikeet-deck')+'&amp;utm_content='+content};
+var R={
+ cover:function(s){return sp('cover','img1','<div class="f"><span class="pill">'+e(s.pill)+'</span><div></div><div class="bot"><div><h1>'+e(s.title)+'</h1><div class="deck">'+e(s.deck)+'</div></div>'+(s.bubble?'<div class="bub"><small>'+e(s.bubble.label)+'</small>'+e(s.bubble.text)+'</div>':'<div></div>')+'</div></div>')},
+ brief:function(s){return dot('',head(s)+'<div class="brief">'+s.panels.map(function(p){return '<div><b>'+e(p.label)+'</b><p>'+e(p.text)+'</p></div>'}).join('')+'</div>')},
+ findings:function(s){return sp('','img1','<div class="f"><div class="kf">'+s.items.map(function(x){return '<div class="fd">'+(x.bars?bars(x.bars):ring(x.ring))+'<div class="n">'+e(x.number)+'</div><p>'+e(x.text)+'</p></div>'}).join('')+'</div></div>')},
+ section:function(s){return dot('chap','<span class="pill">'+e(s.eyebrow)+'</span><h2>'+e(s.title)+'</h2>'+(s.lede?'<p>'+e(s.lede)+'</p>':''))},
+ statement:function(s){return dot('chap stmt',(s.eyebrow?'<span class="pill">'+e(s.eyebrow)+'</span>':'')+'<h2>'+e(s.text)+'</h2>')},
+ stat:function(s){return sp('stat','img1','<div class="f"><div class="c"><div class="n">'+e(s.number)+'</div><div><div class="t">'+e(s.text)+'</div>'+(s.sub?'<div class="k">'+e(s.sub)+'</div>':'')+'</div></div></div>')},
+ duo:function(s){return dot('',head(s)+'<div class="duo spectrum">'+s.items.map(function(x){return '<div><b>'+e(x.number)+'</b><p>'+e(x.text)+'</p></div>'}).join('')+'</div>')},
+ chart:function(s){var mx=Math.max.apply(null,s.rows.map(function(r){return r[1]}))*1.1;
+  return dot('',head(s)+'<div class="card chartcard">'+s.rows.map(function(r){var c=r[2]===true?'g':r[2]==='muted'?'m':'';return '<div class="hb"><div class="hb-n">'+r[1]+(s.unit||'%')+'</div><div class="hb-t"><i class="'+c+'" style="width:'+(r[1]/mx*100).toFixed(1)+'%"></i></div><div class="hb-l">'+e(r[0])+'</div></div>'}).join('')+(s.base?'<div class="base">'+e(s.base)+'</div>':'')+'</div>')},
+ quote:function(s){return dot('',head(s)+'<div class="pq spectrum2"><blockquote>'+e(s.quote)+'</blockquote><cite>'+e(s.cite||'')+'</cite></div>')},
+ verbatims:function(s){return dot('',head(s)+'<div class="vq">'+s.quotes.map(function(q){return '<div class="q">'+e(q)+'</div>'}).join('')+'</div>')},
+ implications:function(s){return dot('',head(s)+'<div class="card imp">'+s.items.map(function(x,i){return '<div class="ir"><div class="no">0'+(i+1)+'</div><div><h3>'+e(x.head)+'</h3><p>'+e(x.text)+'</p></div></div>'}).join('')+'</div>')},
+ method:function(s){return dot('',head(s)+'<div class="card meth">'+s.rows.map(function(r){return '<div><b>'+e(r[0])+'</b>'+e(r[1])+'</div>'}).join('')+'</div>')},
+ product:function(s){return dot('','<div class="sk"><div class="copy"><h2>'+e(s.title)+'</h2><p>'+e(s.body)+'</p><div class="cap">'+e(s.caption||'')+'</div></div><img src="'+e(s.image)+'" alt="'+e(s.caption||'Lorikeet product UI')+'"></div>')},
+ closing:function(s){return sp('close','img2','<div class="f"><h2>'+e(s.title)+'</h2>'+(s.text?'<p>'+e(s.text)+'</p>':'')+'<div class="btns"><a class="btn p" href="'+link('https://www.lorikeetcx.ai/get-a-demo','get-a-demo')+'">Get a demo</a><a class="btn g" href="'+link('https://app.lorikeetcx.ai/sign-up','start-free-trial')+'">Start free trial</a></div></div>')}
+};
+var DATA={stat:1,duo:1,chart:1,findings:1,verbatims:1};
+
+M.innerHTML=D.slides.map(function(s){if(!R[s.pattern])throw new Error('unknown pattern '+s.pattern);var h=R[s.pattern](s),src=s.source===undefined?D.source:s.source;
+ if(DATA[s.pattern]&&src)h=h.replace(/<\/section>$/,'<div class="srcl">'+e(src)+'</div></section>');return h}).join('');
+var n=parseInt(new URLSearchParams(location.search).get('slide')||'0',10);
+if(n){document.documentElement.classList.add('one');var el=M.children[n-1];if(el)el.classList.add('on');}
+})();
+</script>
+<script>/* brandkit layout guard: flags content that runs past its slide frame or into a page footer; render.py prints it */
+addEventListener('load',function(){setTimeout(function(){var bad=[];
+document.querySelectorAll('.s .f, .page').forEach(function(box,i){var pg=box.classList.contains('page'),b=box.getBoundingClientRect();
+var lim=function(el){if(!pg)return b.bottom+2;var c=el.parentElement.closest('.pnl')||box,f=c.querySelector('.foot');return f?f.getBoundingClientRect().top-4:c.getBoundingClientRect().bottom-24};
+var hit=[].find.call(box.querySelectorAll('*'),function(el){if(el.closest('.foot,.pn')||el.querySelector('.foot')||el.classList.contains('pnl'))return false;var cs=getComputedStyle(el);if(cs.position==='absolute'||cs.position==='fixed'||cs.display==='none')return false;var e=el.getBoundingClientRect();return e.height>0&&(e.bottom>lim(el)||e.right>b.right+2)});
+if(hit)bad.push((pg?'page ':'slide ')+(i+1)+' ('+String(hit.className||hit.tagName).slice(0,24)+')')});
+var tb=[];document.querySelectorAll('.s').forEach(function(s,i){var sb=s.getBoundingClientRect();s.querySelectorAll('.duo b,.duo p,.sp .srcl').forEach(function(el){var fs=parseFloat(getComputedStyle(el).fontSize),r=document.createRange();r.selectNodeContents(el);[].forEach.call(r.getClientRects(),function(c){if(c.width>2&&c.height>2)tb.push([i+1,String(el.className||el.tagName.toLowerCase()).slice(0,20)+(el.closest('.duo')?' (duo)':''),Math.round(c.left-sb.left),Math.round(c.top-sb.top),Math.round(c.width),Math.round(c.height),fs,getComputedStyle(el).color])})})});
+document.documentElement.setAttribute('data-textboxes',JSON.stringify(tb));document.documentElement.setAttribute('data-overflow',bad.join(', ')||'none')},400)});
+</script>
+</body>
+</html>

@@ -1,0 +1,1291 @@
+{
+ "name": "Lorikeet brand assets",
+ "version": "0.1.0",
+ "updated": "2026-11-26",
+ "brand_md": "https://www.lorikeetcx.ai/brand.md",
+ "fonts": "Font files are not distributed. See brand.md section 6 (Typography) for the fallback stacks and the employee Drive folder.",
+ "hosted_note": "Every file is hosted. framerusercontent.com URLs serve the file under a content-hash name: save it under its `file` name.",
+ "assets": [
+  {
+   "id": "logo-primary",
+   "kind": "logo",
+   "use": "Primary logo on white and light grounds",
+   "licence": "Lorikeet trademark. Use unaltered to refer to Lorikeet, its product or its customers' use of it. Don't modify, recolour or combine with other marks.",
+   "files": [
+    {
+     "file": "lorikeet-logo-primary.svg",
+     "url": "https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg",
+     "format": "svg",
+     "px": [
+      910,
+      190
+     ],
+     "bytes": 3207,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-logo-primary@4x.png",
+     "url": "https://framerusercontent.com/assets/EZZprdKKIgMrCE35gHbbD4AdY.png",
+     "format": "png",
+     "px": [
+      3640,
+      760
+     ],
+     "bytes": 47397,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-logo-primary@4x.jpg",
+     "url": "https://framerusercontent.com/assets/ZKDtOmjdrwizMU09kFvt5Qz8JA.jpg",
+     "format": "jpg",
+     "px": [
+      4400,
+      1520
+     ],
+     "bytes": 230098,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/Er7AzLVNXfHBhULIFjzUPCeKg.ps",
+     "format": "eps",
+     "px": null,
+     "hosted": true,
+     "note": "EPS (served with a .ps extension)"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/iO9HQvXV6aILjOGxo0dFvMkXRUY.png",
+     "format": "png",
+     "px": null,
+     "hosted": true,
+     "note": "Email logo: PNG 910x190, shown at 182x38 in email headers (the email template uses it)"
+    }
+   ]
+  },
+  {
+   "id": "logo-white",
+   "kind": "logo",
+   "use": "Single colour (white) logo on gradients, photos and dark grounds",
+   "licence": "Lorikeet trademark. Use unaltered to refer to Lorikeet, its product or its customers' use of it. Don't modify, recolour or combine with other marks.",
+   "files": [
+    {
+     "file": "lorikeet-logo-white.svg",
+     "url": "https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg",
+     "format": "svg",
+     "px": [
+      910,
+      190
+     ],
+     "bytes": 3072,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-logo-white@4x.png",
+     "url": "https://framerusercontent.com/assets/CzJviQBJxBcSRQMc6o3jpsaesg.png",
+     "format": "png",
+     "px": [
+      3640,
+      760
+     ],
+     "bytes": 41364,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-logo-white@4x.jpg",
+     "url": "https://framerusercontent.com/assets/K1S7C70o9sALHlo3y27ivV6qGA.jpg",
+     "format": "jpg",
+     "px": [
+      4400,
+      1520
+     ],
+     "bytes": 224328,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/xqjKjfSCP0DO5eE56hG02x4nW0.ps",
+     "format": "eps",
+     "px": null,
+     "hosted": true,
+     "note": "EPS (served with a .ps extension)"
+    }
+   ]
+  },
+  {
+   "id": "icon-color",
+   "kind": "logo",
+   "use": "Colour mark alone, on white and light grounds",
+   "licence": "Lorikeet trademark. Use unaltered to refer to Lorikeet, its product or its customers' use of it. Don't modify, recolour or combine with other marks.",
+   "files": [
+    {
+     "file": "lorikeet-icon-color.svg",
+     "url": "https://framerusercontent.com/assets/AOJF2bJYJrPUfY1KY8HZvgE9M.svg",
+     "format": "svg",
+     "px": [
+      184,
+      234
+     ],
+     "bytes": 587,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-icon-color@4x.png",
+     "url": "https://framerusercontent.com/assets/ynBAX9Lt3Pon8ewq45PGzUbijE.png",
+     "format": "png",
+     "px": [
+      736,
+      936
+     ],
+     "bytes": 14485,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-icon-color@4x.jpg",
+     "url": "https://framerusercontent.com/assets/mFwJaacIxm22JXVojBMI3kxH4.jpg",
+     "format": "jpg",
+     "px": [
+      1104,
+      1304
+     ],
+     "bytes": 69468,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/5FEE24zkExk5uQCKXN7oiXnYIA.ps",
+     "format": "eps",
+     "px": null,
+     "hosted": true,
+     "note": "EPS"
+    }
+   ]
+  },
+  {
+   "id": "icon-white",
+   "kind": "logo",
+   "use": "White mark alone, on gradients, photos and dark grounds",
+   "licence": "Lorikeet trademark. Use unaltered to refer to Lorikeet, its product or its customers' use of it. Don't modify, recolour or combine with other marks.",
+   "files": [
+    {
+     "file": "lorikeet-icon-white.svg",
+     "url": "https://framerusercontent.com/assets/aRTQazM0XKDpAvd4zvyheM4QJi0.svg",
+     "format": "svg",
+     "px": [
+      185,
+      234
+     ],
+     "bytes": 504,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-icon-white@4x.png",
+     "url": "https://framerusercontent.com/assets/VCcjGwcP8f4FbQkRZZLGz6YEb6c.png",
+     "format": "png",
+     "px": [
+      740,
+      936
+     ],
+     "bytes": 14013,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-icon-white@4x.jpg",
+     "url": "https://framerusercontent.com/assets/uPuSzS4vXvuEnhvWotTwk0Fpf6I.jpg",
+     "format": "jpg",
+     "px": [
+      1110,
+      1306
+     ],
+     "bytes": 61542,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/xNexCsWoDUb6FyaShGzRLdWxuzA.ps",
+     "format": "eps",
+     "px": null,
+     "hosted": true,
+     "note": "EPS"
+    }
+   ]
+  },
+  {
+   "id": "app-icon-color",
+   "kind": "logo",
+   "use": "App icon, colour mark on a white tile (avatars, directories)",
+   "licence": "Lorikeet trademark. Use unaltered to refer to Lorikeet, its product or its customers' use of it. Don't modify, recolour or combine with other marks.",
+   "files": [
+    {
+     "file": "lorikeet-app-icon-color.svg",
+     "url": "https://framerusercontent.com/assets/7GaQ4bBlGljsIMeYGQU0s5NZ88.svg",
+     "format": "svg",
+     "px": [
+      436,
+      435
+     ],
+     "bytes": 1480,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-app-icon-color@4x.png",
+     "url": "https://framerusercontent.com/assets/mbj1R2cyVHI16A4w6OMdHkkxGH8.png",
+     "format": "png",
+     "px": [
+      1744,
+      1740
+     ],
+     "bytes": 66259,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-app-icon-color@4x.jpg",
+     "url": "https://framerusercontent.com/assets/6MFnkQIwZSl1fIh2Um1bIZ8E8.jpg",
+     "format": "jpg",
+     "px": [
+      1744,
+      1740
+     ],
+     "bytes": 117208,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/0RvpWO0nwNk1tQMD7tkGkPV4vY.ps",
+     "format": "eps",
+     "px": null,
+     "hosted": true,
+     "note": "EPS"
+    }
+   ]
+  },
+  {
+   "id": "app-icon-black",
+   "kind": "logo",
+   "use": "App icon, white mark on an ink tile",
+   "licence": "Lorikeet trademark. Use unaltered to refer to Lorikeet, its product or its customers' use of it. Don't modify, recolour or combine with other marks.",
+   "files": [
+    {
+     "file": "lorikeet-app-icon-black.svg",
+     "url": "https://framerusercontent.com/assets/2Uwmlw5ntU3wLAvOUWmAYzzRo.svg",
+     "format": "svg",
+     "px": [
+      436,
+      435
+     ],
+     "bytes": 1397,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-app-icon-black@4x.png",
+     "url": "https://framerusercontent.com/assets/ySvaSE4hDtalC4Jkbrass9AUrk.png",
+     "format": "png",
+     "px": [
+      1744,
+      1740
+     ],
+     "bytes": 63142,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-app-icon-black@4x.jpg",
+     "url": "https://framerusercontent.com/assets/WlNyORFmSBDLtZwxZbUUoJOZNU.jpg",
+     "format": "jpg",
+     "px": [
+      1744,
+      1740
+     ],
+     "bytes": 109217,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/1dmhxvBUmwVV0lJDnFQoA3L7ok.ps",
+     "format": "eps",
+     "px": null,
+     "hosted": true,
+     "note": "EPS"
+    }
+   ]
+  },
+  {
+   "id": "ground-spectrum-hero",
+   "kind": "gradient",
+   "use": "The report spectrum (hero-spectrum.jpg, yellow to orange to pink to violet): covers, key-finding grounds, hero figure blocks, callouts, pull quotes, top-answer bar fills. Use this exact file; its grain is part of the look.",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-spectrum-hero.jpg",
+     "url": "https://framerusercontent.com/assets/9kM305OD4W71w6UScILJ0wXkc.jpg",
+     "format": "jpg",
+     "px": [
+      1408,
+      432
+     ],
+     "bytes": 176558,
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-spectrum-cta",
+   "kind": "gradient",
+   "use": "The report CTA spectrum (cta-spectrum.jpg, warm: orange, coral, pink, magenta): closing and CTA blocks. Use this exact file.",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-spectrum-cta.jpg",
+     "url": "https://framerusercontent.com/assets/x9RiTrdjCaMpJO4bfXXsPxs39q4.jpg",
+     "format": "jpg",
+     "px": [
+      704,
+      640
+     ],
+     "bytes": 137925,
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-spectrum",
+   "kind": "gradient",
+   "use": "Report spectrum at 2x (press kit copy, smoother): large backgrounds where the 1408px original is too small",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-report-hero.jpg",
+     "url": "https://framerusercontent.com/assets/J7EpgPMbHNOXaNcvhREdA32RHdU.jpg",
+     "format": "jpg",
+     "px": [
+      2816,
+      864
+     ],
+     "bytes": 609486,
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-warm",
+   "kind": "gradient",
+   "use": "Report warm at 2x (press kit copy)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-report-warm.jpg",
+     "url": "https://framerusercontent.com/assets/z6dVSa7wQSa7rdsGhzJsXPErGZg.jpg",
+     "format": "jpg",
+     "px": [
+      1408,
+      1280
+     ],
+     "bytes": 469410,
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-violet",
+   "kind": "gradient",
+   "use": "Product ground (AI agents)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-violet.jpg",
+     "url": "https://framerusercontent.com/assets/P9dSQvN5blKsDIdCdDdRxUpGZk.jpg",
+     "format": "jpg",
+     "px": [
+      2520,
+      2520
+     ],
+     "bytes": 1218777,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/cIrfRTbYKTQkZCilmc7ZsoOY0M.webp?width=1260&height=1260",
+     "format": "webp",
+     "px": [
+      1260,
+      1260
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-sunset",
+   "kind": "gradient",
+   "use": "Product ground (How it works)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-sunset.jpg",
+     "url": "https://framerusercontent.com/assets/v8qfzUozJSxBCR1Zqxznj4tq8.jpg",
+     "format": "jpg",
+     "px": [
+      2520,
+      2520
+     ],
+     "bytes": 1211860,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/NTOzRJBHk0b1NvDcYuJJE2jkSFE.webp?width=1260&height=1260",
+     "format": "webp",
+     "px": [
+      1260,
+      1260
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-prism",
+   "kind": "gradient",
+   "use": "Product ground (Outbound, industry tiles)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-prism.jpg",
+     "url": "https://framerusercontent.com/assets/0nnEPeyKktbzvdWY1LKB8HyKCE.jpg",
+     "format": "jpg",
+     "px": [
+      2520,
+      2520
+     ],
+     "bytes": 1226046,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/jKjcZhmuEVxyNzoWZPGo9DlwqI.webp?width=1260&height=1260",
+     "format": "webp",
+     "px": [
+      1260,
+      1260
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-orchid",
+   "kind": "gradient",
+   "use": "Product ground (Guardrails)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-orchid.jpg",
+     "url": "https://framerusercontent.com/assets/dlFHfbVG8oQPYSbBmMTBeOyHnY.jpg",
+     "format": "jpg",
+     "px": [
+      2520,
+      2520
+     ],
+     "bytes": 1196301,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/4A1tlt6l3Fo2ghe2sjjXBJ04Cc.webp?width=1260&height=1260",
+     "format": "webp",
+     "px": [
+      1260,
+      1260
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-mint",
+   "kind": "gradient",
+   "use": "Industry tile ground",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-mint.jpg",
+     "url": "https://framerusercontent.com/assets/baCMyfxaKyVteGiBrcEeN1TvMWY.jpg",
+     "format": "jpg",
+     "px": [
+      2520,
+      2520
+     ],
+     "bytes": 1198325,
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-amber",
+   "kind": "gradient",
+   "use": "Industry tile ground",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-amber.jpg",
+     "url": "https://framerusercontent.com/assets/FosXRj99XVg8qtv82SBdmrdVE0.jpg",
+     "format": "jpg",
+     "px": [
+      2520,
+      2520
+     ],
+     "bytes": 1212964,
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-gradient-1",
+   "kind": "gradient",
+   "use": "Press kit Gradient 1 (legacy smear style, wide)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-1.jpg",
+     "url": "https://framerusercontent.com/assets/thkJqm93MWbptIPIVf93yribJY.jpg",
+     "format": "jpg",
+     "px": [
+      3592,
+      1560
+     ],
+     "bytes": 281011,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/M0sZOTwZpyQtgM4d6kBQg2zcD0.jpg",
+     "format": "jpg",
+     "px": [
+      1820,
+      804
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-gradient-2",
+   "kind": "gradient",
+   "use": "Press kit Gradient 2 (legacy, wide)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-2.jpg",
+     "url": "https://framerusercontent.com/assets/pQt1mYaGON4CNGhxV2WvaRU4SI.jpg",
+     "format": "jpg",
+     "px": [
+      3592,
+      1560
+     ],
+     "bytes": 198842,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/wLXshxLOddOBLp6KTJSuwvvbB0.jpg",
+     "format": "jpg",
+     "px": [
+      1820,
+      804
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-gradient-3",
+   "kind": "gradient",
+   "use": "Press kit Gradient 3 (legacy, wide)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-3.jpg",
+     "url": "https://framerusercontent.com/assets/AFMGLb46LXdL7rCl39kwMkcWnkU.jpg",
+     "format": "jpg",
+     "px": [
+      3592,
+      1560
+     ],
+     "bytes": 274129,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/em5yDZmRg9MkrL4Fg24x1Yf4f8.jpg",
+     "format": "jpg",
+     "px": [
+      1820,
+      804
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "ground-gradient-4",
+   "kind": "gradient",
+   "use": "Press kit Gradient 4 (legacy, wide)",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-gradient-4.jpg",
+     "url": "https://framerusercontent.com/assets/aTDWXqwr3Hu6xl7oTgtPPymEA.jpg",
+     "format": "jpg",
+     "px": [
+      3592,
+      1560
+     ],
+     "bytes": 210254,
+     "hosted": true
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/images/cDEh9rU4ZhVZjBtIN6g25fxKIk.jpg",
+     "format": "jpg",
+     "px": [
+      1820,
+      804
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "product-guardrails",
+   "kind": "product-ui",
+   "label": "Guardrails",
+   "page": "https://www.lorikeetcx.ai/product/guardrails",
+   "use": "Guardrails: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-guardrails.png",
+     "url": "https://framerusercontent.com/assets/4uGMG3FtaSl2iHR2fH2Pwxrdvc.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1087149,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-guardrails.mp4",
+     "url": "https://framerusercontent.com/assets/QCJHVGl2kSizf6u0L8ntnKeMkEY.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 402545,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/JDyldg5WyAXzsJBfaxHfQFieBuQ.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "01 Control",
+     "state_machine": "Control"
+    }
+   ]
+  },
+  {
+   "id": "product-trust",
+   "kind": "product-ui",
+   "label": "Trust",
+   "page": "https://www.lorikeetcx.ai/product/trust",
+   "use": "Trust: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-trust.png",
+     "url": "https://framerusercontent.com/assets/2brAsMIqx4SAzMkIbvOW36K33s.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 2172212,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-trust.mp4",
+     "url": "https://framerusercontent.com/assets/vKQevNLZO62VW5J7QpkLAzJzgaY.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 988440,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/PhhUaesYJMWb1WEhMeoD93wZTA.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "02 Trust",
+     "state_machine": "Trust"
+    }
+   ]
+  },
+  {
+   "id": "product-quality-assurance",
+   "kind": "product-ui",
+   "label": "Quality assurance",
+   "page": "https://www.lorikeetcx.ai/product/quality-assurance",
+   "use": "Quality assurance: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-quality-assurance.png",
+     "url": "https://framerusercontent.com/assets/F6fu1n3huePhFlidyKvKnmO76E.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1028306,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-quality-assurance.mp4",
+     "url": "https://framerusercontent.com/assets/3ODcqAbozIPxyfwJi0Qfcjlkg.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 2288443,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/13QVTElfKFMOg1ayGLdJIVkGpM.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "PRD QA Quality square",
+     "state_machine": "PQA Play"
+    }
+   ]
+  },
+  {
+   "id": "product-simulations",
+   "kind": "product-ui",
+   "label": "Simulations",
+   "page": "https://www.lorikeetcx.ai/product/simulations",
+   "use": "Simulations: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-simulations.png",
+     "url": "https://framerusercontent.com/assets/YmmZbraI2nYbGmVh9Idlq5xys.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1179193,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-simulations.mp4",
+     "url": "https://framerusercontent.com/assets/ay0PDWdUeQfcD7VjsapcKAe8h4.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 1325060,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/ktGp1dEi3mZN0vIOzS8nrAuDE.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "03 Testing",
+     "state_machine": "Testing"
+    }
+   ]
+  },
+  {
+   "id": "product-ai-agents",
+   "kind": "product-ui",
+   "label": "AI agents",
+   "page": "https://www.lorikeetcx.ai/product/ai-agents",
+   "use": "AI agents: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-ai-agents.png",
+     "url": "https://framerusercontent.com/assets/b2mtiwM7dmcbaX9UmZ6jUxm58M.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1109256,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-ai-agents.mp4",
+     "url": "https://framerusercontent.com/assets/w8y9PfNFBMa8XLSPeCbaHBFmbA4.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 990228,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/WJnP2zerUw0R9yLeopXsi6LdrA.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "PRD Agents square",
+     "state_machine": "Agents"
+    }
+   ]
+  },
+  {
+   "id": "product-how-it-works",
+   "kind": "product-ui",
+   "label": "How it works",
+   "page": "https://www.lorikeetcx.ai/product/how-it-works",
+   "use": "How it works: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-how-it-works.png",
+     "url": "https://framerusercontent.com/assets/rVC2SSro2etdvoXZXgqMxzplYg.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1812296,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-how-it-works.mp4",
+     "url": "https://framerusercontent.com/assets/AFlKX60A69JvyKh4hThKNeUQLk.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 1213657,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/KtVvJEXzBMpXjULVgYjNEjEPlT0.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "PRD How square",
+     "state_machine": "How"
+    }
+   ]
+  },
+  {
+   "id": "product-outbound",
+   "kind": "product-ui",
+   "label": "Outbound",
+   "page": "https://www.lorikeetcx.ai/product/outbound",
+   "use": "Outbound: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-product-outbound.png",
+     "url": "https://framerusercontent.com/assets/F7RAK1zc6dxFrtu86ao87IjL0.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 2354579,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-product-outbound.mp4",
+     "url": "https://framerusercontent.com/assets/iTojg0ohdqEUnlWc1NX4r1D8dA.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 1221553,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/ZgbxSLNb5mEeOQ1YzwXpHucEuA.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "PRD Outbound square",
+     "state_machine": "Outbound"
+    }
+   ]
+  },
+  {
+   "id": "industry-credit-unions",
+   "kind": "industry-ui",
+   "label": "Credit unions",
+   "page": "https://www.lorikeetcx.ai/industry/credit-unions",
+   "use": "Credit unions: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-industry-credit-unions.png",
+     "url": "https://framerusercontent.com/assets/lLPcEWtLwVY4u3XVn1ItPO8repk.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1254207,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-industry-credit-unions.mp4",
+     "url": "https://framerusercontent.com/assets/JVYRQkuFQvJZyKgGrOT2qG1LYHI.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 836144,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/laehCAEt1hMzsxhra1yZLWAq8Q.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "CU0 Hero square v2",
+     "state_machine": "CU0 Play v2"
+    }
+   ]
+  },
+  {
+   "id": "industry-financial-services",
+   "kind": "industry-ui",
+   "label": "Financial services",
+   "page": null,
+   "use": "Financial services: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-industry-financial-services.png",
+     "url": "https://framerusercontent.com/assets/eU9tOBdbfIDA1LTrIxC4OSEPGo.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1638826,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-industry-financial-services.mp4",
+     "url": "https://framerusercontent.com/assets/qWSXAetaLalEXTjbym3pi9KLc.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 1116960,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/suAjymF5M5LayBI5hqrCyoyAIg.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "IND J3 Payment square v2",
+     "state_machine": "IJ3 Play v2"
+    }
+   ]
+  },
+  {
+   "id": "industry-healthcare",
+   "kind": "industry-ui",
+   "label": "Healthcare",
+   "page": null,
+   "use": "Healthcare: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-industry-healthcare.png",
+     "url": "https://framerusercontent.com/assets/GrFwRL2hrYXCpvhgbtO0SPwrAYY.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 1747128,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-industry-healthcare.mp4",
+     "url": "https://framerusercontent.com/assets/krTVNPTABsk1QdGfxnpVOAWMZw.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 798235,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/ujGGxVMibq0fw5iqvdgkAcXVFM.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "IND K2 Branch square v2",
+     "state_machine": "IK2 Play v2"
+    }
+   ]
+  },
+  {
+   "id": "industry-insurance",
+   "kind": "industry-ui",
+   "label": "Insurance",
+   "page": null,
+   "use": "Insurance: real Lorikeet product UI over its gradient ground. Place whole, radius 24.",
+   "licence": "Lorikeet product UI. Use unaltered, whole, to show Lorikeet's product. Don't crop into the UI, edit it or present it as another product.",
+   "files": [
+    {
+     "file": "lorikeet-industry-insurance.png",
+     "url": "https://framerusercontent.com/assets/pSGVca5ZGzCHM0tnCZ9YEVRNdY.png",
+     "format": "png",
+     "px": [
+      2048,
+      2048
+     ],
+     "bytes": 2099242,
+     "hosted": true,
+     "role": "still (end frame)"
+    },
+    {
+     "file": "lorikeet-industry-insurance.mp4",
+     "url": "https://framerusercontent.com/assets/K0slBtdvC6Gp7orByKrmSEgIRo.mp4",
+     "format": "mp4",
+     "px": [
+      1080,
+      1080
+     ],
+     "bytes": 1023666,
+     "hosted": true,
+     "role": "loop video"
+    },
+    {
+     "file": null,
+     "url": "https://framerusercontent.com/assets/nVJLqMOBeTNayl2nuHZpj91Q.riv",
+     "format": "riv",
+     "px": null,
+     "hosted": true,
+     "artboard": "IND L2 Claim call square v2",
+     "state_machine": "IL2 Play v2"
+    }
+   ]
+  },
+  {
+   "id": "social-stat",
+   "kind": "social-layout",
+   "label": "Stat",
+   "use": "One lead figure for the LinkedIn feed. 1:1 or 4:5.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-social-stat.png",
+     "url": "https://framerusercontent.com/assets/yCMKk2cKUBoyEUiaiswDayKqBA.png",
+     "format": "png",
+     "px": [
+      2160,
+      2160
+     ],
+     "bytes": 1388669,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-social-stat-preview.jpg",
+     "url": "https://framerusercontent.com/assets/Zt5iR8U05nfGFK9651py4QG4fI.jpg",
+     "format": "jpg",
+     "px": [
+      1200,
+      1200
+     ],
+     "bytes": 102122,
+     "hosted": true,
+     "role": "preview"
+    }
+   ]
+  },
+  {
+   "id": "social-quote",
+   "kind": "social-layout",
+   "label": "Quote",
+   "use": "A verbatim line from a respondent. 1:1.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-social-quote.png",
+     "url": "https://framerusercontent.com/assets/bj4O9rsnMXPuKNK9UhaEXdFBh8.png",
+     "format": "png",
+     "px": [
+      2160,
+      2160
+     ],
+     "bytes": 1264567,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-social-quote-preview.jpg",
+     "url": "https://framerusercontent.com/assets/OvXVWduKhtkpqXgkt0UwDPcRHoE.jpg",
+     "format": "jpg",
+     "px": [
+      1200,
+      1200
+     ],
+     "bytes": 90254,
+     "hosted": true,
+     "role": "preview"
+    }
+   ]
+  },
+  {
+   "id": "social-chart",
+   "kind": "social-layout",
+   "label": "Chart",
+   "use": "Ranked answers as bars, with the top answer in blue. 4:5.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-social-chart.png",
+     "url": "https://framerusercontent.com/assets/crNSTrO4vdjhw63Uxb2yCy4NP8c.png",
+     "format": "png",
+     "px": [
+      2160,
+      2700
+     ],
+     "bytes": 1584360,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-social-chart-preview.jpg",
+     "url": "https://framerusercontent.com/assets/TdlBGPHVpCi6Ohmj2TKYSzpUE.jpg",
+     "format": "jpg",
+     "px": [
+      960,
+      1200
+     ],
+     "bytes": 98670,
+     "hosted": true,
+     "role": "preview"
+    }
+   ]
+  },
+  {
+   "id": "social-compare",
+   "kind": "social-layout",
+   "label": "Compare",
+   "use": "Two figures side by side, landscape for X and LinkedIn. 16:9.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-social-compare.png",
+     "url": "https://framerusercontent.com/assets/PUGGXxNURZAhrxzU2K36SOVz6k.png",
+     "format": "png",
+     "px": [
+      3200,
+      1800
+     ],
+     "bytes": 2048804,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-social-compare-preview.jpg",
+     "url": "https://framerusercontent.com/assets/8jSGdqRkbgQJctkJ5JG7bBIGvVA.jpg",
+     "format": "jpg",
+     "px": [
+      1200,
+      675
+     ],
+     "bytes": 66153,
+     "hosted": true,
+     "role": "preview"
+    }
+   ]
+  },
+  {
+   "id": "social-bento",
+   "kind": "social-layout",
+   "label": "Bento",
+   "use": "Four findings on one card, for a carousel cover or summary. 4:5.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-social-bento.png",
+     "url": "https://framerusercontent.com/assets/zBVbrx3S8Fzj4fdlTIBEfuss5g.png",
+     "format": "png",
+     "px": [
+      2160,
+      2700
+     ],
+     "bytes": 1632162,
+     "hosted": true
+    },
+    {
+     "file": "lorikeet-social-bento-preview.jpg",
+     "url": "https://framerusercontent.com/assets/Iu54AtPjynIyol2JeOs8FPkx4c.jpg",
+     "format": "jpg",
+     "px": [
+      960,
+      1200
+     ],
+     "bytes": 94536,
+     "hosted": true,
+     "role": "preview"
+    }
+   ]
+  }
+ ]
+}

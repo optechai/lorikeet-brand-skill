@@ -1,0 +1,132 @@
+/* Lorikeet brand tokens v0.1.0 (2026-11-26). Generated from source/brand.yml. Docs: https://www.lorikeetcx.ai/brand.md */
+/* brand-profile: tokens (lists every scoped colour) */
+/* Fonts are not included. Employees install PP Cirka and ABC Ginto; everyone else gets the fallbacks in these stacks. */
+@font-face{font-family:'LK Lining Figures';src:local('Times New Roman'),local('TimesNewRomanPSMT'),local('Times');unicode-range:U+0030-0039}
+:root{
+  --lk-blue:#4348DC; /* Blue, general */
+  --lk-pink:#FF29E5; /* Pink, general */
+  --lk-yellow:#FACB12; /* Yellow, general */
+  --lk-green:#30B53D; /* Green, general */
+  --lk-red:#EA4921; /* Red, general */
+  --lk-blue-900:#1E2060; /* Blue 900, general */
+  --lk-blue-800:#3436A5; /* Blue 800, general */
+  --lk-blue-700:#3C40BF; /* Blue 700, general */
+  --lk-blue-500:#5F63E1; /* Blue 500, general */
+  --lk-blue-400:#7A7EE5; /* Blue 400, general */
+  --lk-blue-300:#9698EA; /* Blue 300, general */
+  --lk-blue-200:#B2B3EF; /* Blue 200, general */
+  --lk-blue-100:#CDCEF3; /* Blue 100, general */
+  --lk-blue-50:#E9E9F8; /* Blue 50, general */
+  --lk-pink-900:#400B39; /* Pink 900, general */
+  --lk-pink-50:#FEEAFC; /* Pink 50, general */
+  --lk-yellow-900:#3F3306; /* Yellow 900, general */
+  --lk-yellow-50:#FBF6E4; /* Yellow 50, general */
+  --lk-green-900:#0C2D10; /* Green 900, general */
+  --lk-green-50:#E7F4E8; /* Green 50, general */
+  --lk-red-900:#3B1208; /* Red 900, general */
+  --lk-red-50:#FDECE9; /* Red 50, general */
+  --lk-black:#000000; /* Black, general */
+  --lk-ink:#1A1A1A; /* Ink, general */
+  --lk-muted:#555555; /* Muted, general */
+  --lk-grey:#666666; /* Grey, general */
+  --lk-panel:#F2F2F3; /* Panel, general */
+  --lk-rule:#E3E3E6; /* Rule, general */
+  --lk-page:#FAFAFA; /* Page, general */
+  --lk-white:#FFFFFF; /* White, general */
+  --lk-track:#EFEFF2; /* Track, general */
+  --lk-bar:#C9CAD6; /* Bar grey, general */
+  --lk-compare:#9A9BB0; /* Compare grey, general */
+  --lk-print-pink:#E04BD6; /* Report pink, report */
+  --lk-report-blue-50:#ECECFB; /* Report blue 50 (PDF), report */
+  --lk-report-blue-25:#F6F6FD; /* Report blue 25 (PDF), report */
+  --lk-blue-25:#F4F4FC; /* Report blue 25 (web), report */
+  --lk-ink-muted:#4D4D4D; /* Ink muted, report */
+  --lk-ink-soft:#808080; /* Ink soft, report */
+  --lk-soft:#8A8A8A; /* Soft, report */
+  --lk-web-panel:#F2F2F2; /* Web panel, report */
+  --lk-web-rule:#E5E5E5; /* Web rule, report */
+  --lk-web-dot:#DCDCDC; /* Web dot grid, report */
+  --lk-dot:#D9D9DE; /* PDF dot grid, report */
+  --lk-row-rule:#E1E1E4; /* PDF row rule, report */
+  --lk-list-rule:#E6E6E9; /* PDF list rule, report */
+  --lk-gridline:#E6E6EA; /* Gridline, report */
+  --lk-axis:#CFCFD4; /* Axis, report */
+  --lk-dot-ring:#DDDDE2; /* Dot ring, report */
+  --lk-pdf-track:#ECECEF; /* PDF track, report */
+  --lk-pdf-track-2:#EDEDEF; /* PDF track alt, report */
+  --lk-web-track:#F0F0F4; /* Web track, report */
+  --lk-bar-muted:#C9C9D3; /* Neutral bar, report */
+  --lk-bar-muted-pdf:#C9C9D1; /* Neutral bar (PDF), report */
+  --lk-segment:#E4E4EA; /* Neutral segment, report */
+  --lk-vq-line:#EFEFF3; /* Verbatim line, report */
+  --lk-glyph-track:#E2E2EA; /* Glyph track, report */
+  --lk-glyph-base:#D6D6DE; /* Glyph base, report */
+  --lk-db-axis:#EDEDED; /* Dumbbell axis, report */
+  --lk-db-ring:#E2E2E2; /* Dumbbell ring, report */
+  --lk-success:#1F8A3A; /* Success text, report */
+  --lk-risk-bg:#FCE3F9; /* Risk chip, report */
+  --lk-risk-text:#B4239F; /* Risk text, report */
+  --lk-skill-card:#F5F5F7; /* Skill card, report */
+  --lk-email-rule:#EBEBEB; /* Email rule, report */
+  --lk-cta-fallback:#EC6A8C; /* CTA fallback, report */
+  --lk-carousel-bg:#2B2E8C; /* Carousel underlay, report */
+  --lk-ui-blue:#3D50DB; /* Product UI blue, product-ui */
+  --lk-ui-area:#FAFAF9; /* UI area, product-ui */
+  --lk-ui-bubble:#F1F1EF; /* UI bubble, product-ui */
+  --lk-ui-text-2:#4D4D51; /* UI secondary text, product-ui */
+  --lk-ui-text-3:#8E8E93; /* UI subtle text, product-ui */
+  --lk-ui-success-bg:#E4F7E4; /* UI success fill, product-ui */
+  --lk-ui-success:#1B5E22; /* UI success ink, product-ui */
+  --lk-ui-ground:#DDE4EE; /* UI bento ground, product-ui */
+  --lk-gray-500:#333333; /* Gray 500, figma */
+  --lk-gray-200:#999999; /* Gray 200, figma */
+  --lk-gray-100:#B2B2B2; /* Gray 100, figma */
+  --lk-shadow-grey:#727272; /* Shadow grey, figma */
+  --lk-ground-blue:#6A6DE1; /* gradient grounds only */
+  --lk-ground-periwinkle:#8C8AE6; /* gradient grounds only */
+  --lk-ground-violet:#A374E4; /* gradient grounds only */
+  --lk-ground-pink:#E674E6; /* gradient grounds only */
+  --lk-ground-magenta:#D940BA; /* gradient grounds only */
+  --lk-ground-rose:#F36B8E; /* gradient grounds only */
+  --lk-ground-orange:#F37A47; /* gradient grounds only */
+  --lk-ground-red:#EA5135; /* gradient grounds only */
+  --lk-ground-yellow:#F2D356; /* gradient grounds only */
+  --lk-ground-mint:#D0E6D0; /* gradient grounds only */
+  --lk-font-display:'PP Cirka', 'LK Lining Figures', Georgia, 'Times New Roman', serif;
+  --lk-font-text:'ABC Ginto', 'ABC Ginto Normal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --lk-font-ui:Inter, system-ui, -apple-system, sans-serif;
+  --lk-font-email-serif:Georgia, 'Times New Roman', serif;
+  --lk-font-email-sans:Helvetica, Arial, sans-serif;
+  --lk-tracking-display:-0.04em;
+  --lk-space-1:4px;
+  --lk-space-2:8px;
+  --lk-space-3:12px;
+  --lk-space-4:16px;
+  --lk-space-5:24px;
+  --lk-space-6:32px;
+  --lk-space-7:40px;
+  --lk-space-8:48px;
+  --lk-space-9:64px;
+  --lk-space-10:80px;
+  --lk-space-11:120px;
+  --lk-radius-input:8px;
+  --lk-radius-card:16px;
+  --lk-radius-window:24px;
+  --lk-radius-social:32px;
+  --lk-radius-pill:9999px;
+  --lk-radius-email:4px;
+  --lk-shadow-card:0 16px 30px rgba(151,151,151,.3);
+  --lk-shadow-soft:0 4px 80px rgba(0,0,0,.1);
+  --lk-shadow-nav:0 6px 73px rgba(151,151,151,.3);
+  --lk-shadow-print:0 4px 32px rgba(0,0,0,.06);
+  --lk-shadow-button-hover:0 4px 20px #727272;
+  --lk-heading-1-size:96px; --lk-heading-1-line:96px;
+  --lk-heading-2-size:75px; --lk-heading-2-line:72px;
+  --lk-heading-3-size:60px; --lk-heading-3-line:100%;
+  --lk-heading-4-size:40px; --lk-heading-4-line:36px;
+  --lk-heading-5-size:30px; --lk-heading-5-line:100%;
+  --lk-body-copy-l-size:20px; --lk-body-copy-l-line:130%;
+  --lk-body-copy-m-size:16px; --lk-body-copy-m-line:140%;
+  --lk-body-copy-s-size:14px; --lk-body-copy-s-line:18px;
+}
+@media (max-width:809.98px){:root{--lk-heading-1-size:40px;--lk-heading-1-line:40px;--lk-heading-2-size:40px;--lk-heading-2-line:40px;--lk-heading-3-size:40px;--lk-heading-3-line:90%;--lk-heading-4-size:36px;--lk-heading-4-line:36px;--lk-heading-5-size:24px;--lk-heading-5-line:100%;--lk-body-copy-l-size:16px;--lk-body-copy-l-line:130%;--lk-body-copy-m-size:14px;--lk-body-copy-m-line:140%;--lk-body-copy-s-size:13px;--lk-body-copy-s-line:110%;}}

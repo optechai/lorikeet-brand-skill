@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lorikeet: press release</title>
+<meta name="brand-profile" content="report">
+<!-- Lorikeet press release, page 1 (A4) on the report page system. Structure: running head (Press release + date),
+     spectrum hero with one white Cirka headline, "For immediate release" + date line (add a city only if the team
+     gives one), a Ginto Medium lead, two to four short body paragraphs, a side panel (media contact, press kit,
+     security), the boilerplate verbatim as "About Lorikeet", footer. Media contact: contact@lorikeetcx.ai unless the
+     team names a person. No figures, findings or quotes unless they are published (quotes need the person's sign-off).
+     Replace the example words; keep the structure. Render: python3 ../lib/render.py pdf press-release.html out.pdf -->
+<link rel="stylesheet" href="report.css">
+<script>/* brandkit print params: ?size=a4 (default) | a4-landscape   ?fonts=fallback
+   ?fontdir=file:///local/licensed/fonts   ?bleed=3 (mm of bleed, adds 8mm slug with crop marks). Page numbers fill .pn. */
+(function(){var q=new URLSearchParams(location.search),d=document.documentElement,s=q.get('size');
+var P={'a4':'A4','a4-landscape':'A4 landscape'};
+if(s&&P[s]){d.dataset.size=s;var st=document.createElement('style');st.textContent='@page{size:'+P[s]+';margin:0}';document.head.appendChild(st);}
+if(q.get('fonts')==='fallback')d.classList.add('fallback-fonts');
+var f=q.get('fontdir');if(f){var t=document.createElement('style');t.textContent="@font-face{font-family:'PP Cirka';src:url('"+f+"/PPCirka-Regular.woff2')}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Regular.woff2');font-weight:400}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Medium.woff2');font-weight:500}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Bold.woff2');font-weight:700}";document.head.appendChild(t);}
+document.addEventListener('DOMContentLoaded',function(){
+ var pages=[].slice.call(document.querySelectorAll('.page'));
+ pages.forEach(function(p,i){var n=p.querySelector('.pn');if(n)n.textContent=(i+1<10?'0':'')+(i+1)});
+ var b=parseFloat(q.get('bleed')||'0');if(!b||!pages.length)return;
+ var mm=96/25.4,B=b*mm,S=8*mm,W=pages[0].offsetWidth,H=pages[0].offsetHeight,SW=W+2*B+2*S,SH=H+2*B+2*S;
+ var css=document.createElement('style');
+ css.textContent='@page{size:'+SW+'px '+SH+'px;margin:0}.sheet-b{position:relative;width:'+SW+'px;height:'+SH+'px;background:#FFFFFF;break-after:page;overflow:hidden}.sheet-b:last-child{break-after:auto}'
+  +'.sheet-b>.page{position:absolute;left:'+(S+B)+'px;top:'+(S+B)+'px;break-after:auto;overflow:visible}'
+  +'.sheet-b>.ext{position:absolute;left:'+S+'px;top:'+S+'px;width:'+(W+2*B)+'px;height:'+(H+2*B)+'px}'
+  +'.sheet-b>i{position:absolute;background:#000000}';
+ document.head.appendChild(css);
+ pages.forEach(function(p){var sh=document.createElement('div');sh.className='sheet-b';p.parentNode.insertBefore(sh,p);
+  var ext=document.createElement('div');ext.className='ext';var cs=getComputedStyle(p);
+  ext.style.background=cs.backgroundColor;ext.style.backgroundImage=cs.backgroundImage;ext.style.backgroundSize=cs.backgroundSize;
+  ext.style.backgroundPosition=(parseFloat(cs.backgroundPositionX)+B)+'px '+(parseFloat(cs.backgroundPositionY)+B)+'px';
+  sh.appendChild(ext);sh.appendChild(p);
+  var L=S-2*mm,t=.75;[[S+B,0],[S+B+W,0],[S+B,SH-L],[S+B+W,SH-L]].forEach(function(c){var m=document.createElement('i');m.style.cssText='left:'+c[0]+'px;top:'+c[1]+'px;width:'+t+'px;height:'+L+'px';sh.appendChild(m)});
+  [[0,S+B],[0,S+B+H],[SW-L,S+B],[SW-L,S+B+H]].forEach(function(c){var m=document.createElement('i');m.style.cssText='left:'+c[0]+'px;top:'+c[1]+'px;width:'+L+'px;height:'+t+'px';sh.appendChild(m)});
+ });
+});})();</script>
+<style>
+.pr-hero{margin-top:0;height:360px;border-radius:28px;padding:38px 44px;display:flex;flex-direction:column;justify-content:flex-end;color:#FFFFFF}
+.pr-hero h1{font-family:var(--serif);font-weight:400;font-size:54px;line-height:1;letter-spacing:-.03em;word-spacing:.09em;max-width:620px}
+.pr-meta{margin-top:30px;font-size:12px;color:var(--muted)}
+.pr-lead{margin-top:10px;font-size:15px;line-height:1.5;font-weight:500;max-width:660px}
+.pr-grid{margin-top:26px;display:grid;grid-template-columns:1fr 250px;gap:32px;align-items:start}
+.pr-grid p.t{font-size:12.5px;line-height:1.62}
+.pr-grid p.t+p.t{margin-top:11px}
+.pr-grid a{color:var(--blue);text-decoration:none}
+.pr-side{background:var(--panel);border-radius:22px;padding:24px 24px}
+.pr-side h3{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.15;letter-spacing:-.01em;word-spacing:.09em}
+.pr-side p{margin-top:8px;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.pr-side p+h3{margin-top:22px}
+.pr-side a{color:var(--blue);text-decoration:none}
+.pr-about{margin-top:30px}
+.pr-about h3{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.15;letter-spacing:-.01em;word-spacing:.09em}
+.pr-about p{margin-top:8px;font-size:11.5px;line-height:1.6;color:var(--muted);max-width:682px}
+</style>
+</head>
+<body>
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Press release &middot; November 2026</div>
+
+  <div class="pr-hero spectrum"><h1>Lorikeet publishes a new research report</h1></div>
+
+  <p class="pr-meta">For immediate release. November 2026</p>
+  <p class="pr-lead">Lorikeet, the AI customer support platform for complex and regulated businesses, has published a new research report. It is free to read at lorikeetcx.ai.</p>
+
+  <div class="pr-grid">
+    <div>
+      <p class="t">Lorikeet builds an AI concierge for complex companies. Ambitious fintechs and healthtechs use it to resolve the hard customer problems, not deflect them, across chat, email, voice, SMS and WhatsApp.</p>
+      <p class="t">The new report is written for the CX leaders at those companies: the people who own the customer problems that are hardest to resolve.</p>
+      <p class="t">The full report is free to read on <a href="https://www.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=research-report-launch&amp;utm_content=body-link">lorikeetcx.ai</a>. Media inquiries go to <a href="mailto:contact@lorikeetcx.ai">contact@lorikeetcx.ai</a>, and logos and imagery are in the <a href="https://www.lorikeetcx.ai/press-kit?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=research-report-launch&amp;utm_content=press-kit">press kit</a>.</p>
+    </div>
+    <div class="pr-side">
+      <h3>Media contact</h3>
+      <p><a href="mailto:contact@lorikeetcx.ai">contact@lorikeetcx.ai</a></p>
+      <h3>Press kit</h3>
+      <p><a href="https://www.lorikeetcx.ai/press-kit?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=research-report-launch&amp;utm_content=side-press-kit">lorikeetcx.ai/press-kit</a></p>
+      <h3>Security</h3>
+      <p><a href="https://trust.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=research-report-launch&amp;utm_content=side-trust">trust.lorikeetcx.ai</a></p>
+    </div>
+  </div>
+
+  <div class="pr-about">
+    <h3>About Lorikeet</h3>
+    <p>Lorikeet is an AI customer support platform for complex and regulated businesses. Its AI concierge resolves customer issues end-to-end across chat, email, voice, SMS and WhatsApp, following each company’s own procedures and working inside its systems, and loops in the support team with full context when a person needs to step in. Ambitious fintechs and healthtechs use Lorikeet to resolve the hard problems, not deflect them. Lorikeet holds SOC 2 Type 2, ISO 27001:2022, HIPAA and GDPR attestations and never trains on customer data. Lorikeet is operated by Operator Technologies AI Pty Ltd.</p>
+  </div>
+
+  <div class="foot"><span>Lorikeet press release</span><span class="r"><a href="https://www.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=research-report-launch&amp;utm_content=page-footer">lorikeetcx.ai</a><span class="pn"></span></span></div>
+</section>
+<script>/* brandkit layout guard: flags content that runs past its slide frame or into a page footer; render.py prints it */
+addEventListener('load',function(){setTimeout(function(){var bad=[];
+document.querySelectorAll('.s .f, .page').forEach(function(box,i){var pg=box.classList.contains('page'),b=box.getBoundingClientRect();
+var lim=function(el){if(!pg)return b.bottom+2;var c=el.closest('.pnl')||box,f=c.querySelector('.foot');return f?f.getBoundingClientRect().top-4:c.getBoundingClientRect().bottom-24};
+var hit=[].find.call(box.querySelectorAll('*'),function(el){if(el.closest('.foot,.pn')||el.querySelector('.foot')||el.classList.contains('pnl'))return false;var cs=getComputedStyle(el);if(cs.position==='absolute'||cs.position==='fixed'||cs.display==='none')return false;var e=el.getBoundingClientRect();return e.height>0&&(e.bottom>lim(el)||e.right>b.right+2)});
+if(hit)bad.push((pg?'page ':'slide ')+(i+1)+' ('+String(hit.className||hit.tagName).slice(0,24)+')')});
+document.documentElement.setAttribute('data-overflow',bad.join(', ')||'none')},400)});
+</script>
+</body>
+</html>

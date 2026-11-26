@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lorikeet: brochure</title>
+<meta name="brand-profile" content="report">
+<!-- Lorikeet brochure on the report PDF page system (templates/pdf/report.css).
+     A4 only (794 x 1123 CSS px). Optional 3mm bleed + crop marks: render.py --bleed 3.
+     Page types, in order: cover (hero + 3 stat tiles), intro with side panel, key findings rows, finding page
+     (chart card + finding highlight + interpretation), a finding-page variant (dumbbell, column chart, donut tiles), implications, customer story card, closing back page.
+     Every page: logo 19px top-left, running head top-right, footer (source left, lorikeetcx.ai + page number right).
+     Page numbers are filled in by the script (.pn). Replace the copy; keep the structure. -->
+<link rel="stylesheet" href="../pdf/report.css">
+<script>/* brandkit print params: ?size=a4 (default) | a4-landscape   ?fonts=fallback
+   ?fontdir=file:///local/licensed/fonts   ?bleed=3 (mm of bleed, adds 8mm slug with crop marks). Page numbers fill .pn. */
+(function(){var q=new URLSearchParams(location.search),d=document.documentElement,s=q.get('size');
+var P={'a4':'A4','a4-landscape':'A4 landscape'};
+if(s&&P[s]){d.dataset.size=s;var st=document.createElement('style');st.textContent='@page{size:'+P[s]+';margin:0}';document.head.appendChild(st);}
+if(q.get('fonts')==='fallback')d.classList.add('fallback-fonts');
+var f=q.get('fontdir');if(f){var t=document.createElement('style');t.textContent="@font-face{font-family:'PP Cirka';src:url('"+f+"/PPCirka-Regular.woff2')}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Regular.woff2');font-weight:400}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Medium.woff2');font-weight:500}@font-face{font-family:'ABC Ginto';src:url('"+f+"/ABCGinto-Bold.woff2');font-weight:700}";document.head.appendChild(t);}
+document.addEventListener('DOMContentLoaded',function(){
+ var pages=[].slice.call(document.querySelectorAll('.page'));
+ pages.forEach(function(p,i){var n=p.querySelector('.pn');if(n)n.textContent=(i+1<10?'0':'')+(i+1)});
+ var b=parseFloat(q.get('bleed')||'0');if(!b||!pages.length)return;
+ var mm=96/25.4,B=b*mm,S=8*mm,W=pages[0].offsetWidth,H=pages[0].offsetHeight,SW=W+2*B+2*S,SH=H+2*B+2*S;
+ var css=document.createElement('style');
+ css.textContent='@page{size:'+SW+'px '+SH+'px;margin:0}.sheet-b{position:relative;width:'+SW+'px;height:'+SH+'px;background:#FFFFFF;break-after:page;overflow:hidden}.sheet-b:last-child{break-after:auto}'
+  +'.sheet-b>.page{position:absolute;left:'+(S+B)+'px;top:'+(S+B)+'px;break-after:auto;overflow:visible}'
+  +'.sheet-b>.ext{position:absolute;left:'+S+'px;top:'+S+'px;width:'+(W+2*B)+'px;height:'+(H+2*B)+'px}'
+  +'.sheet-b>i{position:absolute;background:#000000}';
+ document.head.appendChild(css);
+ pages.forEach(function(p){var sh=document.createElement('div');sh.className='sheet-b';p.parentNode.insertBefore(sh,p);
+  var ext=document.createElement('div');ext.className='ext';var cs=getComputedStyle(p);
+  ext.style.background=cs.backgroundColor;ext.style.backgroundImage=cs.backgroundImage;ext.style.backgroundSize=cs.backgroundSize;
+  ext.style.backgroundPosition=(parseFloat(cs.backgroundPositionX)+B)+'px '+(parseFloat(cs.backgroundPositionY)+B)+'px';
+  sh.appendChild(ext);sh.appendChild(p);
+  var L=S-2*mm,t=.75;[[S+B,0],[S+B+W,0],[S+B,SH-L],[S+B+W,SH-L]].forEach(function(c){var m=document.createElement('i');m.style.cssText='left:'+c[0]+'px;top:'+c[1]+'px;width:'+t+'px;height:'+L+'px';sh.appendChild(m)});
+  [[0,S+B],[0,S+B+H],[SW-L,S+B],[SW-L,S+B+H]].forEach(function(c){var m=document.createElement('i');m.style.cssText='left:'+c[0]+'px;top:'+c[1]+'px;width:'+L+'px;height:'+t+'px';sh.appendChild(m)});
+ });
+});})();</script>
+<style>
+.foot a{color:inherit;text-decoration:none}
+.foot .r{display:flex;gap:18px}
+.cover .crpill{letter-spacing:.1em}
+.hero h1{word-spacing:.09em}
+.hero .chat{max-width:420px}
+.side .cap{color:var(--blue)}
+.introgrid p.t{font-size:14px;line-height:1.65;color:var(--ink)}
+h2.title{text-wrap:balance}p{text-wrap:pretty}
+.brief{margin-top:20px;padding:8px 26px}
+.brow{display:grid;grid-template-columns:190px 1fr;gap:18px;padding:24px 0;border-bottom:1px solid #E1E1E4}
+.brow:last-child{border-bottom:none}
+.prodsec{margin-top:26px;display:grid;grid-template-columns:350px 1fr;gap:16px;align-items:stretch}
+.prodsec img{width:350px;height:350px;border-radius:24px;object-fit:cover;display:block}
+.prodsec .brief{margin-top:0;padding:4px 24px}
+.prodsec .brow{grid-template-columns:120px 1fr;gap:14px;padding:20px 0}
+.prodsec~.stats3{margin-top:16px}.prodsec~.stats3 .stat{min-height:150px}
+.prodcta{margin-top:16px;padding:26px 28px;background:#1E2060}.prodcta p{font-size:13px;max-width:560px}
+.prodsec .brow .k{font-size:17px}
+.prodsec .brow p{font-size:12px;line-height:1.55}
+.brow .k{font-family:var(--serif);font-size:20px;color:var(--blue);letter-spacing:-.01em;line-height:1.2;word-spacing:.09em}
+.brow p{font-size:13.5px;line-height:1.6;color:var(--ink)}
+.tk{margin-top:22px}
+.tkrow{padding:26px 0}
+.g-track{fill:none;stroke:#E2E2EA;stroke-width:7}
+.g-arc{fill:none;stroke:var(--pink);stroke-width:7;stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
+.g-bar{fill:var(--pink)}.g-bar.dim{fill:var(--lav)}.g-base{stroke:#D6D6DE;stroke-width:1}
+.cust{box-shadow:none}
+.cust .art{background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) center/cover}
+.cust .art b{word-spacing:.09em}
+.cust .body q{display:block;font-family:var(--serif);font-size:22px;line-height:1.25;letter-spacing:-.01em;quotes:none;word-spacing:.09em}
+.closing .btn.o{background:rgba(255,255,255,.16);color:#FFFFFF;border:1px solid rgba(255,255,255,.6)}
+.closing .btn{text-decoration:none}
+.dbrow{grid-template-columns:128px 1fr 54px;padding:9px 0}
+.dbrow .lbl{font-size:11.5px;line-height:1.25}
+.axis{margin:4px 68px 0 142px}
+.legend i{border-radius:50%}
+.dns{display:grid;gap:8px;margin-top:12px}
+.dn{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:var(--panel);border-radius:16px;padding:10px 14px}
+.dn.hi{background:#F6F6FD;box-shadow:inset 0 0 0 2px #ECECFB}
+.dn svg{width:44px;height:44px}
+.dn-arc{fill:none;stroke:var(--blue);stroke-width:7;stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
+.dn .fig{font-size:22px}
+.dn p{margin-top:2px;font-size:10.5px;color:var(--muted)}
+.cover .hero{height:668px}
+.impl{padding:26px 0}
+.pq{font-size:22px}
+.pq cite{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:0;word-spacing:0}
+</style>
+</head>
+<body>
+
+<!-- 1 COVER -->
+<section class="page cover">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="crpill">COMPANY OVERVIEW</div>
+  <div class="hero spectrum">
+    <div class="rpill">NOVEMBER 2026</div>
+    <div class="chat"><div class="bub pt"><small>In their own words</small>&ldquo;Not have to explain myself every single time&rdquo;</div></div>
+    <div>
+      <h1 style="font-size:64px">The AI Customer Concierge for complex companies.</h1>
+      <div class="sub">FAQ bots talk. Lorikeet delivers.</div>
+      <div class="by" style="max-width:520px">Ambitious fintechs and healthtechs trust Lorikeet to resolve customer problems end-to-end across chat, email, voice, SMS and WhatsApp.</div>
+    </div>
+  </div>
+  <div class="stats3">
+    <div class="stat"><div class="fig">5</div><p>channels: chat, email, voice, SMS and WhatsApp.</p></div>
+    <div class="stat"><div class="fig">4</div><p>security attestations: SOC 2 Type 2, ISO 27001:2022, HIPAA and GDPR.</p></div>
+    <div class="stat"><div class="fig">30</div><p>day free trial with a work email at app.lorikeetcx.ai/sign-up.</p></div>
+  </div>
+  <div class="foot"><span>Lorikeet company overview</span><span class="r"><a href="https://www.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 2 INTRO WITH SIDE PANEL -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">Introduction</span>
+  <h2 class="title">FAQ bots talk. Lorikeet delivers.</h2>
+  <p class="lead">FAQ bots know the articles, not the answers. When things go sideways they stall, deflect, or vanish. Lorikeet follows your SOPs, taps into your systems, and handles your highest-stakes workflows, without the bluff.</p>
+  <div class="introgrid">
+    <div>
+      <p class="t">Lorikeet is an AI customer support platform for complex and regulated businesses. AI agents that work across voice, chat, and email to resolve customer issues autonomously.</p>
+      <p class="t">Once you are in, Coach, Lorikeet’s setup agent, guides you through setting up your first concierge: the AI agent that resolves your customers’ issues across chat, email and voice. Teams that prefer a guided walkthrough with the Lorikeet team can book a demo.</p>
+    </div>
+    <div class="side"><div class="cap">At a glance</div><ul>
+      <li>Chat, email, voice, SMS and WhatsApp</li>
+      <li>Zendesk, Intercom, Front and Kustomer, plus internal APIs</li>
+      <li>SOC 2 Type 2, ISO 27001:2022, HIPAA and GDPR</li>
+      <li>Never trains on customer data</li>
+      <li>30-day free trial</li>
+    </ul></div>
+  </div>
+  <h2 class="title" style="margin-top:44px">Idea in brief</h2>
+  <div class="panel brief">
+    <div class="brow"><div class="k">Your tools. Your rules.</div><p>Lorikeet meets your customers where they are, then works inside your systems (Zendesk, Intercom, Front, Kustomer and your internal APIs) to resolve their issues.</p></div>
+    <div class="brow"><div class="k">Built to own it.</div><p>If it can’t solve the issue, it loops in your team with everything they need to pick it up fast.</p></div>
+    <div class="brow"><div class="k">Knows the playbook.</div><p>Whether it’s a three-step form or a 40-step refund flow, Lorikeet executes with precision.</p></div>
+  </div>
+  <div class="foot"><span>lorikeetcx.ai</span><span class="r"><a href="https://www.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 3 KEY FINDINGS ROWS -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">Research</span>
+  <h2 class="title">Ghosted: what customers do before they leave</h2>
+  <p class="lead">A survey of 1,000 US consumers who left a bank, insurer or health provider finds that most gave weeks of warning, and that 87% heard nothing from their provider before they decided to go.</p>
+  <div class="panel tk">
+    <div class="tkrow"><div class="no">01</div><div><div class="fig">72%</div><div class="txt"><div class="h">took a week or longer to leave.</div><p>40% took more than a month.</p></div></div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="g-arc" stroke-dasharray="99.5 200"/></svg></div>
+    <div class="tkrow"><div class="no">02</div><div><div class="fig">79%</div><div class="txt"><div class="h">did something their provider could see before they left.</div><p>Like using it less, asking how to cancel or moving money out.</p></div></div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="g-arc" stroke-dasharray="109.2 200"/></svg></div>
+    <div class="tkrow"><div class="no">03</div><div><div class="fig">87%</div><div class="txt"><div class="h">weren’t contacted before they decided to leave.</div><p>64% never heard from their provider at all.</p></div></div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="g-arc" stroke-dasharray="120.3 200"/></svg></div>
+    <div class="tkrow"><div class="no">04</div><div><div class="fig">76% vs 40%</div><div class="txt"><div class="h">Among customers still weighing it up, 76% stayed when their provider got in touch and fixed a problem.</div><p>40% stayed when it tried to sell them something else.</p></div></div><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="12" y="11.6" width="12" height="40.4" class="g-bar"/><rect x="32" y="30.7" width="12" height="21.3" class="g-bar dim"/><line x1="6" y1="52.5" x2="50" y2="52.5" class="g-base"/></svg></div>
+  </div>
+  <div class="foot"><span>Lorikeet survey of 1,000 US adults &middot; October 28, 2026</span><span class="r"><a href="https://www.lorikeetcx.ai/content/ghosted?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai/content/ghosted</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 4 FINDING PAGE: chart card + finding highlight + interpretation -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">Finding 01</span>
+  <h2 class="title">Customers take weeks to leave</h2>
+  <div class="big spectrum"><b>72%</b><p>took a week or longer between first thinking about leaving and leaving. 40% took more than a month.</p></div>
+  <p class="t" style="margin-top:20px;max-width:660px">Few customers leave on impulse. 7% left the same day they first thought about it. Most spent weeks deciding: 31% took one to four weeks, 28% one to three months and 12% longer than that.</p>
+  <div class="card" style="margin-top:20px">
+    <div class="cap" style="margin-bottom:10px">Time from first thinking about leaving to leaving</div>
+    <div class="hb"><div class="lbl">Same day</div><div class="tr"><div class="fl" style="width:17.5%"></div></div><div class="val">7%</div></div>
+    <div class="hb"><div class="lbl">1 to 6 days</div><div class="tr"><div class="fl" style="width:47.5%"></div></div><div class="val">19%</div></div>
+    <div class="hb"><div class="lbl">1 to 4 weeks</div><div class="tr"><div class="fl hi" style="width:77.5%"></div></div><div class="val">31%</div></div>
+    <div class="hb"><div class="lbl">1 to 3 months</div><div class="tr"><div class="fl hi" style="width:70%"></div></div><div class="val">28%</div></div>
+    <div class="hb"><div class="lbl">More than 3 months</div><div class="tr"><div class="fl hi" style="width:30%"></div></div><div class="val">12%</div></div>
+    <div class="hb"><div class="lbl">Not sure</div><div class="tr"><div class="fl" style="width:5%;background:#C9C9D1"></div></div><div class="val">2%</div></div>
+    <div class="chcap">Base: all respondents (n=1,000).</div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <div class="cap">Before they cancelled, did the provider get in touch?</div>
+    <div class="stack"><div style="width:12%;background:var(--blue)"></div><div style="width:23%;background:var(--lav)"></div><div style="width:64%;background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) 20% 50%/700px"></div><div style="width:1%;background:#C9C9D1"></div></div>
+    <div class="skey"><span><i style="background:var(--blue)"></i>Contacted before deciding 12%</span><span><i style="background:var(--lav)"></i>Only after deciding 23%</span><span><i class="sw" style="background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) 30% 50%/120px"></i>Not contacted 64%</span><span><i style="background:#C9C9D1"></i>Not sure 1%</span></div>
+    <div class="chcap">Base: all respondents (n=1,000).</div>
+  </div>
+  <div class="fh">Most customers (58%) don’t think their provider could have known they were unhappy. Yet <b>79%</b> did something their provider could see.</div>
+  <div class="interp"><b>What it means.</b> 72% of customers took a week or longer to leave. That is time to act.</div>
+  <div class="foot"><span>Lorikeet survey of 1,000 US adults &middot; October 28, 2026</span><span class="r"><a href="https://www.lorikeetcx.ai/content/ghosted?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai/content/ghosted</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 4b FINDING PAGE VARIANT: dumbbell, column chart, donut tiles -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">Finding 04</span>
+  <h2 class="title">When providers do get in touch, what they say matters</h2>
+  <p class="lead">Among customers still weighing it up, 76% stayed when their provider fixed a problem. 40% stayed when it tried to sell them something else.</p>
+  <div class="card" style="margin-top:18px;padding-bottom:16px">
+    <div class="cap">Stay rate by what the provider did</div>
+    <div class="legend" style="margin-top:10px"><span><i style="background:var(--pink)"></i>Stay rate after this kind of contact</span><span><i style="background:var(--lav)"></i>Didn’t get in touch first: 61% (n=136)</span></div>
+    <div class="dbrow"><div class="lbl">Fixed a problem</div><div class="dbt"><div class="ax"></div><div class="ln" style="left:62%;width:30%"></div><div class="d n" style="left:62%"></div><div class="d e" style="left:92%"></div></div><div class="lift">76%<small>n=59</small></div></div>
+    <div class="dbrow"><div class="lbl">Discount</div><div class="dbt"><div class="ax"></div><div class="ln" style="background:linear-gradient(270deg,var(--lav),var(--pink));left:50%;width:12%"></div><div class="d n" style="left:62%"></div><div class="d e" style="left:50%"></div></div><div class="lift">55%<small>n=100</small></div></div>
+    <div class="dbrow"><div class="lbl">Checked in</div><div class="dbt"><div class="ax"></div><div class="ln" style="background:linear-gradient(270deg,var(--lav),var(--pink));left:46%;width:16%"></div><div class="d n" style="left:62%"></div><div class="d e" style="left:46%"></div></div><div class="lift">53%<small>n=36</small></div></div>
+    <div class="dbrow"><div class="lbl">Cheaper plan</div><div class="dbt"><div class="ax"></div><div class="ln" style="background:linear-gradient(270deg,var(--lav),var(--pink));left:42%;width:20%"></div><div class="d n" style="left:62%"></div><div class="d e" style="left:42%"></div></div><div class="lift">51%<small>n=86</small></div></div>
+    <div class="dbrow"><div class="lbl">Explained a change</div><div class="dbt"><div class="ax"></div><div class="ln" style="background:linear-gradient(270deg,var(--lav),var(--pink));left:42%;width:20%"></div><div class="d n" style="left:62%"></div><div class="d e" style="left:42%"></div></div><div class="lift">51%<small>n=57</small></div></div>
+    <div class="dbrow"><div class="lbl">Tried to sell something else</div><div class="dbt"><div class="ax"></div><div class="ln" style="background:linear-gradient(270deg,var(--lav),var(--pink));left:20%;width:42%"></div><div class="d n" style="left:62%"></div><div class="d e" style="left:20%"></div></div><div class="lift">40%<small>n=45</small></div></div>
+    <div class="axis"><span style="left:0">30%</span><span style="left:20%">40%</span><span style="left:40%">50%</span><span style="left:60%">60%</span><span style="left:80%">70%</span><span style="left:100%">80%</span></div>
+    <div class="chcap" style="margin-top:12px">People still thinking about it or looking around. Bases for this finding are small, so treat the gaps as directional.</div>
+  </div>
+  <div class="two" style="margin-top:14px;gap:14px">
+    <div class="card" style="padding-bottom:14px">
+      <div class="cap">Weren’t contacted before they decided, by category</div>
+      <div class="colchart" style="height:150px;margin-top:30px">
+        <div class="gl" style="top:0"><span>100%</span></div><div class="gl" style="top:50%"><span>50%</span></div>
+        <div class="groups" style="gap:18px;padding:0 10px"><div class="grp"><div class="bar o" style="height:85%"><b>85%</b></div></div><div class="grp"><div class="bar w" style="height:92%"><b>92%</b></div></div><div class="grp"><div class="bar o" style="height:80%"><b>80%</b></div></div></div>
+      </div>
+      <div class="collabels" style="gap:18px;padding:0 10px"><span>Fintech</span><span>Insurance</span><span>Health</span></div>
+      <div class="chcap">Base: all respondents (n=1,000).</div>
+    </div>
+    <div class="card" style="padding-bottom:14px">
+      <div class="cap">Before they cancelled, did the provider get in touch?</div>
+      <div class="dns"><div class="dn"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="dn-arc" stroke-dasharray="16.6 200"/></svg><div><div class="fig">12%</div><p>Contacted before deciding</p></div></div><div class="dn"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="dn-arc" stroke-dasharray="31.8 200"/></svg><div><div class="fig">23%</div><p>Only after deciding</p></div></div><div class="dn hi"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="g-track"/><circle cx="28" cy="28" r="22" class="dn-arc" stroke-dasharray="88.5 200"/></svg><div><div class="fig">64%</div><p>Not contacted</p></div></div></div>
+      <div class="chcap">Base: all respondents (n=1,000).</div>
+    </div>
+  </div>
+  <div class="foot"><span>Lorikeet survey of 1,000 US adults &middot; October 28, 2026</span><span class="r"><a href="https://www.lorikeetcx.ai/content/ghosted?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai/content/ghosted</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 5 IMPLICATIONS -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">What it means</span>
+  <h2 class="title">What leaders should do now</h2>
+  <div class="good spectrum"><div class="cap">What acting in the window means</div><p>A provider that acts in the window notices the signals customers already give: lower usage, questions about fees or cancelling, money moving out, the same problem raised twice. It gets in touch before the customer decides. It leads with fixing the problem. It remembers what the customer has already said, so they don’t have to explain it again.</p></div>
+  <p class="t" style="margin-top:18px">Five priorities follow from the data.</p>
+  <div style="margin-top:4px">
+    <div class="impl"><div class="no">01</div><div><h3>Treat the weeks before a cancellation as the retention window.</h3><p>72% of customers took a week or longer to leave. That is time to act.</p></div></div>
+    <div class="impl"><div class="no">02</div><div><h3>Watch the signals you already have.</h3><p>79% did something their provider could see. Usage drops, cancellation questions, money moving out and repeat contacts are all in your systems today.</p></div></div>
+    <div class="impl"><div class="no">03</div><div><h3>Get in touch before they decide.</h3><p>87% heard nothing before they made up their mind. A message that arrives after the decision is too late for most.</p></div></div>
+    <div class="impl"><div class="no">04</div><div><h3>Lead with the fix.</h3><p>Fixing a problem had the highest stay rate of any kind of contact. Trying to sell something else had the lowest.</p></div></div>
+    <div class="impl"><div class="no">05</div><div><h3>Stop making customers repeat themselves.</h3><p>30% of customers who got in touch about a problem had to explain their situation again each time.</p></div></div>
+  </div>
+  <div class="foot"><span>Lorikeet survey of 1,000 US adults &middot; October 28, 2026</span><span class="r"><a href="https://www.lorikeetcx.ai/content/ghosted?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai/content/ghosted</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 6 CUSTOMER STORY CARD -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">Customer story</span>
+  <h2 class="title">Proof, not promises</h2>
+  <p class="lead">Where other agents deflect, Lorikeet leans in, handling high-stakes problems with precision.</p>
+  <div class="cust">
+    <div class="art"><span class="rpill" style="align-self:flex-start;background:#FFFFFF;color:var(--blue);border-radius:999px;padding:9px 15px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1">CUSTOMER STORY</span><b>Flex</b></div>
+    <div class="body">
+      <div class="cap">In their words</div>
+      <q style="margin-top:12px">&ldquo;We tested AI solutions head-to-head and Lorikeet was a winner in every metric.&rdquo;</q>
+      <p>Lindsay Boland, Product Manager, Flex</p>
+      <div class="src"><a href="https://www.lorikeetcx.ai/customer-stories/lorikeet-helps-flex-scale-support-with-ai-agents-that-match-urgency-with-accuracy?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=customer-story" style="color:var(--blue);text-decoration:none">Read the story at lorikeetcx.ai/customer-stories</a></div>
+    </div>
+  </div>
+  <div class="pq spectrum2">&ldquo;Our category is competitive - so having Lorikeet to support our growth while improving our customers&rsquo; experience is essential.&rdquo;<cite>Tom Pemberton, Senior CX Manager, Linktree</cite></div>
+  <h2 class="title" style="margin-top:30px;font-size:28px">Built for regulated businesses</h2>
+  <div class="bgrid">
+    <div class="stat"><div class="cap">Security</div><p>SOC 2 Type 2, ISO 27001:2022, HIPAA (Lorikeet signs BAAs) and GDPR, all with reports available from the Trust Center at trust.lorikeetcx.ai.</p></div>
+    <div class="stat"><div class="cap">Data</div><p>Lorikeet never trains on customer data. TLS 1.3 in transit, AES-256 at rest, tenant isolation via row-level security, third-party penetration testing.</p></div>
+  </div>
+  <div class="foot"><span>lorikeetcx.ai/customer-stories</span><span class="r"><a href="https://www.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 6b PRODUCT AND SECURITY (sales brochures): real product still + trust facts, all from brand.md section 1 -->
+<section class="page">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="runhead">Lorikeet &middot; November 2026</div>
+  <span class="eyepill">Security</span>
+  <h2 class="title">Secure by design, not a black box</h2>
+  <p class="lead">Lorikeet works inside the systems your team already runs, follows your own procedures, and never trains on customer data.</p>
+  <div class="prodsec">
+    <img src="../../assets/product/lorikeet-product-trust.jpg" alt="Lorikeet product UI: trust and security">
+    <div class="panel brief">
+      <div class="brow"><div class="k">Attested</div><p>SOC 2 Type 2, ISO 27001:2022, HIPAA (Lorikeet signs BAAs) and GDPR, with reports at trust.lorikeetcx.ai.</p></div>
+      <div class="brow"><div class="k">Your data stays yours</div><p>Lorikeet never trains on customer data.</p></div>
+      <div class="brow"><div class="k">Encrypted</div><p>TLS 1.3 in transit and AES-256 at rest.</p></div>
+      <div class="brow"><div class="k">Isolated and tested</div><p>Tenant isolation via row-level security, and third-party penetration testing.</p></div>
+    </div>
+  </div>
+  <div class="stats3">
+    <div class="stat"><div class="fig">4</div><p>security attestations: SOC 2 Type 2, ISO 27001:2022, HIPAA and GDPR.</p></div>
+    <div class="stat"><div class="fig">5</div><p>channels: chat, email, voice, SMS and WhatsApp, plus an SDK.</p></div>
+    <div class="stat"><div class="fig">4</div><p>native integrations: Zendesk, Intercom, Front and Kustomer, plus internal APIs.</p></div>
+  </div>
+  <div class="good prodcta"><div class="cap">Not a black box</div><p>Security reports are at trust.lorikeetcx.ai. Lorikeet holds SOC 2 Type 2, ISO 27001:2022, HIPAA and GDPR attestations and never trains on customer data.</p></div>
+  <div class="foot"><span>Security reports: trust.lorikeetcx.ai</span><span class="r"><a href="https://trust.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">trust.lorikeetcx.ai</a><span class="pn"></span></span></div>
+</section>
+
+<!-- 7 CLOSING / BACK -->
+<section class="page cover">
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <div class="closing spectrum2" style="height:auto;min-height:720px">
+    <div class="rpill" style="align-self:flex-start;background:#FFFFFF;color:var(--blue);border-radius:999px;padding:9px 15px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1">TRY LORIKEET</div>
+    <div>
+      <h2>If customers are leaving quietly, we should talk.</h2>
+      <p style="font-size:13.5px;line-height:1.6;max-width:560px;margin-top:18px;opacity:.95">Lorikeet offers a 30-day free trial. Sign up with a work email, and Coach, Lorikeet’s setup agent, guides you through setting up your first concierge. Prefer a walkthrough? Book a demo.</p>
+      <div class="btns">
+        <a class="btn" href="https://www.lorikeetcx.ai/get-a-demo?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=get-a-demo">Get a demo</a>
+        <a class="btn o" href="https://app.lorikeetcx.ai/sign-up?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=start-free-trial">Start free trial</a>
+      </div>
+    </div>
+  </div>
+  <div class="bgrid" style="grid-template-columns:1fr 1fr">
+    <div class="stat"><div class="cap">Get in touch</div><p>contact@lorikeetcx.ai<br>lorikeetcx.ai/get-a-demo</p></div>
+    <div class="stat"><div class="cap">Company</div><p>Lorikeet is operated by Operator Technologies AI Pty Ltd (ABN 53 669 390 149).</p></div>
+  </div>
+  <div class="foot"><span>lorikeetcx.ai</span><span class="r"><a href="https://www.lorikeetcx.ai/?utm_source=lorikeet&amp;utm_medium=pdf&amp;utm_campaign=brochure&amp;utm_content=page-footer">lorikeetcx.ai</a><span class="pn"></span></span></div>
+</section>
+<script>/* brandkit layout guard: flags content that runs past its slide frame or into a page footer; render.py prints it */
+addEventListener('load',function(){setTimeout(function(){var bad=[];
+document.querySelectorAll('.s .f, .page').forEach(function(box,i){var pg=box.classList.contains('page'),b=box.getBoundingClientRect();
+var lim=function(el){if(!pg)return b.bottom+2;var c=el.parentElement.closest('.pnl')||box,f=c.querySelector('.foot');return f?f.getBoundingClientRect().top-4:c.getBoundingClientRect().bottom-24};
+var hit=[].find.call(box.querySelectorAll('*'),function(el){if(el.closest('.foot,.pn')||el.querySelector('.foot')||el.classList.contains('pnl'))return false;var cs=getComputedStyle(el);if(cs.position==='absolute'||cs.position==='fixed'||cs.display==='none')return false;var e=el.getBoundingClientRect();return e.height>0&&(e.bottom>lim(el)||e.right>b.right+2)});
+if(hit)bad.push((pg?'page ':'slide ')+(i+1)+' ('+String(hit.className||hit.tagName).slice(0,24)+')')});
+document.documentElement.setAttribute('data-overflow',bad.join(', ')||'none')},400)});
+</script>
+</body>
+</html>

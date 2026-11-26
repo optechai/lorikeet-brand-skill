@@ -1,0 +1,224 @@
+/* Lorikeet report PDF system (brand-profile: report). The page system used by report PDFs, one-pagers and brochures.
+   Copied from lorikeet-reports/reports/ghosted/pdf-source/report.css (origin/main, Nov 2026).
+   Page size: A4 only (794 x 1123 CSS px at 96dpi; the Ghosted Letter system adapted to A4 with the same margins and furniture).
+   html[data-size=a4-landscape] is for landscape A4 sheets (the bifold).
+   Bleed and crop marks: render.py --bleed 3 (or ?bleed=3). No box-shadows in print: .card prints flat (see the override below).
+   Fonts: no @font-face here. Installed PP Cirka / ABC Ginto are used; otherwise the fallbacks. render.py --fontdir
+   injects local licensed files at render time; never bundle font files with this template. */
+@page{size:A4;margin:0}
+:root{--pw:794px;--ph:1123px}
+html[data-size=a4-landscape]{--pw:1123px;--ph:794px}
+/* Georgia has old-style figures; the fallback takes digits from Times New Roman (lining) so numbers sit level */
+@font-face{font-family:'LK Lining Figures';src:local('Times New Roman'),local('TimesNewRomanPSMT'),local('Times');unicode-range:U+0030-0039}
+html.fallback-fonts{--serif:'LK Lining Figures',Georgia,'Times New Roman',serif;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif}
+
+:root{
+  --blue:#4348DC;--blue-50:#ECECFB;--blue-25:#F6F6FD;--lav:#CDCEF3;--pink:#E04BD6;
+  --ink:#1A1A1A;--muted:#555555;--soft:#8A8A8A;--rule:#E3E3E6;--panel:#F2F2F3;
+  --serif:'PP Cirka','LK Lining Figures',Georgia,'Times New Roman',serif;--sans:'ABC Ginto','ABC Ginto Normal','Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:var(--sans);color:var(--ink);background:#FAFAFA;-webkit-font-smoothing:antialiased}
+
+.page{width:var(--pw);height:var(--ph);position:relative;overflow:hidden;page-break-after:always;break-after:page;
+  background-color:#FAFAFA;background-image:radial-gradient(#D9D9DE 1.3px,transparent 1.5px);background-size:28px 28px;background-position:14px 14px;
+  padding:110px 56px 80px}
+.page:last-child{page-break-after:auto;break-after:auto}
+.logo{position:absolute;top:44px;left:56px;height:19px}
+.runhead{position:absolute;top:47px;right:56px;font-size:10px;color:var(--soft);letter-spacing:.01em}
+.foot{position:absolute;bottom:40px;left:56px;right:56px;display:flex;justify-content:space-between;font-size:10px;color:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.foot a{color:inherit;text-decoration:none}.foot .r{display:flex;gap:14px}
+
+.spectrum{background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) center/cover}
+.spectrum2{background:url(../../assets/grounds/lorikeet-spectrum-cta.jpg) center/cover}
+
+.eyepill{display:inline-block;background:var(--blue-50);color:var(--blue);border-radius:999px;padding:7px 13px;font-size:9.5px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;line-height:1}
+h2.title{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.08;letter-spacing:-.025em;margin-top:16px;max-width:640px}
+.lead{margin-top:14px;font-size:14.5px;line-height:1.5;font-weight:500;color:var(--ink);max-width:640px}
+p.t{font-size:12.5px;line-height:1.62;color:var(--muted)}
+p.t+p.t{margin-top:9px}
+.fig{font-family:var(--serif);color:var(--blue);font-weight:400;letter-spacing:-.03em;line-height:1;font-variant-numeric:lining-nums}
+
+.panel{background:var(--panel);border-radius:22px;padding:24px 26px}
+.card{background:#fff;border-radius:20px;box-shadow:0 4px 32px rgba(0,0,0,.06);padding:22px 24px}
+.cap{font-size:10px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--soft)}
+.legend{display:flex;gap:16px;font-size:10.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+.fh{margin-top:16px;background:var(--blue-25);border-radius:16px;padding:14px 18px;font-size:12.5px;line-height:1.58;color:var(--ink)}
+.fh b{font-weight:700;color:var(--blue)}
+.interp{margin-top:12px;border-left:3px solid var(--pink);background:#fff;border-radius:0 14px 14px 0;padding:12px 16px;font-size:12.5px;line-height:1.58;color:var(--ink)}
+.interp b{font-weight:700}
+
+/* hero duo */
+.duo{margin-top:20px;border-radius:22px;padding:24px 30px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end}
+.duo>div+div{border-left:1px solid rgba(255,255,255,.5);padding-left:28px}
+.duo b{display:block;font-family:var(--serif);font-weight:400;font-size:76px;line-height:.9;letter-spacing:-.035em}
+.duo p{margin-top:10px;font-size:12px;line-height:1.45;max-width:260px}
+
+/* tables */
+table.dt{width:100%;border-collapse:collapse;font-size:11.5px}
+table.dt th{text-align:left;font-weight:500;color:var(--soft);font-size:10.5px;line-height:1.3;vertical-align:bottom;padding:0 0 8px;border-bottom:1px solid var(--rule)}
+table.dt td{padding:7px 0;border-bottom:1px solid var(--rule);color:var(--ink)}
+table.dt tr:last-child td{border-bottom:none}
+table.dt .n{text-align:right;font-variant-numeric:tabular-nums}
+table.dt th.n{text-align:right}
+
+/* cover */
+.cover{padding-top:118px}
+.cover .logo{height:28px;top:58px}
+.cover .crpill{position:absolute;top:56px;right:56px;background:#EDEDEF;border-radius:999px;padding:10px 16px;font-size:9.5px;font-weight:600;letter-spacing:.1em;color:var(--soft);line-height:1}
+.cover .crpill span{color:var(--ink);letter-spacing:.02em}
+.hero{height:640px;border-radius:28px;padding:42px 46px;color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.hero .rpill{align-self:flex-start;background:#fff;color:var(--blue);border-radius:999px;padding:9px 15px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:66px;line-height:1;letter-spacing:-.03em}
+.hero .sub{margin-top:16px;font-family:var(--serif);font-size:23px;line-height:1.25;letter-spacing:-.015em;max-width:520px;opacity:.95}
+.hero .by{margin-top:34px;font-size:12.5px;line-height:1.5;max-width:420px;opacity:.95}
+.stats3{margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat{background:var(--panel);border-radius:20px;padding:20px 22px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.stat .fig{font-size:32px}
+.stat p{font-size:11px;line-height:1.45;color:var(--muted)}
+
+/* takeaways */
+.tk{margin-top:26px;padding:6px 26px}
+.tkrow{display:grid;grid-template-columns:28px 1fr 64px;gap:18px;padding:40px 0;border-bottom:1px solid #E1E1E4;align-items:start}
+.tkrow:last-child{border-bottom:none}
+.tkrow .no{font-size:10.5px;color:var(--pink);font-weight:500;padding-top:12px}
+.tkrow .fig{font-size:54px}
+.tkrow .txt{margin-top:14px}
+.tkrow .txt .h{font-size:16.5px;line-height:1.4;font-weight:500;color:var(--ink)}
+.tkrow .txt p{margin-top:8px;font-size:13px;line-height:1.6;color:var(--muted)}
+.tkrow svg{width:64px;height:64px;margin-top:4px}
+
+/* column chart */
+.colchart{position:relative;height:200px;margin:30px 0 0 34px;border-bottom:1px solid #CFCFD4}
+.colchart .gl{position:absolute;left:0;right:0;border-top:1px dashed #E6E6EA}
+.colchart .gl span{position:absolute;left:-34px;top:-7px;font-size:9.5px;color:var(--soft);width:26px;text-align:right}
+.groups{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:0 30px;align-items:end}
+.grp{display:flex;gap:10px;align-items:flex-end;height:100%;justify-content:center}
+.bar{width:64px;position:relative;border-radius:8px 8px 0 0}
+.bar b{position:absolute;top:-19px;left:-10px;right:-10px;text-align:center;font-size:12px;font-weight:500;color:var(--ink)}
+.bar.w{background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) 30% 60%/600px}
+.bar.o{background:var(--lav)}
+.collabels{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:0 30px;margin:8px 0 0 34px;font-size:11px;color:var(--muted);text-align:center}
+
+/* dumbbell */
+.dbrow{display:grid;grid-template-columns:96px 1fr 80px;gap:14px;align-items:center;padding:12px 0}
+.dbrow .lbl{font-size:12px;font-weight:500}
+.dbt{position:relative;height:26px}
+.dbt .ax{position:absolute;left:0;right:0;top:12px;height:2px;background:#ECECEF;border-radius:2px}
+.dbt .ln{position:absolute;top:10px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--lav),var(--pink))}
+.dbt .d{position:absolute;top:2px;width:22px;height:22px;margin-left:-11px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #DDDDE2}
+.dbt .d.e{background:var(--pink)}.dbt .d.n{background:var(--lav)}
+.dbt .v{position:absolute;top:-15px;font-size:10.5px;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.dbrow .lift{font-family:var(--serif);font-size:22px;color:var(--blue);text-align:right;letter-spacing:-.02em;line-height:1}
+.dbrow .lift small{display:block;font-family:var(--sans);font-size:9.5px;color:var(--soft);letter-spacing:0;margin-top:3px}
+.axis{position:relative;height:16px;margin:4px 94px 0 110px;border-top:1px solid #E1E1E4}
+.axis span{position:absolute;top:5px;font-size:9.5px;color:var(--soft);transform:translateX(-50%)}
+
+/* horizontal bars */
+.hb{display:grid;grid-template-columns:200px 1fr 50px;gap:14px;align-items:center;padding:7px 0}
+.hb .lbl{font-size:12px;line-height:1.3;color:var(--ink)}
+.hb .tr{height:18px;background:#ECECEF;border-radius:5px;position:relative;overflow:hidden}
+.hb .fl{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--lav)}
+.hb .fl.hi{background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) 20% 50%/700px}
+.hb .fl.blue{background:var(--blue)}
+.hb .val{font-size:12.5px;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.hbaxis{position:relative;height:16px;margin-left:214px;margin-right:64px;border-top:1px solid #E1E1E4;margin-top:6px}
+.hbaxis span{position:absolute;top:5px;font-size:9.5px;color:var(--soft);transform:translateX(-50%)}
+
+.callout{border-radius:18px;padding:18px 22px;color:#fff;display:flex;gap:18px;align-items:center}
+.callout b{font-family:var(--serif);font-weight:400;font-size:46px;line-height:.9;flex-shrink:0;letter-spacing:-.03em}
+.callout p{font-size:12px;line-height:1.45}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+
+/* implications */
+.impl{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid #E1E1E4}
+.impl:last-child{border-bottom:none}
+.impl .no{font-family:var(--serif);font-size:24px;color:var(--pink);line-height:1}
+.impl h3{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.impl p{margin-top:5px;font-size:12.5px;line-height:1.55;color:var(--muted)}
+ul.meth{list-style:none;margin-top:10px}
+ul.meth li{position:relative;padding:7px 0 7px 18px;font-size:12px;line-height:1.55;color:var(--muted);border-bottom:1px solid #E6E6E9}
+ul.meth li:last-child{border-bottom:none}
+ul.meth li::before{content:"";position:absolute;left:2px;top:14px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+
+/* closing */
+.closing{height:600px;border-radius:28px;padding:46px;color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.closing h2{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1.05;letter-spacing:-.03em;max-width:520px}
+.closing .btn{display:inline-flex;align-items:center;background:#fff;color:var(--ink);border-radius:999px;padding:13px 22px;font-size:13px;font-weight:500;margin-top:28px}
+.closing .url{font-size:13px;margin-top:16px;opacity:.95}
+
+/* ---- v2 (30 Oct): 13-page layout ---- */
+.cover .hero{height:600px}
+.hero .chat{display:flex;flex-direction:column;gap:12px;max-width:470px;margin-left:auto}
+.bub{border-radius:16px;padding:12px 15px;font-size:12.5px;line-height:1.45}
+.bub small{display:block;font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px;opacity:.85}
+.bub.pt{align-self:flex-start;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:16px 16px 16px 4px;max-width:330px}
+.bub.co{align-self:flex-end;background:#fff;color:var(--ink);border-radius:16px 16px 4px 16px;max-width:360px}
+.bub.co small{color:var(--blue);opacity:1}
+.stat p{font-size:10.5px}
+
+.note p{font-size:13.2px;line-height:1.66;color:var(--ink);margin-top:12px;max-width:600px}
+.sig{display:flex;gap:14px;align-items:center;margin-top:24px}
+.sig img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.sig b{display:block;font-size:13px;font-weight:600}.sig span{font-size:11.5px;color:var(--muted)}
+.pq{margin-top:26px;border-radius:22px;padding:26px 30px;color:#fff;font-family:var(--serif);font-size:25px;line-height:1.22;letter-spacing:-.015em}
+
+.introgrid{display:grid;grid-template-columns:1fr 230px;gap:30px;margin-top:22px}
+.introgrid p.t{font-size:13px}
+.side{background:var(--panel);border-radius:20px;padding:20px 20px}
+.side ul{list-style:none;margin-top:10px}
+.side li{font-size:11.5px;line-height:1.45;color:var(--ink);padding:7px 0;border-bottom:1px solid #E1E1E4}
+.side li:last-child{border-bottom:none}
+.new{margin-top:16px;border-radius:20px;padding:20px;color:#fff}
+.new .cap{color:#fff;opacity:.9}.new p{margin-top:8px;font-size:12.5px;line-height:1.5}
+
+.seven{margin-top:22px;padding:4px 26px}
+.srow{display:grid;grid-template-columns:30px 190px 1fr;gap:16px;align-items:center;padding:17px 0;border-bottom:1px solid #E1E1E4}
+.srow:last-child{border-bottom:none}
+.srow .no{font-size:10.5px;color:var(--pink);font-weight:500}
+.srow .fig{font-size:44px}
+.srow p{font-size:12.5px;line-height:1.5;color:var(--muted)}
+
+.big{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:end;margin-top:18px;border-radius:22px;padding:22px 28px;color:#fff}
+.big b{font-family:var(--serif);font-weight:400;font-size:76px;line-height:.9;letter-spacing:-.035em}
+.big p{font-size:13px;line-height:1.45;max-width:330px;padding-bottom:4px}
+.moment{margin-top:16px;background:#fff;border-radius:16px;padding:14px 18px;font-size:12.5px;line-height:1.58;color:var(--ink);box-shadow:0 4px 24px rgba(0,0,0,.05)}
+.moment .cap{display:block;margin-bottom:5px;color:var(--pink)}
+.proof{margin-top:14px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;border:1px solid var(--rule);background:#fff;border-radius:16px;padding:12px 18px}
+.proof .cap{color:var(--blue)}.proof p{font-size:12px;line-height:1.5;color:var(--ink)}
+.chcap{margin-top:10px;font-size:10.5px;color:var(--soft);line-height:1.45}
+.lb{display:grid;grid-template-columns:100px 1fr 70px;gap:14px;align-items:center;padding:10px 0}
+.lb .lbl{font-size:12px;font-weight:500}.lb .tr{height:26px;background:#ECECEF;border-radius:6px;position:relative}
+.lb .fl{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:url(../../assets/grounds/lorikeet-spectrum-hero.jpg) 20% 50%/700px}
+.lb .v{font-family:var(--serif);font-size:24px;color:var(--blue);text-align:right;letter-spacing:-.02em}
+.stack{display:flex;height:40px;border-radius:8px;overflow:hidden;margin-top:12px}
+.stack div{height:100%}
+.skey{display:grid;grid-template-columns:repeat(4,auto);gap:6px 18px;margin-top:10px;font-size:10.5px;color:var(--muted)}
+.skey i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.caveat{margin-top:8px;font-size:11px;line-height:1.5;color:var(--soft)}
+
+.cust{margin-top:24px;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:#fff;box-shadow:0 4px 32px rgba(0,0,0,.06)}
+.cust .art{padding:34px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:320px}
+.cust .art b{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1.02;letter-spacing:-.03em}
+.cust .body{padding:30px 30px}
+.cust .body p{font-size:13px;line-height:1.62;color:var(--ink);margin-top:10px}
+.cust .src{margin-top:16px;font-size:10.5px;color:var(--soft);line-height:1.5}
+.good{margin-top:18px;border-radius:20px;padding:20px 24px;color:#fff}
+.good .cap{color:#fff;opacity:.9}.good p{margin-top:8px;font-size:12.5px;line-height:1.55}
+.impl{padding:12px 0}
+.back{height:440px}
+.back h2{font-size:44px}
+.back p.b{font-size:13px;line-height:1.55;max-width:540px;margin-top:16px;opacity:.95}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.bgrid .stat{min-height:0}
+.bgrid .stat p{font-size:11.5px;color:var(--ink);line-height:1.6}
+/* PP Cirka's spaces collapse in PDF text extraction without this, which breaks search, copy-paste and screen readers. */
+h1,h2,h3,.cirka{word-spacing:.09em}
+
+/* print: Chrome prints box-shadows as grey boxes, so cards are flat on paper */
+@media print{.card,.cust,.moment,.q{box-shadow:none !important}}

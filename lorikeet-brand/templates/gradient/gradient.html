@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lorikeet ground maker</title>
+<meta name="brand-profile" content="general">
+<!-- Preview Lorikeet gradient grounds in a browser and copy the CSS. Hues are limited to the brand ground hues.
+     For the reference PNG and SVG, run make_gradient.py with the same preset or hues. -->
+<style>
+:root{--sans:'ABC Ginto','ABC Ginto Normal','Helvetica Neue',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:#1A1A1A;background:#FAFAFA;padding:32px;display:grid;grid-template-columns:320px 1fr;gap:32px;min-height:100vh}
+img.logo{height:24px;margin-bottom:28px}
+label{display:block;font-size:13px;color:#555555;margin:18px 0 6px}
+select,input[type=range]{width:100%}
+select{font:inherit;padding:8px;border-radius:8px;background:#FFFFFF;box-shadow:inset 0 0 0 1px #E3E3E6;border:0}
+.hues{display:flex;flex-wrap:wrap;gap:8px}
+.hues button{width:36px;height:36px;border-radius:50%;border:0;cursor:pointer;outline-offset:3px}
+.hues button.on{outline:2px solid #1A1A1A}
+textarea{width:100%;height:220px;margin-top:6px;font:11px/1.4 Menlo,monospace;padding:10px;border-radius:8px;border:0;background:#F2F2F3;color:#1A1A1A}
+.stage{display:flex;align-items:center;justify-content:center}
+#g{position:relative;overflow:hidden;border-radius:16px;max-width:100%;max-height:calc(100vh - 64px)}
+#g::before{content:"";position:absolute;inset:-60px;filter:blur(var(--blur));background-color:var(--base);background-image:var(--layers)}
+#g::after{content:"";position:absolute;inset:0;opacity:var(--grain);mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='240' height='240' filter='url(%23g)'/></svg>")}
+</style>
+</head>
+<body>
+<aside>
+  <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
+  <label>Preset</label><select id="preset"><option value="">Custom hues</option></select>
+  <label>Hues (pick 1 to 4, in order)</label><div class="hues" id="hues"></div>
+  <label>Angle <span id="av"></span></label><input type="range" id="angle" min="0" max="360" value="135">
+  <label>Grain <span id="gv"></span></label><input type="range" id="grain" min="0" max="30" value="16">
+  <label>Size</label><select id="size"><option>1080x1080</option><option>1080x1350</option><option>1920x1080</option><option>1600x900</option><option>1200x628</option></select>
+  <label>CSS</label><textarea id="css" readonly></textarea>
+</aside>
+<div class="stage"><div id="g"></div></div>
+<script>
+var HUES={"blue": "#6A6DE1", "periwinkle": "#8C8AE6", "violet": "#A374E4", "pink": "#E674E6", "magenta": "#D940BA", "rose": "#F36B8E", "orange": "#F37A47", "red": "#EA5135", "yellow": "#F2D356", "mint": "#D0E6D0"},PRESETS={"spectrum": [["yellow", 0.04, 0.1, 0.16], ["orange", 0.06, 0.92, 0.18], ["orange", 0.22, 0.7, 0.1], ["pink", 0.62, 0.05, 0.18], ["pink", 0.92, 0.08, 0.16], ["periwinkle", 0.45, 0.8, 0.12], ["violet", 0.78, 0.55, 0.1], ["blue", 0.98, 0.98, 0.16]], "warm": [["orange", 0.08, 0.1, 0.34], ["pink", 0.95, 0.08, 0.3], ["rose", 0.55, 0.45, 0.22], ["red", 0.08, 0.95, 0.34], ["magenta", 0.8, 0.95, 0.26]], "violet": [["blue", 0.1, 0.05, 0.34], ["periwinkle", 0.7, 0.1, 0.26], ["violet", 0.3, 0.6, 0.22], ["pink", 0.1, 0.98, 0.34], ["pink", 0.65, 0.92, 0.26]], "sunset": [["pink", 0.02, 0.02, 0.22], ["periwinkle", 0.85, 0.02, 0.24], ["periwinkle", 0.5, 0.15, 0.14], ["yellow", 0.05, 0.7, 0.28], ["yellow", 0.4, 0.98, 0.18], ["orange", 0.98, 0.92, 0.24]], "mint": [["blue", 0.02, 0.6, 0.3], ["periwinkle", 0.2, 0.05, 0.14], ["mint", 0.45, 0.45, 0.2], ["mint", 0.48, 0.95, 0.16], ["yellow", 0.95, 0.5, 0.34]], "blue-pink": [["blue", 0.05, 0.05, 0.36], ["periwinkle", 0.55, 0.25, 0.22], ["violet", 0.4, 0.7, 0.22], ["pink", 0.95, 0.95, 0.38]]},sel=['blue','pink'];
+var $=function(i){return document.getElementById(i)};
+Object.keys(PRESETS).forEach(function(k){var o=document.createElement('option');o.value=o.textContent=k;$('preset').appendChild(o)});
+Object.keys(HUES).forEach(function(k){var b=document.createElement('button');b.title=k;b.style.background=HUES[k];b.dataset.h=k;b.onclick=function(){var i=sel.indexOf(k);if(i>=0)sel.splice(i,1);else if(sel.length<4)sel.push(k);$('preset').value='';draw()};$('hues').appendChild(b)});
+function fromHues(names,angle){var a=angle*Math.PI/180,dx=Math.cos(a),dy=Math.sin(a),k=names.length,out=[];
+ names.forEach(function(n,i){var t=k==1?.5:i/(k-1),s=t-.5,x=.5+s*dx*1.05,y=.5+s*dy*1.05,ox=-dy*.32,oy=dx*.32,sg=i%2?1:-1;
+ out.push([n,x+ox*sg,y+oy*sg,.34]);out.push([n,x-ox*.4,y-oy*.4,.24])});return out}
+function draw(){var p=$('preset').value,sz=$('size').value.split('x').map(Number),W=sz[0],H=sz[1],ang=+$('angle').value,gr=+$('grain').value/100;
+ var blobs=p?PRESETS[p]:fromHues(sel.length?sel:['blue'],ang),diag=Math.hypot(W,H);
+ var layers=blobs.slice().reverse().map(function(b){var h=HUES[b[0]];return 'radial-gradient('+Math.round(b[3]*diag*2)+'px circle at '+Math.round(b[1]*100)+'% '+Math.round(b[2]*100)+'%, '+h+' 0%, '+h+'00 100%)'});
+ var avg=HUES[blobs.reduce(function(a,b){return b[3]>a[3]?b:a})[0]];
+ var g=$('g'),sc=Math.min(1,(innerWidth-420)/W,(innerHeight-64)/H);g.style.width=W*sc+'px';g.style.height=H*sc+'px';
+ g.style.setProperty('--layers',layers.join(','));g.style.setProperty('--base',avg);g.style.setProperty('--blur',(18*sc)+'px');g.style.setProperty('--grain',gr);
+ document.querySelectorAll('.hues button').forEach(function(b){b.classList.toggle('on',!p&&sel.indexOf(b.dataset.h)>=0)});
+ $('av').textContent=ang+' deg';$('gv').textContent=Math.round(gr*100)+'%';
+ $('css').value='/* Lorikeet ground '+(p||sel.join(', '))+' '+W+'x'+H+' */\n.lk-ground{position:relative;overflow:hidden;background:'+avg+'}\n.lk-ground::before{content:"";position:absolute;inset:-60px;filter:blur(18px);background-color:'+avg+';background-image:'+layers.join(',')+'}\n.lk-ground::after{content:"";position:absolute;inset:0;opacity:'+gr+';mix-blend-mode:overlay;background:url(grain.svg)}\n.lk-ground>*{position:relative;z-index:1}';
+}
+['preset','angle','grain','size'].forEach(function(i){$(i).oninput=draw});addEventListener('resize',draw);draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+{
+ "source": "Lorikeet, Ghosted (Nov 2026). 1,000 US adults who left a fintech, insurer or health provider.",
+ "ground": "spectrum",
+ "cards": [
+  {
+   "name": "stat-1x1",
+   "type": "stat",
+   "format": "1:1",
+   "number": "87%",
+   "text": "weren’t contacted before they decided to leave.",
+   "sub": "64% never heard from their provider at all."
+  },
+  {
+   "name": "stat-4x5",
+   "type": "stat",
+   "format": "4:5",
+   "number": "87%",
+   "text": "weren’t contacted before they decided to leave.",
+   "sub": "64% never heard from their provider at all."
+  },
+  {
+   "name": "stat-16x9",
+   "type": "stat",
+   "format": "16:9",
+   "number": "87%",
+   "text": "weren’t contacted before they decided to leave.",
+   "sub": "64% never heard from their provider at all."
+  },
+  {
+   "name": "quote-1x1",
+   "type": "quote",
+   "format": "1:1",
+   "quote": "“Not have to explain myself every single time”",
+   "who": "A Ghosted respondent, on what would have kept them",
+   "ground": "spectrum"
+  },
+  {
+   "name": "quote-4x5",
+   "type": "quote",
+   "format": "4:5",
+   "quote": "“Not have to explain myself every single time”",
+   "who": "A Ghosted respondent, on what would have kept them",
+   "ground": "preset:violet"
+  },
+  {
+   "name": "quote-16x9",
+   "type": "quote",
+   "format": "16:9",
+   "quote": "“Not have to explain myself every single time”",
+   "who": "A Ghosted respondent, on what would have kept them",
+   "ground": "spectrum"
+  },
+  {
+   "name": "chart-1x1",
+   "type": "chart",
+   "format": "1:1",
+   "title": "What customers did before they left",
+   "rows": [
+    [
+     "Used it less",
+     32,
+     true
+    ],
+    [
+     "Asked about fees or how to cancel",
+     24
+    ],
+    [
+     "Moved money out or stopped autopay",
+     22
+    ],
+    [
+     "Contacted them more than once about the same problem",
+     18
+    ],
+    [
+     "Had to explain their situation again",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "chart-4x5",
+   "type": "chart",
+   "format": "4:5",
+   "title": "What customers did before they left",
+   "rows": [
+    [
+     "Used it less",
+     32,
+     true
+    ],
+    [
+     "Asked about fees or how to cancel",
+     24
+    ],
+    [
+     "Moved money out or stopped autopay",
+     22
+    ],
+    [
+     "Contacted them more than once about the same problem",
+     18
+    ],
+    [
+     "Had to explain their situation again",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "chart-16x9",
+   "type": "chart",
+   "format": "16:9",
+   "title": "What customers did before they left",
+   "rows": [
+    [
+     "Used it less",
+     32,
+     true
+    ],
+    [
+     "Asked about fees or how to cancel",
+     24
+    ],
+    [
+     "Moved money out or stopped autopay",
+     22
+    ],
+    [
+     "Contacted them more than once about the same problem",
+     18
+    ],
+    [
+     "Had to explain their situation again",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "compare-1x1",
+   "type": "compare",
+   "format": "1:1",
+   "title": "Customers weighing it up stayed when their provider:",
+   "items": [
+    {
+     "number": "76%",
+     "text": "fixed a problem"
+    },
+    {
+     "number": "40%",
+     "text": "tried to sell them something else"
+    }
+   ],
+   "note": "Directional: bases 59 and 45."
+  },
+  {
+   "name": "compare-4x5",
+   "type": "compare",
+   "format": "4:5",
+   "title": "Customers weighing it up stayed when their provider:",
+   "items": [
+    {
+     "number": "76%",
+     "text": "fixed a problem"
+    },
+    {
+     "number": "40%",
+     "text": "tried to sell them something else"
+    }
+   ],
+   "note": "Directional: bases 59 and 45."
+  },
+  {
+   "name": "compare-16x9",
+   "type": "compare",
+   "format": "16:9",
+   "title": "Customers weighing it up stayed when their provider:",
+   "items": [
+    {
+     "number": "76%",
+     "text": "fixed a problem"
+    },
+    {
+     "number": "40%",
+     "text": "tried to sell them something else"
+    }
+   ],
+   "note": "Directional: bases 59 and 45."
+  },
+  {
+   "name": "bento-1x1",
+   "type": "bento",
+   "format": "1:1",
+   "items": [
+    {
+     "number": "72%",
+     "text": "took a week or longer to leave"
+    },
+    {
+     "number": "79%",
+     "text": "did something their provider could see"
+    },
+    {
+     "number": "87%",
+     "text": "weren’t contacted before they decided"
+    },
+    {
+     "number": "84%",
+     "text": "named one thing that would have kept them"
+    }
+   ],
+   "ground": "spectrum"
+  },
+  {
+   "name": "bento-4x5",
+   "type": "bento",
+   "format": "4:5",
+   "items": [
+    {
+     "number": "72%",
+     "text": "took a week or longer to leave"
+    },
+    {
+     "number": "79%",
+     "text": "did something their provider could see"
+    },
+    {
+     "number": "87%",
+     "text": "weren’t contacted before they decided"
+    },
+    {
+     "number": "84%",
+     "text": "named one thing that would have kept them"
+    }
+   ],
+   "ground": "preset:violet"
+  },
+  {
+   "name": "bento-16x9",
+   "type": "bento",
+   "format": "16:9",
+   "items": [
+    {
+     "number": "72%",
+     "text": "took a week or longer to leave"
+    },
+    {
+     "number": "79%",
+     "text": "did something their provider could see"
+    },
+    {
+     "number": "87%",
+     "text": "weren’t contacted before they decided"
+    },
+    {
+     "number": "84%",
+     "text": "named one thing that would have kept them"
+    }
+   ],
+   "ground": "spectrum"
+  }
+ ]
+}
