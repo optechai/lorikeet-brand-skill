@@ -97,7 +97,7 @@ Calls to action are conversational ("If [specific pain point], we should talk.")
 The logo is a four-petal mark (Pink #FF29E5, Blue #4348DC, Red #EA4921, Yellow #FACB12) beside the Lorikeet wordmark. The wordmark in the downloadable files is drawn in #1A1A1A. The logo is always used as a file: the wordmark is custom lettering, not a typeface, so typing "Lorikeet" in Cirka, Ginto or any font next to the mark is a fake lockup.
 
 - **Clear space:** half the logo height on every side.
-- **Minimum size:** Screen: 24px tall. Print: the logo lockup (mark plus wordmark) at least 15mm wide (about 3.1mm tall; the PDF templates run it at 24 to 28mm wide). The icon alone (mark without wordmark): at least 5mm wide in print (about 6.4mm tall), proportional to the lockup minimum (to confirm with the Lorikeet team).
+- **Minimum size:** Screen: 24px tall. Print: the logo lockup (mark plus wordmark) at least 15mm wide (about 3.1mm tall; the PDF templates run it at 24 to 28mm wide). The icon alone (mark without wordmark): at least 5mm wide in print (about 6.4mm tall), proportional to the lockup minimum.
 
 | Variant | Use on | Files |
 |---|---|---|
