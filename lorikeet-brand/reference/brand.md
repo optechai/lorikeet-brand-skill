@@ -13,7 +13,7 @@ This section is the brief for any AI assistant (ChatGPT, Gemini, Claude or anoth
 
 The 14 patterns (each links to a render of the finished slide; match it):
 
-- **cover** ([render](https://framerusercontent.com/assets/mvVkxX2781kqPA8CA7eyofCI0nM.png)): Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
+- **cover** ([render](https://framerusercontent.com/assets/N1UgHsUtsmWgUte0rjlzHivf3x0.png)): Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble holding only a verbatim quote (no label).
 - **brief** ([render](https://framerusercontent.com/assets/yP7yqTAFk8yw6rD09pHU04oLc.png)): Idea in brief: Cirka title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
 - **findings** ([render](https://framerusercontent.com/assets/ZK6iGZlIAEOia9YiY6uoVbBS1LU.png)): Key findings: six white cards on the full-bleed spectrum, each a blue Cirka figure, a pink ring or bar glyph and one short line.
 - **section** ([render](https://framerusercontent.com/assets/tXKxrQMFB695ekGQf3utk8YWiZ0.png)): Chapter opener: centred big Cirka heading (92px) and one lede line on the dotted ground.
@@ -41,6 +41,7 @@ A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, 
 - [ ] Blue #4348DC is the one accent; text is Ink #1A1A1A or Muted #4D4D4D / #555555.
 - [ ] Closing slide: Get a demo (white, first) and Start free trial, links with utm_source, utm_medium, utm_campaign and utm_content.
 - [ ] One pill only: the white date or document-type pill on the cover, top right, level with the logo. No other slide has a pill.
+- [ ] The cover chat bubble or quote card holds only the quote: no label or uppercase speaker line above it.
 - [ ] No em dashes or en dashes.
 
 **Never**
@@ -554,7 +555,8 @@ Website images are 1:1 squares (the /product/coach page is the only exception). 
 - Pull quote: a spectrum block with white serif text and a 14px Ginto cite. Verbatim grid: 3 columns of white cards with a 1px #EFEFF3 edge, serif text, curly quotes, no attribution.
 - Implications: serif pink number, serif heading, muted text. Methodology: a two-column white card (web, slides) or a list with 6px Blue dots (PDF).
 - Closing CTA: cta-spectrum block, radius 24 to 28, white serif heading, paired pills: filled white with Ink text first (Get a demo), ghost (white 16% fill, 1px white 60% ring) second (Start free trial).
-- Chat bubbles (covers only): agent rgba(255,255,255,.18) with a 1px white 50% ring, radius 16 16 16 4; customer white with Ink text, radius 16 16 4 16; tiny uppercase speaker label.
+- Chat bubbles (covers only): agent rgba(255,255,255,.18) with a 1px white 50% ring, radius 16 16 16 4; customer white with Ink text, radius 16 16 4 16.
+- Cover quote cards and chat bubbles carry only the quote: no label, no uppercase speaker or section line (no "In their own words").
 
 **Tables**
 

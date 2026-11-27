@@ -1345,12 +1345,12 @@
   {
    "id": "slide-pattern-cover",
    "kind": "slide-pattern",
-   "use": "Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.",
+   "use": "Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble holding only a verbatim quote (no label).",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
      "file": "lorikeet-slide-cover.png",
-     "url": "https://framerusercontent.com/assets/mvVkxX2781kqPA8CA7eyofCI0nM.png",
+     "url": "https://framerusercontent.com/assets/N1UgHsUtsmWgUte0rjlzHivf3x0.png",
      "format": "png",
      "px": [
       1600,

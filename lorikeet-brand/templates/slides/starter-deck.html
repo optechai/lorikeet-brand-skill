@@ -58,7 +58,6 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 .cover .deck{margin-top:22px;font-family:var(--serif);font-size:36px;line-height:1.2;letter-spacing:-.01em;opacity:.92}
 .cover .bot{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:end}
 .bub{border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:22px;line-height:1.4;background:rgba(255,255,255,.18);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);color:#FFFFFF}
-.bub small{display:block;font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;margin-bottom:6px;opacity:.85}
 /* brief */
 .brief{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;flex:1}
 .brief div{background:var(--panel);border-radius:20px;padding:44px 44px}
@@ -137,14 +136,14 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 .btn.g{background:rgba(255,255,255,.16);color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
 </style></head><body>
 
-<!-- PATTERN 1: cover. Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
-     Golden render: https://framerusercontent.com/assets/mvVkxX2781kqPA8CA7eyofCI0nM.png
-     FILL: .cover-pill at the top right (date or document type, e.g. November 2026 Report; the ONLY pill in the deck), h1 headline (up to 8 words), .deck line, optional .bub chat bubble (label + one verbatim quote; delete the div if none) -->
+<!-- PATTERN 1: cover. Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble holding only a verbatim quote (no label).
+     Golden render: https://framerusercontent.com/assets/N1UgHsUtsmWgUte0rjlzHivf3x0.png
+     FILL: .cover-pill at the top right (date or document type, e.g. November 2026 Report; the ONLY pill in the deck), h1 headline (up to 8 words), .deck line, optional .bub chat bubble (one verbatim quote only, no label; delete the div if none) -->
 <section class="s sp cover" data-pattern="cover"><div class="bg img1"></div><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg"/>
 <!-- FILL --><span class="cover-pill">November 2026 Report</span><div class="f"><div></div><div class="bot"><div>
 <!-- FILL --><h1>Most customers give weeks of warning before they leave.</h1>
 <!-- FILL --><div class="deck">What Customers Do Before They Leave, and Why Brands Miss It</div></div>
-<!-- FILL --><div class="bub"><small>In their own words</small>“had reached out to me immediately i made my complaint to the brand, instead they decided to reply my message weeks after”</div></div></div></section>
+<!-- FILL --><div class="bub">“had reached out to me immediately i made my complaint to the brand, instead they decided to reply my message weeks after”</div></div></div></section>
 
 <!-- PATTERN 2: brief. Idea in brief: Cirka title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
      Golden render: https://framerusercontent.com/assets/yP7yqTAFk8yw6rD09pHU04oLc.png

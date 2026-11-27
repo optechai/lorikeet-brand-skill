@@ -27,7 +27,6 @@
    "title": "Most customers give weeks of warning before they leave.",
    "deck": "What Customers Do Before They Leave, and Why Brands Miss It",
    "bubble": {
-    "label": "In their own words",
     "text": "“had reached out to me immediately i made my complaint to the brand, instead they decided to reply my message weeks after”"
    }
   },
@@ -284,7 +283,6 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 .cover .deck{margin-top:22px;font-family:var(--serif);font-size:36px;line-height:1.2;letter-spacing:-.01em;opacity:.92}
 .cover .bot{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:end}
 .bub{border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:22px;line-height:1.4;background:rgba(255,255,255,.18);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);color:#FFFFFF}
-.bub small{display:block;font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;margin-bottom:6px;opacity:.85}
 /* brief */
 .brief{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;flex:1}
 .brief div{background:var(--panel);border-radius:20px;padding:44px 44px}
@@ -381,7 +379,7 @@ var ring=function(v){return '<svg class="glyph" viewBox="0 0 56 56" aria-hidden=
 var bars=function(a){var h=function(v){return (v/Math.max(a[0],a[1])*40.4).toFixed(1)};return '<svg class="glyph" viewBox="0 0 56 56" aria-hidden="true"><rect x="12" y="'+(52-h(a[0]))+'" width="12" height="'+h(a[0])+'" class="g-bar"/><rect x="32" y="'+(52-h(a[1]))+'" width="12" height="'+h(a[1])+'" class="g-bar dim"/><line x1="6" y1="52.5" x2="50" y2="52.5" class="g-base"/></svg>'};
 var link=function(url,content){var u=D.utm||{};return url+'?utm_source='+encodeURIComponent(u.source||'lorikeet')+'&amp;utm_medium='+encodeURIComponent(u.medium||'deck')+'&amp;utm_campaign='+encodeURIComponent(u.campaign||'lorikeet-deck')+'&amp;utm_content='+content};
 var R={
- cover:function(s){return sp('cover','img1',(s.pill?'<span class="cover-pill">'+e(s.pill)+'</span>':'')+'<div class="f"><div></div><div class="bot"><div><h1>'+e(s.title)+'</h1><div class="deck">'+e(s.deck)+'</div></div>'+(s.bubble?'<div class="bub"><small>'+e(s.bubble.label)+'</small>'+e(s.bubble.text)+'</div>':'<div></div>')+'</div></div>')},
+ cover:function(s){return sp('cover','img1',(s.pill?'<span class="cover-pill">'+e(s.pill)+'</span>':'')+'<div class="f"><div></div><div class="bot"><div><h1>'+e(s.title)+'</h1><div class="deck">'+e(s.deck)+'</div></div>'+(s.bubble?'<div class="bub">'+e(s.bubble.text)+'</div>':'<div></div>')+'</div></div>')},
  brief:function(s){return dot('',head(s)+'<div class="brief">'+s.panels.map(function(p){return '<div><b>'+e(p.label)+'</b><p>'+e(p.text)+'</p></div>'}).join('')+'</div>')},
  findings:function(s){return sp('','img1','<div class="f"><div class="kf">'+s.items.map(function(x){return '<div class="fd">'+(x.bars?bars(x.bars):ring(x.ring))+'<div class="n">'+e(x.number)+'</div><p>'+e(x.text)+'</p></div>'}).join('')+'</div></div>')},
  section:function(s){return dot('chap','<h2>'+e(s.title)+'</h2>'+(s.lede?'<p>'+e(s.lede)+'</p>':''))},
