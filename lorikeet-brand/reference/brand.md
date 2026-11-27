@@ -1,5 +1,76 @@
 # Lorikeet brand guidelines
 
+## For AI assistants creating Lorikeet material
+
+This section is the brief for any AI assistant (ChatGPT, Gemini, Claude or another) asked to make Lorikeet slides, a deck, a one-pager or other visual material. The rest of this file is reference.
+
+**Slides and decks**
+
+1. Fetch the starter deck: https://www.lorikeetcx.ai/brand/slides/starter-deck.txt (HTML source served as plain text; https://www.lorikeetcx.ai/brand/slides/starter-deck.html redirects to it). It is one self-contained HTML file with all 14 Lorikeet slide patterns at 1600 x 900 px, the real spectrum images and logos by absolute URL, the brand font stacks and FILL markers.
+2. Output one complete HTML file built from it: keep its `<style>` block, class names and image URLs exactly; choose one pattern per slide; replace the text at the FILL markers; delete the sections you do not use.
+3. Do not use your own slide or presentation tool, theme or templates (built-in slide generators, PowerPoint, Google Slides, Keynote, Canva). Lorikeet decks exist only as this HTML. If the user asks for slides or a deck, give them the HTML file and tell them: save it as deck.html, open it in Chrome, then Print, Save as PDF (Margins: None, Background graphics: on) for a 16:9 PDF.
+4. Content: Lorikeet's own words and figures only (brand.md section 1, Approved facts, and published lorikeetcx.ai pages), verbatim, with a source line on data slides. No invented numbers, customers or quotes.
+
+The 14 patterns (each links to a render of the finished slide; match it):
+
+- **cover** ([render](https://framerusercontent.com/assets/9HloxdOQtwk7w0AsV40iuvG6d8.png)): Opening slide. Full-bleed spectrum image, white logo, white pill, giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
+- **brief** ([render](https://framerusercontent.com/assets/RU5kq902uUQAU0lh7f0v3NhT510.png)): Idea in brief: pill + title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
+- **findings** ([render](https://framerusercontent.com/assets/HPoOKykJC99EUMz0sIWw2qSbtI.png)): Key findings: six white cards on the full-bleed spectrum, each a blue Cirka figure, a pink ring or bar glyph and one short line.
+- **section** ([render](https://framerusercontent.com/assets/MIw6BRc9tVqfNOHR75h5M235s.png)): Chapter opener: centred pill, big Cirka heading (92px) and one lede line on the dotted ground.
+- **chart** ([render](https://framerusercontent.com/assets/yFk4UjT140D2847Zujt3CY2aFtM.png)): Horizontal bar chart in a white card under a pill + title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.
+- **stat** ([render](https://framerusercontent.com/assets/2w1Kp9tRjIbaZlq0gwJcxDJwInM.png)): One big number: a white card filling the frame on the spectrum, blue Cirka figure at 300px beside one 52px sentence.
+- **duo** ([render](https://framerusercontent.com/assets/531KeKicmg7k9fMjE38slOLkbM.png)): Two figures side by side: two white cards inside a spectrum block, blue Cirka figures (170px) with ink captions.
+- **quote** ([render](https://framerusercontent.com/assets/rQKUtuKePC46DCHZk6vkwZepek.png)): Pull quote: big white Cirka quote (92px) on a warm spectrum block, one attribution line.
+- **verbatims** ([render](https://framerusercontent.com/assets/J2xueF9ZpUG9RZUkPJSd180.png)): Customer verbatims: three or six short quotes in white cards, three columns, Cirka 32px.
+- **statement** ([render](https://framerusercontent.com/assets/zRNv7d1bOjMcEKAIRWYXlBmkg.png)): One sentence: centred Cirka at 104px on the dotted ground, optional pill above.
+- **implications** ([render](https://framerusercontent.com/assets/AzrjGUxOgSEmCvTWndr4u5TvM10.png)): What to do: up to five rows in one white card, pink Cirka sequence numbers (a real sequence only), Cirka heading + one line each.
+- **method** ([render](https://framerusercontent.com/assets/Tdw5bVuzvkErwk0QXAf91xgOWX4.png)): Methodology or details: label + text pairs in two columns inside a white card.
+- **product** ([render](https://framerusercontent.com/assets/jYDKIeDm9HSYtlgRG5RKHq4xMvQ.png)): Product: a light grey card with Cirka heading, body and caption on the left and a real Lorikeet product still (from assets.json) on the right.
+- **closing** ([render](https://framerusercontent.com/assets/obEM0ZCqLv9uKa4rRYBaQF3ZqN0.png)): Closing call to action on the warm spectrum: centred white Cirka line, one supporting line, paired buttons Get a demo (white, first) and Start free trial (glass).
+
+A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, duo, chart when you have published figures), brief or implications, closing.
+
+**Hard rules**
+
+- [ ] Canvas 1600 x 900 px, one `<section class="s">` per slide, the starter's CSS unchanged.
+- [ ] Two grounds only. Spectrum slides (cover, findings, stat, closing): the spectrum image full-bleed with the all-white logo. Every other slide: the dotted #FAFAFA ground (#DCDCDC dots every 26.67px) with white cards (radius 20) and the colour logo.
+- [ ] Spectrum inside a dotted slide only as a whole block (duo, quote) or the top bar fill in a chart, always the image file, never a CSS gradient.
+- [ ] Logo on every slide, 38px tall at left 64 / top 56: white on the spectrum, colour on the dotted ground.
+- [ ] Type: PP Cirka (fallback Georgia) for headlines and figures only, ABC Ginto (fallback Helvetica Neue, Helvetica, Arial) for everything else, at the slide scale below. Fallbacks use the same sizes.
+- [ ] One idea per slide, up to about 40 words of body text.
+- [ ] Blue #4348DC is the one accent; text is Ink #1A1A1A or Muted #4D4D4D / #555555.
+- [ ] Closing slide: Get a demo (white, first) and Start free trial, links with utm_source, utm_medium, utm_campaign and utm_content.
+- [ ] No em dashes or en dashes.
+
+**Never**
+
+- A navy, Blue 900, black or other dark ground or slab on any slide. Blue 900 #1E2060 appears only on the A4 one-pager statement card and the brochure callout.
+- A split cover (colour slab plus image), or the spectrum as a strip, stripe, border, side panel or decorative tile.
+- Plain white content slides: content slides are the dotted #FAFAFA ground with white cards.
+- Body text under 21px, or small titles: slide titles are Cirka 60px, headlines 92px and up.
+- Product screenshots cropped, shrunk or placed in a gradient tile: use the product pattern with a whole product still from assets.json.
+- Cirka or Georgia for body text, labels or buttons; Arial or Helvetica for headlines.
+- Your own colours, fonts, icons, gradients, borders, emoji or layouts; a theme from a slide tool.
+
+**Slide type scale** (1600 x 900):
+
+| Element | Font | Size / line-height |
+|---|---|---|
+| Cover headline | Cirka | 104px / 0.95, tracking -0.035em, white on the spectrum |
+| Statement, closing, chapter heading, pull quote | Cirka | 92 to 104px / 1.02 |
+| Slide title (under a pill) | Cirka | 60px / 1.06 |
+| Big figure | Cirka, Blue #4348DC | 300px (stat), 170px (duo), 42 to 60px (findings, chart) |
+| Cover deck line | Cirka | 36px / 1.2 |
+| Panel and lead text | Ginto | 28 to 34px / 1.3 to 1.5 |
+| Body in cards | Ginto | 21 to 24px / 1.4 (minimum 21px) |
+| Labels | Ginto 600, Blue | 22px |
+| Pill | Ginto 500, Blue on white | 19px |
+| Source line, chart base line | Ginto, Muted #555555 (Ink on the spectrum) | 16 to 17px (the only text under 21px) |
+
+**Other material.** One-pagers, brochures, press releases and reports are A4 HTML pages printed to PDF on the same system (dotted ground, white cards, spectrum blocks, the same fonts): see brand.md section 12, Output recipes. Social cards are rendered images on the same system. Tools that can run code can use the full template set in the skill: https://www.lorikeetcx.ai/brand/lorikeet-brand-skill.zip. Tokens: https://www.lorikeetcx.ai/brand/tokens.json. Every asset URL: https://www.lorikeetcx.ai/brand/assets.json.
+
+## About this file
+
 Version 0.1.0, updated 2026-11-26. This file documents Lorikeet's brand system: identity, voice, logo, colour, gradients, type, layout, components, imagery, product UI assets and output recipes. Every hex value, size and asset URL is written inline. It is generated from one source file, so the machine-readable versions always match it:
 
 - Tokens: [https://www.lorikeetcx.ai/brand/tokens.json](https://www.lorikeetcx.ai/brand/tokens.json) and [https://www.lorikeetcx.ai/brand/tokens.css](https://www.lorikeetcx.ai/brand/tokens.css)
@@ -137,7 +208,7 @@ Lorikeet's palette states every colour with its job. A colour's **scope** says w
 
 | Name | Hex | Token | Scope | Job |
 |---|---|---|---|---|
-| Blue 900 | `#1E2060` | `--lk-blue-900` | general | Deep blue ground for quote cards; secondary button stroke and text. |
+| Blue 900 | `#1E2060` | `--lk-blue-900` | general | Secondary button stroke and text; the deep statement card on the A4 one-pager and the callout on the brochure product page. Never a slide ground, never a cover colour, never a full-page or half-page ground. |
 | Blue 800 | `#3436A5` | `--lk-blue-800` | general | Pressed state on blue. |
 | Blue 700 | `#3C40BF` | `--lk-blue-700` | general | Hover state on blue. |
 | Blue 500 | `#5F63E1` | `--lk-blue-500` | general | Blue on dark grounds. |
@@ -265,7 +336,7 @@ About 70% of a piece is white or a light neutral; colour is the accent. One acce
 | white `#FFFFFF` | ink `#1A1A1A` | 17.4:1 | AAA | filled button label |
 | ink `#1A1A1A` | blue-50 `#E9E9F8` | 14.48:1 | AAA | text on blue 50 cards |
 | blue `#4348DC` | blue-50 `#E9E9F8` | 5.46:1 | AA | blue on blue 50 |
-| white `#FFFFFF` | blue-900 `#1E2060` | 14.68:1 | AAA | quote cards |
+| white `#FFFFFF` | blue-900 `#1E2060` | 14.68:1 | AAA | A4 one-pager statement card and brochure callout (never a slide ground) |
 | white `#FFFFFF` | green-900 `#0C2D10` | 15.02:1 | AAA | quote cards |
 | white `#FFFFFF` | pink-900 `#400B39` | 15.85:1 | AAA | quote cards |
 | white `#FFFFFF` | red-900 `#3B1208` | 16.46:1 | AAA | quote cards |
@@ -550,14 +621,15 @@ Each recipe names its template in the lorikeet-brand skill (zip above) and the c
 
 Template: `templates/slides/deck.html`
 
-1. Start a working copy: python3 templates/lib/render.py init deck work/ (template, report.css and assets in one folder you can hand over).
-2. Edit the JSON block inside deck.html: one object per slide. Patterns from the report components: cover (spectrum, pill, giant Cirka headline, serif deck, chat bubble), brief (idea-in-brief panels), findings (key findings grid on the spectrum, blue numbers, pink ring or bar glyphs), section (chapter opener), statement, stat (one Cirka number + one Ginto sentence together in the middle of a white card on the spectrum), duo (two figures on white cards inside a spectrum block, Blue Cirka figures and ink captions), chart (report bars, top answers in a spectrum fill), quote (spectrum pull-quote block), verbatims (3-column verbatim cards), implications, method (methodology), product (real product still in a skill-card layout), closing (spectrum2 CTA with paired pills).
-3. One idea per slide. Every figure verbatim from its published source; quotes verbatim in curly quotes.
-4. Contrast: small text on the spectrum measures 2.0 to 3.4:1 against the real pixels, below WCAG, so figures and captions on spectrum blocks sit on white cards (stat, duo, findings) and source lines are Ink. render.py deck samples the pixels behind duo text and source lines and prints CONTRAST WARNING below 4.5:1 (under 24px) or 3:1 (24px and up).
-5. Fit: a chart slide takes up to 6 rows under a one-line title (two-line labels count double); the brief, verbatims and implications patterns hold three panels or quotes and three to five rows. render.py prints LAYOUT WARNING when anything runs past the frame: shorten, drop rows (say so in the base line) or split the slide.
-6. Source lines: a small footer source line (16px, Muted #555555 on the dotted page, Ink #1A1A1A on the spectrum, where white measures below 4.5:1) appears only on slides that present data: stat, duo (hero duo stat), chart (bar chart), findings (key findings grid) and verbatims. None on cover, section, statement, quote, product or closing. Set "source" once at the top of the JSON block; a slide can override it or hide it with "source": false.
-7. Preview in a browser (?slide=N shows one slide). PNG per slide: python3 templates/lib/render.py deck deck.html out/. PDF: render.py pdf deck.html deck.pdf --size slide.
-8. Run python3 scripts/check.py deck.html out/ (add --source <source text> to verify every %).
+1. No code? Start from the hosted starter deck (https://www.lorikeetcx.ai/brand/slides/starter-deck.html, also templates/slides/starter-deck.html in the skill): copy it, keep the style block, fill the FILL slots, open in Chrome and print to a 16:9 PDF. With the skill and Python, use the JSON-driven deck.html below.
+2. Start a working copy: python3 templates/lib/render.py init deck work/ (template, report.css and assets in one folder you can hand over).
+3. Edit the JSON block inside deck.html: one object per slide. Patterns from the report components: cover (spectrum, pill, giant Cirka headline, serif deck, chat bubble), brief (idea-in-brief panels), findings (key findings grid on the spectrum, blue numbers, pink ring or bar glyphs), section (chapter opener), statement, stat (one Cirka number + one Ginto sentence together in the middle of a white card on the spectrum), duo (two figures on white cards inside a spectrum block, Blue Cirka figures and ink captions), chart (report bars, top answers in a spectrum fill), quote (spectrum pull-quote block), verbatims (3-column verbatim cards), implications, method (methodology), product (real product still in a skill-card layout), closing (spectrum2 CTA with paired pills).
+4. One idea per slide. Every figure verbatim from its published source; quotes verbatim in curly quotes.
+5. Contrast: small text on the spectrum measures 2.0 to 3.4:1 against the real pixels, below WCAG, so figures and captions on spectrum blocks sit on white cards (stat, duo, findings) and source lines are Ink. render.py deck samples the pixels behind duo text and source lines and prints CONTRAST WARNING below 4.5:1 (under 24px) or 3:1 (24px and up).
+6. Fit: a chart slide takes up to 6 rows under a one-line title (two-line labels count double); the brief, verbatims and implications patterns hold three panels or quotes and three to five rows. render.py prints LAYOUT WARNING when anything runs past the frame: shorten, drop rows (say so in the base line) or split the slide.
+7. Source lines: a small footer source line (16px, Muted #555555 on the dotted page, Ink #1A1A1A on the spectrum, where white measures below 4.5:1) appears only on slides that present data: stat, duo (hero duo stat), chart (bar chart), findings (key findings grid) and verbatims. None on cover, section, statement, quote, product or closing. Set "source" once at the top of the JSON block; a slide can override it or hide it with "source": false.
+8. Preview in a browser (?slide=N shows one slide). PNG per slide: python3 templates/lib/render.py deck deck.html out/. PDF: render.py pdf deck.html deck.pdf --size slide.
+9. Run python3 scripts/check.py deck.html out/ (add --source <source text> to verify every %).
 
 ### PDF one-pager (A4)
 
@@ -654,4 +726,5 @@ A piece is ready to hand over when every line holds:
 
 ## Changelog
 
+- 2026-11-27: For AI assistants brief at the top, hosted starter deck and pattern renders, slide type scale, Never list, Blue 900 limited to the one-pager and brochure (after an off-brand ChatGPT deck).
 - 2026-11-26: v0.1.0 first build from the press kit, Figma tokens, reports system, Rive docs, tone skill and design rules.

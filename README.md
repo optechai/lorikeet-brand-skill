@@ -39,3 +39,7 @@ a licence from the foundries: [PP Cirka](https://pangrampangram.com/products/cir
 
 This repository is generated from Lorikeet's private brand source of truth. Changes are made there and rebuilt;
 pull requests here are not merged. Questions: contact@lorikeetcx.ai.
+
+## No code? Making slides in ChatGPT, Gemini or another chat assistant
+
+Point the assistant at https://www.lorikeetcx.ai/brand.md (or the press kit). Its first section tells the assistant to build the deck as one HTML file from the hosted starter deck, https://www.lorikeetcx.ai/brand/slides/starter-deck.txt (also `lorikeet-brand/templates/slides/starter-deck.html` here), rather than with its own slide tool. Open the HTML in Chrome and print to PDF for a 16:9 deck.

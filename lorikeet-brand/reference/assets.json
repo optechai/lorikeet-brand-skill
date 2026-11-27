@@ -1286,6 +1286,327 @@
      "role": "preview"
     }
    ]
+  },
+  {
+   "id": "slides-starter-deck",
+   "kind": "slide-starter",
+   "use": "Self-contained HTML starter deck (1600 x 900, all 14 slide patterns, FILL markers). Every Lorikeet deck starts from this file; output HTML, print to a 16:9 PDF.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "starter-deck.html",
+     "url": "https://www.lorikeetcx.ai/brand/slides/starter-deck.txt",
+     "format": "html",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "note": "served as text/plain; save it as starter-deck.html"
+    }
+   ]
+  },
+  {
+   "id": "slide-ground-spectrum",
+   "kind": "slide-ground",
+   "use": "Full-bleed slide ground (spectrum image blurred 18px with 16% grain baked in), used by the starter deck's spectrum slides.",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-slide-spectrum.jpg",
+     "url": "https://framerusercontent.com/assets/E8zgBdM2oxmxdD4cDNExpckps.jpg",
+     "format": "jpg",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "slide-ground-spectrum-cta",
+   "kind": "slide-ground",
+   "use": "Full-bleed slide ground (spectrum image blurred 18px with 16% grain baked in), used by the starter deck's spectrum slides.",
+   "licence": "Lorikeet brand artwork. Use in material about Lorikeet or made with Lorikeet's permission.",
+   "files": [
+    {
+     "file": "lorikeet-slide-spectrum-cta.jpg",
+     "url": "https://framerusercontent.com/assets/opqdVjhwmT0fPg6H1cBeV8aXs.jpg",
+     "format": "jpg",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-cover",
+   "kind": "slide-pattern",
+   "use": "Opening slide. Full-bleed spectrum image, white logo, white pill, giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-cover.png",
+     "url": "https://framerusercontent.com/assets/9HloxdOQtwk7w0AsV40iuvG6d8.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-brief",
+   "kind": "slide-pattern",
+   "use": "Idea in brief: pill + title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-brief.png",
+     "url": "https://framerusercontent.com/assets/RU5kq902uUQAU0lh7f0v3NhT510.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-findings",
+   "kind": "slide-pattern",
+   "use": "Key findings: six white cards on the full-bleed spectrum, each a blue Cirka figure, a pink ring or bar glyph and one short line.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-findings.png",
+     "url": "https://framerusercontent.com/assets/HPoOKykJC99EUMz0sIWw2qSbtI.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-section",
+   "kind": "slide-pattern",
+   "use": "Chapter opener: centred pill, big Cirka heading (92px) and one lede line on the dotted ground.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-section.png",
+     "url": "https://framerusercontent.com/assets/MIw6BRc9tVqfNOHR75h5M235s.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-chart",
+   "kind": "slide-pattern",
+   "use": "Horizontal bar chart in a white card under a pill + title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-chart.png",
+     "url": "https://framerusercontent.com/assets/yFk4UjT140D2847Zujt3CY2aFtM.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-stat",
+   "kind": "slide-pattern",
+   "use": "One big number: a white card filling the frame on the spectrum, blue Cirka figure at 300px beside one 52px sentence.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-stat.png",
+     "url": "https://framerusercontent.com/assets/2w1Kp9tRjIbaZlq0gwJcxDJwInM.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-duo",
+   "kind": "slide-pattern",
+   "use": "Two figures side by side: two white cards inside a spectrum block, blue Cirka figures (170px) with ink captions.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-duo.png",
+     "url": "https://framerusercontent.com/assets/531KeKicmg7k9fMjE38slOLkbM.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-quote",
+   "kind": "slide-pattern",
+   "use": "Pull quote: big white Cirka quote (92px) on a warm spectrum block, one attribution line.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-quote.png",
+     "url": "https://framerusercontent.com/assets/rQKUtuKePC46DCHZk6vkwZepek.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-verbatims",
+   "kind": "slide-pattern",
+   "use": "Customer verbatims: three or six short quotes in white cards, three columns, Cirka 32px.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-verbatims.png",
+     "url": "https://framerusercontent.com/assets/J2xueF9ZpUG9RZUkPJSd180.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-statement",
+   "kind": "slide-pattern",
+   "use": "One sentence: centred Cirka at 104px on the dotted ground, optional pill above.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-statement.png",
+     "url": "https://framerusercontent.com/assets/zRNv7d1bOjMcEKAIRWYXlBmkg.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-implications",
+   "kind": "slide-pattern",
+   "use": "What to do: up to five rows in one white card, pink Cirka sequence numbers (a real sequence only), Cirka heading + one line each.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-implications.png",
+     "url": "https://framerusercontent.com/assets/AzrjGUxOgSEmCvTWndr4u5TvM10.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-method",
+   "kind": "slide-pattern",
+   "use": "Methodology or details: label + text pairs in two columns inside a white card.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-method.png",
+     "url": "https://framerusercontent.com/assets/Tdw5bVuzvkErwk0QXAf91xgOWX4.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-product",
+   "kind": "slide-pattern",
+   "use": "Product: a light grey card with Cirka heading, body and caption on the left and a real Lorikeet product still (from assets.json) on the right.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-product.png",
+     "url": "https://framerusercontent.com/assets/jYDKIeDm9HSYtlgRG5RKHq4xMvQ.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
+  },
+  {
+   "id": "slide-pattern-closing",
+   "kind": "slide-pattern",
+   "use": "Closing call to action on the warm spectrum: centred white Cirka line, one supporting line, paired buttons Get a demo (white, first) and Start free trial (glass).",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "lorikeet-slide-closing.png",
+     "url": "https://framerusercontent.com/assets/obEM0ZCqLv9uKa4rRYBaQF3ZqN0.png",
+     "format": "png",
+     "px": [
+      1600,
+      900
+     ],
+     "hosted": true,
+     "role": "golden render of the pattern"
+    }
+   ]
   }
  ]
 }
