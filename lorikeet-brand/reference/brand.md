@@ -13,20 +13,20 @@ This section is the brief for any AI assistant (ChatGPT, Gemini, Claude or anoth
 
 The 14 patterns (each links to a render of the finished slide; match it):
 
-- **cover** ([render](https://framerusercontent.com/assets/9HloxdOQtwk7w0AsV40iuvG6d8.png)): Opening slide. Full-bleed spectrum image, white logo, white pill, giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
-- **brief** ([render](https://framerusercontent.com/assets/RU5kq902uUQAU0lh7f0v3NhT510.png)): Idea in brief: pill + title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
-- **findings** ([render](https://framerusercontent.com/assets/HPoOKykJC99EUMz0sIWw2qSbtI.png)): Key findings: six white cards on the full-bleed spectrum, each a blue Cirka figure, a pink ring or bar glyph and one short line.
-- **section** ([render](https://framerusercontent.com/assets/MIw6BRc9tVqfNOHR75h5M235s.png)): Chapter opener: centred pill, big Cirka heading (92px) and one lede line on the dotted ground.
-- **chart** ([render](https://framerusercontent.com/assets/yFk4UjT140D2847Zujt3CY2aFtM.png)): Horizontal bar chart in a white card under a pill + title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.
-- **stat** ([render](https://framerusercontent.com/assets/2w1Kp9tRjIbaZlq0gwJcxDJwInM.png)): One big number: a white card filling the frame on the spectrum, blue Cirka figure at 300px beside one 52px sentence.
-- **duo** ([render](https://framerusercontent.com/assets/531KeKicmg7k9fMjE38slOLkbM.png)): Two figures side by side: two white cards inside a spectrum block, blue Cirka figures (170px) with ink captions.
-- **quote** ([render](https://framerusercontent.com/assets/rQKUtuKePC46DCHZk6vkwZepek.png)): Pull quote: big white Cirka quote (92px) on a warm spectrum block, one attribution line.
-- **verbatims** ([render](https://framerusercontent.com/assets/J2xueF9ZpUG9RZUkPJSd180.png)): Customer verbatims: three or six short quotes in white cards, three columns, Cirka 32px.
-- **statement** ([render](https://framerusercontent.com/assets/zRNv7d1bOjMcEKAIRWYXlBmkg.png)): One sentence: centred Cirka at 104px on the dotted ground, optional pill above.
-- **implications** ([render](https://framerusercontent.com/assets/AzrjGUxOgSEmCvTWndr4u5TvM10.png)): What to do: up to five rows in one white card, pink Cirka sequence numbers (a real sequence only), Cirka heading + one line each.
-- **method** ([render](https://framerusercontent.com/assets/Tdw5bVuzvkErwk0QXAf91xgOWX4.png)): Methodology or details: label + text pairs in two columns inside a white card.
-- **product** ([render](https://framerusercontent.com/assets/jYDKIeDm9HSYtlgRG5RKHq4xMvQ.png)): Product: a light grey card with Cirka heading, body and caption on the left and a real Lorikeet product still (from assets.json) on the right.
-- **closing** ([render](https://framerusercontent.com/assets/obEM0ZCqLv9uKa4rRYBaQF3ZqN0.png)): Closing call to action on the warm spectrum: centred white Cirka line, one supporting line, paired buttons Get a demo (white, first) and Start free trial (glass).
+- **cover** ([render](https://framerusercontent.com/assets/mvVkxX2781kqPA8CA7eyofCI0nM.png)): Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
+- **brief** ([render](https://framerusercontent.com/assets/yP7yqTAFk8yw6rD09pHU04oLc.png)): Idea in brief: Cirka title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
+- **findings** ([render](https://framerusercontent.com/assets/ZK6iGZlIAEOia9YiY6uoVbBS1LU.png)): Key findings: six white cards on the full-bleed spectrum, each a blue Cirka figure, a pink ring or bar glyph and one short line.
+- **section** ([render](https://framerusercontent.com/assets/tXKxrQMFB695ekGQf3utk8YWiZ0.png)): Chapter opener: centred big Cirka heading (92px) and one lede line on the dotted ground.
+- **chart** ([render](https://framerusercontent.com/assets/VJ7IKbVP55g1EDct8o3NuLeY0M.png)): Horizontal bar chart in a white card under a Cirka title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.
+- **stat** ([render](https://framerusercontent.com/assets/xp3kG4TYYTcEX5IHVdJhMOvs3g.png)): One big number: a white card filling the frame on the spectrum, blue Cirka figure at 300px beside one 52px sentence.
+- **duo** ([render](https://framerusercontent.com/assets/0eSYiqF0qMt4cLwIwCF1uP6Blw.png)): Two figures side by side: two white cards inside a spectrum block, blue Cirka figures (170px) with ink captions.
+- **quote** ([render](https://framerusercontent.com/assets/C35NLWklptqmflTrbzTI8usX7J0.png)): Pull quote: big white Cirka quote (92px) on a warm spectrum block, one attribution line.
+- **verbatims** ([render](https://framerusercontent.com/assets/TUgnq71nkn3p8TZWUjCCi9WuQ.png)): Customer verbatims: three or six short quotes in white cards, three columns, Cirka 32px.
+- **statement** ([render](https://framerusercontent.com/assets/Pqf8AxCeicsVHVuDQu6haIhh8.png)): One sentence: centred Cirka at 104px on the dotted ground, nothing above it.
+- **implications** ([render](https://framerusercontent.com/assets/yAPw0ZOG5i0baiFHOylgEINnAgU.png)): What to do: up to five rows in one white card, pink Cirka sequence numbers (a real sequence only), Cirka heading + one line each.
+- **method** ([render](https://framerusercontent.com/assets/awyxrxjuM3POGd3bsWx6Q7io.png)): Methodology or details: label + text pairs in two columns inside a white card.
+- **product** ([render](https://framerusercontent.com/assets/29NEo5B7a3E4GncTFIMUsWLYSo.png)): Product: a light grey card with Cirka heading, body and caption on the left and a real Lorikeet product still (from assets.json) on the right.
+- **closing** ([render](https://framerusercontent.com/assets/FA6ZJ0t71BqDXGgHuOgAdK6Zmc.png)): Closing call to action on the warm spectrum: centred white Cirka line, one supporting line, paired buttons Get a demo (white, first) and Start free trial (glass).
 
 A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, duo, chart when you have published figures), brief or implications, closing.
 
@@ -40,6 +40,7 @@ A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, 
 - [ ] One idea per slide, up to about 40 words of body text.
 - [ ] Blue #4348DC is the one accent; text is Ink #1A1A1A or Muted #4D4D4D / #555555.
 - [ ] Closing slide: Get a demo (white, first) and Start free trial, links with utm_source, utm_medium, utm_campaign and utm_content.
+- [ ] One pill only: the white date or document-type pill on the cover, top right, level with the logo. No other slide has a pill.
 - [ ] No em dashes or en dashes.
 
 **Never**
@@ -50,6 +51,7 @@ A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, 
 - Body text under 21px, or small titles: slide titles are Cirka 60px, headlines 92px and up.
 - Product screenshots cropped, shrunk or placed in a gradient tile: use the product pattern with a whole product still from assets.json.
 - Cirka or Georgia for body text, labels or buttons; Arial or Helvetica for headlines.
+- An eyebrow pill or label above a title ("Finding 01", "Introduction", "Platform"), or a pill anywhere but the cover top right: on content slides, brochure or one-pager pages, cards, social graphics or email.
 - Your own colours, fonts, icons, gradients, borders, emoji or layouts; a theme from a slide tool.
 
 **Slide type scale** (1600 x 900):
@@ -58,20 +60,20 @@ A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, 
 |---|---|---|
 | Cover headline | Cirka | 104px / 0.95, tracking -0.035em, white on the spectrum |
 | Statement, closing, chapter heading, pull quote | Cirka | 92 to 104px / 1.02 |
-| Slide title (under a pill) | Cirka | 60px / 1.06 |
+| Slide title | Cirka | 60px / 1.06 |
 | Big figure | Cirka, Blue #4348DC | 300px (stat), 170px (duo), 42 to 60px (findings, chart) |
 | Cover deck line | Cirka | 36px / 1.2 |
 | Panel and lead text | Ginto | 28 to 34px / 1.3 to 1.5 |
 | Body in cards | Ginto | 21 to 24px / 1.4 (minimum 21px) |
 | Labels | Ginto 600, Blue | 22px |
-| Pill | Ginto 500, Blue on white | 19px |
+| Cover pill (cover only, top right) | Ginto 500, Blue on white | 19px, 38px tall |
 | Source line, chart base line | Ginto, Muted #555555 (Ink on the spectrum) | 16 to 17px (the only text under 21px) |
 
 **Other material.** One-pagers, brochures, press releases and reports are A4 HTML pages printed to PDF on the same system (dotted ground, white cards, spectrum blocks, the same fonts): see brand.md section 12, Output recipes. Social cards are rendered images on the same system. Tools that can run code can use the full template set in the skill: https://www.lorikeetcx.ai/brand/lorikeet-brand-skill.zip. Tokens: https://www.lorikeetcx.ai/brand/tokens.json. Every asset URL: https://www.lorikeetcx.ai/brand/assets.json.
 
 ## About this file
 
-Version 0.1.0, updated 2026-11-26. This file documents Lorikeet's brand system: identity, voice, logo, colour, gradients, type, layout, components, imagery, product UI assets and output recipes. Every hex value, size and asset URL is written inline. It is generated from one source file, so the machine-readable versions always match it:
+Version 0.1.0, updated 2026-11-27. This file documents Lorikeet's brand system: identity, voice, logo, colour, gradients, type, layout, components, imagery, product UI assets and output recipes. Every hex value, size and asset URL is written inline. It is generated from one source file, so the machine-readable versions always match it:
 
 - Tokens: [https://www.lorikeetcx.ai/brand/tokens.json](https://www.lorikeetcx.ai/brand/tokens.json) and [https://www.lorikeetcx.ai/brand/tokens.css](https://www.lorikeetcx.ai/brand/tokens.css)
 - Asset index: [https://www.lorikeetcx.ai/brand/assets.json](https://www.lorikeetcx.ai/brand/assets.json) (every logo, gradient, product UI still and video, social layout)
@@ -87,6 +89,7 @@ Material made with these guidelines is published only with approval from the Lor
 - Figures that were removed from a published report never come back. (The removed-figures list is internal: it lives in Lorikeet's private reports repo and is checked with check.py --removed in Lorikeet's own report workflow. Outside Lorikeet, use only figures in the published source and skip --removed.)
 - Every outbound link carries all four UTM parameters (utm_source, utm_medium, utm_campaign, utm_content). Convention: utm_source = who made it (lorikeet, or the partner's name), utm_medium = the format (pdf, deck, social, email, print), utm_campaign = the piece in kebab case (credit-unions-brochure), utm_content = the link's slot (get-a-demo, start-free-trial, page-footer).
 - One idea per slide or graphic.
+- The eyebrow/date pill (white pill, Blue Ginto text, such as "November 2026 Report" or "Company overview") is used ONLY on the hero or cover, positioned top right. It appears nowhere else: no eyebrow pills above section titles, on any slide but the cover, on brochure or one-pager pages other than the cover, on cards, social graphics or email.
 - No decorative tags, numbering or dividers (numbered markers only for a real sequence, such as five priorities).
 - The all-white logo on the spectrum and dark grounds; the colour logo on white and the dotted page. Never the colour logo on the spectrum.
 
@@ -252,11 +255,11 @@ Lorikeet's palette states every colour with its job. A colour's **scope** says w
 | Name | Hex | Token | Scope | Job |
 |---|---|---|---|---|
 | Report pink | `#E04BD6` | `--lk-print-pink` | report | The report system accent (reports, report slides, brochures): small numerals, finding glyph strokes, implication numbers, the interpretation rule, dumbbell end dots. Never on the general web or social. |
-| Report blue 50 (PDF) | `#ECECFB` | `--lk-report-blue-50` | report | PDF eyebrow pill fill and gap chips (the web uses Blue 50 #E9E9F8). |
+| Report blue 50 (PDF) | `#ECECFB` | `--lk-report-blue-50` | report | PDF gap chips and highlight rings (the web uses Blue 50 #E9E9F8). |
 | Report blue 25 (PDF) | `#F6F6FD` | `--lk-report-blue-25` | report | PDF finding-highlight panel. |
 | Report blue 25 (web) | `#F4F4FC` | `--lk-blue-25` | report | Web and slide highlight tile (donut highlight, agent-ready panel). |
 | Ink muted | `#4D4D4D` | `--lk-ink-muted` | report | Report web and slide body text (also Figma Gray 400). |
-| Ink soft | `#808080` | `--lk-ink-soft` | report | Report web and slide captions and eyebrows (also Figma Gray 300). Large or non-essential text only (3.9:1). |
+| Ink soft | `#808080` | `--lk-ink-soft` | report | Report web and slide captions (also Figma Gray 300). Large or non-essential text only (3.9:1). |
 | Soft | `#8A8A8A` | `--lk-soft` | report | PDF running heads, page numbers, captions and axis labels (3.3:1 on #FAFAFA, so never body text). |
 | Web panel | `#F2F2F2` | `--lk-web-panel` | report | Report web and slide panels: idea-in-brief, donut tiles (the PDF panel is #F2F2F3). |
 | Web rule | `#E5E5E5` | `--lk-web-rule` | report | Report web hairlines in methodology tables (also Figma Gray 50). |
@@ -268,7 +271,7 @@ Lorikeet's palette states every colour with its job. A colour's **scope** says w
 | Axis | `#CFCFD4` | `--lk-axis` | report | Column-chart baseline. |
 | Dot ring | `#DDDDE2` | `--lk-dot-ring` | report | 1px ring around PDF dumbbell dots. |
 | PDF track | `#ECECEF` | `--lk-pdf-track` | report | PDF bar track. |
-| PDF track alt | `#EDEDEF` | `--lk-pdf-track-2` | report | PDF cover pill and dumbbell axis. |
+| PDF track alt | `#EDEDEF` | `--lk-pdf-track-2` | report | PDF dumbbell axis. |
 | Web track | `#F0F0F4` | `--lk-web-track` | report | Web and slide bar track. |
 | Neutral bar | `#C9C9D3` | `--lk-bar-muted` | report | Muted bar fill (for example "Not sure"). |
 | Neutral bar (PDF) | `#C9C9D1` | `--lk-bar-muted-pdf` | report | Muted bar fill in PDFs. |
@@ -313,7 +316,7 @@ Lorikeet's palette states every colour with its job. A colour's **scope** says w
 - **Logo black vs ink.** Palette Black `#000000` is a ground colour (and the live site nav renders the wordmark in it). Ink `#1A1A1A` is the text colour and the wordmark colour inside the downloadable logo files. Text is always Ink.
 - **Brand blue vs product UI blue.** Brand Blue `#4348DC` is the marketing accent. Product UI blue `#3D50DB` is the app's primary and appears only inside product screenshots and product animations.
 - **Brand pink vs print pink.** Brand Pink `#FF29E5` is the logo and gradient pink. Print pink `#E04BD6` is a softer pink used only in the report PDF system.
-- **Blue 50 vs report blue 50.** Web surfaces use Blue 50 `#E9E9F8`; the report PDF system uses `#ECECFB` and `#F6F6FD` for its pill and highlight panel.
+- **Blue 50 vs report blue 50.** Web surfaces use Blue 50 `#E9E9F8`; the report PDF system uses `#ECECFB` and `#F6F6FD` for its chips and highlight panel.
 - **Muted vs Grey.** Print and web secondary text is Muted `#555555`; social cards use Grey `#666666`. A piece uses one of them, never both.
 
 ### Proportions
@@ -542,7 +545,7 @@ Website images are 1:1 squares (the /product/coach page is the only exception). 
 
 - Report card: white, radius 20, padding 32 (web and slides) with shadow 0 4px 40px rgba(0,0,0,.07); in PDFs radius 20, padding 22 x 24, no shadow.
 - Panel: #F2F2F3 (PDF) or #F2F2F2 (web, slides), radius 22, padding 24 x 26.
-- Eyebrow pill: PDF #ECECFB fill, Blue text, 9.5px 600 uppercase .11em; web and slides white with Blue text and a 1px Blue 100 #CDCEF3 ring, 12px 500 (19px on slides), sentence case.
+- Cover pill (the only pill): white with Blue #4348DC Ginto 500 text, sentence case, the date or document type ("November 2026 Report", "Company overview"). Only on the hero or cover, at the top right, level with the logo: slides 19px text, 38px tall at top 56 / right 64, no ring on the spectrum; A4 pages 11px text, 30px tall at top 56 / right 56 with a 1px Blue 100 #CDCEF3 ring on the dotted page. Class cover-pill in the templates. There is no eyebrow pill: section titles, slides, pages, cards, social graphics and email start with the title itself.
 - Finding card (on the spectrum): white at 90%, radius 18 to 22, serif Blue number, Ginto text, a pink stroke glyph 56 to 64px at the top right (a ring for a share, two bars for a comparison).
 - Key-finding row (PDF): grid 28px / 1fr / 64px, pink 10.5px number, serif Blue figure 54px, 16.5px headline, 13px muted text, 64px glyph, #E1E1E4 row rules.
 - Hero duo: spectrum block holding two white cards, giant Blue Cirka numbers and Ink captions (in slides; white captions on the spectrum measured 2.0 to 3.1:1). Report PDFs keep their published white-on-spectrum duo. Callout: spectrum, serif number left, short white text right.
@@ -596,7 +599,7 @@ These are the only product visuals for brand material. Each is real Lorikeet UI 
 
 ## 11. Slop list (what Lorikeet's design never does)
 
-- Tags, pills or chips used as labels or eyebrows above headings ("01 / FEATURES", "NEW", category chips).
+- Tags, pills or chips used as labels or eyebrows above headings ("01 / FEATURES", "NEW", "Finding 01", "Introduction", category chips). The one pill is the cover pill, top right of the hero or cover.
 - Section numbering as decoration (01, 02, 03 eyebrows; big numerals beside steps).
 - Divider lines between sections, hairline rows in lists, column dividers, frame grid lines.
 - Containers with borders, bordered cards plus drop shadows plus grey fills on the same element.
@@ -611,7 +614,7 @@ These are the only product visuals for brand material. Each is real Lorikeet UI 
 - Retyping the logo, recolouring it, or putting it on a busy ground.
 - Em dashes or en dashes in copy Lorikeet writes.
 
-Exception: The reports PDF system's own components (the eyebrow pill, tracked caps captions, Cirka kerning, white cards on a grey panel, spectrum gradient cards, table hairlines, row rules in idea-in-brief panels, the Soft caption grey next to Muted body text, short white supporting lines on spectrum blocks) are part of an approved system. "The report system" means every piece built on it: report PDFs, HTML slide decks, brochures, one-pagers, press releases and the /read pages. Those pieces use the components as the templates ship them; everything else (web sections, social cards, emails, ads) follows the slop list strictly. Numbered markers (01, 02, 03) stay only for a real sequence: the report's own finding numbers or a list of priorities.
+Exception: The reports PDF system's own components (tracked caps captions, Cirka kerning, white cards on a grey panel, spectrum gradient cards, table hairlines, row rules in idea-in-brief panels, the Soft caption grey next to Muted body text, short white supporting lines on spectrum blocks) are part of an approved system. "The report system" means every piece built on it: report PDFs, HTML slide decks, brochures, one-pagers, press releases and the /read pages. Those pieces use the components as the templates ship them; everything else (web sections, social cards, emails, ads) follows the slop list strictly. Numbered markers (01, 02, 03) stay only for a real sequence: the report's own finding numbers or a list of priorities.
 
 ## 12. Output recipes
 
@@ -623,7 +626,7 @@ Template: `templates/slides/deck.html`
 
 1. No code? Start from the hosted starter deck (https://www.lorikeetcx.ai/brand/slides/starter-deck.html, also templates/slides/starter-deck.html in the skill): copy it, keep the style block, fill the FILL slots, open in Chrome and print to a 16:9 PDF. With the skill and Python, use the JSON-driven deck.html below.
 2. Start a working copy: python3 templates/lib/render.py init deck work/ (template, report.css and assets in one folder you can hand over).
-3. Edit the JSON block inside deck.html: one object per slide. Patterns from the report components: cover (spectrum, pill, giant Cirka headline, serif deck, chat bubble), brief (idea-in-brief panels), findings (key findings grid on the spectrum, blue numbers, pink ring or bar glyphs), section (chapter opener), statement, stat (one Cirka number + one Ginto sentence together in the middle of a white card on the spectrum), duo (two figures on white cards inside a spectrum block, Blue Cirka figures and ink captions), chart (report bars, top answers in a spectrum fill), quote (spectrum pull-quote block), verbatims (3-column verbatim cards), implications, method (methodology), product (real product still in a skill-card layout), closing (spectrum2 CTA with paired pills).
+3. Edit the JSON block inside deck.html: one object per slide. Patterns from the report components: cover (spectrum, date pill top right, giant Cirka headline, serif deck, chat bubble), brief (idea-in-brief panels), findings (key findings grid on the spectrum, blue numbers, pink ring or bar glyphs), section (chapter opener), statement, stat (one Cirka number + one Ginto sentence together in the middle of a white card on the spectrum), duo (two figures on white cards inside a spectrum block, Blue Cirka figures and ink captions), chart (report bars, top answers in a spectrum fill), quote (spectrum pull-quote block), verbatims (3-column verbatim cards), implications, method (methodology), product (real product still in a skill-card layout), closing (spectrum2 CTA with paired pills).
 4. One idea per slide. Every figure verbatim from its published source; quotes verbatim in curly quotes.
 5. Contrast: small text on the spectrum measures 2.0 to 3.4:1 against the real pixels, below WCAG, so figures and captions on spectrum blocks sit on white cards (stat, duo, findings) and source lines are Ink. render.py deck samples the pixels behind duo text and source lines and prints CONTRAST WARNING below 4.5:1 (under 24px) or 3:1 (24px and up).
 6. Fit: a chart slide takes up to 6 rows under a one-line title (two-line labels count double); the brief, verbatims and implications patterns hold three panels or quotes and three to five rows. render.py prints LAYOUT WARNING when anything runs past the frame: shorten, drop rows (say so in the base line) or split the slide.
@@ -646,7 +649,7 @@ Template: `templates/brochure/brochure.html`
 
 1. Start a working copy: python3 templates/lib/render.py init brochure work/. A product or sales brochure (no research figures) uses cover, intro with side panel, the product and security page (page 6b: a real product still beside four trust rows, three fact tiles and a Blue 900 callout, every line from section 1), and the closing back page; the key findings and finding pages are for research brochures. Delete the sample pages you do not use.
 2. Page types, each <section class="page">: cover (hero block on the spectrum + 3 stat tiles), intro with side panel, key findings rows (pink numbers, blue Cirka figures, ring or bar glyphs), finding page (spectrum figure block, chart card, finding highlight, interpretation), implications, customer story card, product and security (product still beside trust fact rows, three fact tiles, Blue 900 callout; approved facts only), closing back page (spectrum2 block, paired CTA, contact).
-3. Each page: eyebrow pill, then serif title, lead, card. Furniture (logo, running head, footer with page number) is in the template; page numbers are filled in automatically.
+3. Each page: serif title, lead, card (no eyebrow pill: the cover pill, top right, is the only pill). Furniture (logo, running head, footer with page number) is in the template; page numbers are filled in automatically.
 4. No box-shadows in print; Cirka gets word-spacing .09em; build on macOS Chrome when the page has tracked uppercase.
 5. Render: python3 templates/lib/render.py pdf brochure.html out.pdf [--bleed 3]; check the page count equals the number of sections, then run check.py.
 
@@ -726,5 +729,6 @@ A piece is ready to hand over when every line holds:
 
 ## Changelog
 
+- 2026-11-27: Pill rule: the white date or document-type pill appears only on the hero or cover, top right. Every eyebrow pill removed from slides, brochure, bifold and report.css; check.py fails any other pill.
 - 2026-11-27: For AI assistants brief at the top, hosted starter deck and pattern renders, slide type scale, Never list, Blue 900 limited to the one-pager and brochure (after an off-brand ChatGPT deck).
 - 2026-11-26: v0.1.0 first build from the press kit, Figma tokens, reports system, Rive docs, tone skill and design rules.

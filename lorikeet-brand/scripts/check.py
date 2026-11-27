@@ -10,7 +10,8 @@
 Checks: palette-only hex (with scoped exceptions per profile), em and en dashes (verbatim quotes in <q>/<blockquote>
 are exempt), the logo used as a file (no retyped wordmark), font files or embedded font data, text contrast in CSS
 rules, slop heuristics (uppercase tag labels, divider lines, bordered cards with shadows, off-brand fonts, italics),
-outbound links without UTM parameters, % figures missing from --source, --removed figures, and leftover placeholders. Exit code 1 on any FAIL.
+outbound links without UTM parameters, % figures missing from --source, --removed figures, leftover placeholders, and the
+pill rule (the one pill is .cover-pill on the cover, top right; any other pill, eyebrow or label pill fails). Exit code 1 on any FAIL.
 """
 import argparse, json, html as H, io, os, pathlib, re, sys, urllib.request, zipfile
 
@@ -228,6 +229,38 @@ class Checker:
         if re.search(r'<body', text, re.I) and not (re.search(r'lorikeet-(logo|icon|app-icon)[\w@.-]*\.(svg|png|jpg)|id="lk-logo"', re.sub(r'<!--.*?-->', '', text, flags=re.S)) or any(u in text for u in hosted)):
             self.r.add("WARN", f, "no Lorikeet logo file referenced")
 
+    PILL_CLS = re.compile(r'(?i)(pill|eyebrow|kicker|badge|chip)')
+    SECTION_RE = re.compile(r'<section\b|<div class="(?:pnl|page)\b')
+
+    def check_pills(self, f, text):
+        """Brand rule: the eyebrow/date pill appears ONLY on the cover/hero, top right (class cover-pill). Nowhere else."""
+        body = re.sub(r'<!--.*?-->', ' ', text, flags=re.S)
+        for m in re.finditer(r'class=\\?["\']([^"\'\\]*)', body):
+            for tok in m.group(1).split():
+                if tok != "cover-pill" and self.PILL_CLS.search(tok):
+                    self.r.add("FAIL", f, f"pill/eyebrow element .{tok}: the only pill is .cover-pill on the cover, top right"); break
+        markup = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S | re.I)
+        hits = [m.start() for m in re.finditer(r'class="[^"]*\bcover-pill\b', markup)]
+        if len(hits) > 1: self.r.add("FAIL", f, f"{len(hits)} cover pills; one only, on the cover")
+        if hits:
+            secs = [m.start() for m in re.finditer(r'<section\b', markup)]
+            if len(secs) > 1 and hits[0] > secs[1]: self.r.add("FAIL", f, "cover-pill is not on the first page or slide (the cover)")
+        for sel, decl in self.css_rules(body):
+            d = decl.replace(" ", "").lower(); s = sel.strip()[:60]
+            if "cover-pill" in sel and re.search(r'(?<![-\w])left:', d): self.r.add("FAIL", f, f"cover-pill positioned from the left in {s}; it sits top right")
+            if "[style]" in sel and re.search(r'border-radius:9\d\dpx', d) and re.search(r'(?<![-\w])color:var\(--blue\)|(?<![-\w])color:#4348dc', d):
+                self.r.add("FAIL", f, f"inline pill-styled label ({s}): no pills outside the cover top right")
+            elif ("cover-pill" not in sel and not re.search(r'btn|button|track|bar|\.t\b|hb-|tr\b|\.b\b|dot|nav', sel)
+                  and re.search(r'border-radius:9\d\d', d) and re.search(r'font-size:', d) and re.search(r'(?<![-\w])color:var\(--blue\)|(?<![-\w])color:#4348dc', d)):
+                self.r.add("WARN", f, f"pill-like label style in {s}; pills appear only on the cover, top right")
+        m = re.search(r'<script type="application/json" id="deck">(.*?)</script>', body, re.S)
+        if m:
+            try: d = json.loads(m.group(1))
+            except ValueError: d = {}
+            for i, s in enumerate(d.get("slides", []), 1):
+                if "eyebrow" in s: self.r.add("FAIL", f, f"slide {i} ({s.get('pattern')}) has an eyebrow: no eyebrows on slides")
+                if "pill" in s and s.get("pattern") != "cover": self.r.add("FAIL", f, f"slide {i} ({s.get('pattern')}) has a pill: only the cover has one")
+
     LOCKUP_AR, ICON_AR = 3640 / 760, 736 / 936  # width / height of the logo files
 
     def check_logo_size(self, f, text):
@@ -257,7 +290,7 @@ class Checker:
             self.check_css(f, text, prof)
         if kind == "html":
             vis = self.visible(re.sub(r'<(code|pre)\b.*?</\1>', ' ', text, flags=re.S | re.I))
-            self.check_logo_html(f, text); self.check_logo_size(f, text); self.check_utms(f, text); self.check_figures(f, vis); self.check_quotes(f, vis)
+            self.check_logo_html(f, text); self.check_logo_size(f, text); self.check_pills(f, text); self.check_utms(f, text); self.check_figures(f, vis); self.check_quotes(f, vis)
 
     def pdf(self, f):
         try:

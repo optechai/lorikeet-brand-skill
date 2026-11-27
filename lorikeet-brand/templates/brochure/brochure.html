@@ -8,6 +8,7 @@
      A4 only (794 x 1123 CSS px). Optional 3mm bleed + crop marks: render.py --bleed 3.
      Page types, in order: cover (hero + 3 stat tiles), intro with side panel, key findings rows, finding page
      (chart card + finding highlight + interpretation), a finding-page variant (dumbbell, column chart, donut tiles), implications, customer story card, closing back page.
+     The cover alone carries the one pill (.cover-pill, top right); no other page has a pill or eyebrow.
      Every page: logo 19px top-left, running head top-right, footer (source left, lorikeetcx.ai + page number right).
      Page numbers are filled in by the script (.pn). Replace the copy; keep the structure. -->
 <link rel="stylesheet" href="../pdf/report.css">
@@ -41,7 +42,6 @@ document.addEventListener('DOMContentLoaded',function(){
 <style>
 .foot a{color:inherit;text-decoration:none}
 .foot .r{display:flex;gap:18px}
-.cover .crpill{letter-spacing:.1em}
 .hero h1{word-spacing:.09em}
 .hero .chat{max-width:420px}
 .side .cap{color:var(--blue)}
@@ -93,9 +93,8 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <!-- 1 COVER -->
 <section class="page cover">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
-  <div class="crpill">COMPANY OVERVIEW</div>
+  <div class="cover-pill">Company overview</div>
   <div class="hero spectrum">
-    <div class="rpill">NOVEMBER 2026</div>
     <div class="chat"><div class="bub pt"><small>In their own words</small>&ldquo;Not have to explain myself every single time&rdquo;</div></div>
     <div>
       <h1 style="font-size:64px">The AI Customer Concierge for complex companies.</h1>
@@ -115,7 +114,6 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">Introduction</span>
   <h2 class="title">FAQ bots talk. Lorikeet delivers.</h2>
   <p class="lead">FAQ bots know the articles, not the answers. When things go sideways they stall, deflect, or vanish. Lorikeet follows your SOPs, taps into your systems, and handles your highest-stakes workflows, without the bluff.</p>
   <div class="introgrid">
@@ -144,7 +142,6 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">Research</span>
   <h2 class="title">Ghosted: what customers do before they leave</h2>
   <p class="lead">A survey of 1,000 US consumers who left a bank, insurer or health provider finds that most gave weeks of warning, and that 87% heard nothing from their provider before they decided to go.</p>
   <div class="panel tk">
@@ -160,7 +157,6 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">Finding 01</span>
   <h2 class="title">Customers take weeks to leave</h2>
   <div class="big spectrum"><b>72%</b><p>took a week or longer between first thinking about leaving and leaving. 40% took more than a month.</p></div>
   <p class="t" style="margin-top:20px;max-width:660px">Few customers leave on impulse. 7% left the same day they first thought about it. Most spent weeks deciding: 31% took one to four weeks, 28% one to three months and 12% longer than that.</p>
@@ -189,7 +185,6 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">Finding 04</span>
   <h2 class="title">When providers do get in touch, what they say matters</h2>
   <p class="lead">Among customers still weighing it up, 76% stayed when their provider fixed a problem. 40% stayed when it tried to sell them something else.</p>
   <div class="card" style="margin-top:18px;padding-bottom:16px">
@@ -227,7 +222,6 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">What it means</span>
   <h2 class="title">What leaders should do now</h2>
   <div class="good spectrum"><div class="cap">What acting in the window means</div><p>A provider that acts in the window notices the signals customers already give: lower usage, questions about fees or cancelling, money moving out, the same problem raised twice. It gets in touch before the customer decides. It leads with fixing the problem. It remembers what the customer has already said, so they don’t have to explain it again.</p></div>
   <p class="t" style="margin-top:18px">Five priorities follow from the data.</p>
@@ -245,11 +239,10 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">Customer story</span>
   <h2 class="title">Proof, not promises</h2>
   <p class="lead">Where other agents deflect, Lorikeet leans in, handling high-stakes problems with precision.</p>
   <div class="cust">
-    <div class="art"><span class="rpill" style="align-self:flex-start;background:#FFFFFF;color:var(--blue);border-radius:999px;padding:9px 15px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1">CUSTOMER STORY</span><b>Flex</b></div>
+    <div class="art"><b>Flex</b></div>
     <div class="body">
       <div class="cap">In their words</div>
       <q style="margin-top:12px">&ldquo;We tested AI solutions head-to-head and Lorikeet was a winner in every metric.&rdquo;</q>
@@ -270,7 +263,6 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <section class="page">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
   <div class="runhead">Lorikeet &middot; November 2026</div>
-  <span class="eyepill">Security</span>
   <h2 class="title">Secure by design, not a black box</h2>
   <p class="lead">Lorikeet works inside the systems your team already runs, follows your own procedures, and never trains on customer data.</p>
   <div class="prodsec">
@@ -294,8 +286,7 @@ h2.title{text-wrap:balance}p{text-wrap:pretty}
 <!-- 7 CLOSING / BACK -->
 <section class="page cover">
   <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
-  <div class="closing spectrum2" style="height:auto;min-height:720px">
-    <div class="rpill" style="align-self:flex-start;background:#FFFFFF;color:var(--blue);border-radius:999px;padding:9px 15px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1">TRY LORIKEET</div>
+  <div class="closing spectrum2" style="height:auto;min-height:720px;justify-content:flex-end">
     <div>
       <h2>If customers are leaving quietly, we should talk.</h2>
       <p style="font-size:13.5px;line-height:1.6;max-width:560px;margin-top:18px;opacity:.95">Lorikeet offers a 30-day free trial. Sign up with a work email, and Coach, Lorikeet’s setup agent, guides you through setting up your first concierge. Prefer a walkthrough? Book a demo.</p>

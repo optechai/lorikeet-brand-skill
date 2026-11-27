@@ -42,33 +42,36 @@ document.addEventListener('DOMContentLoaded',function(){
 .pnl{position:relative;padding:92px 40px 56px;display:flex;flex-direction:column;min-width:0}
 .pnl.l{padding-right:60px}.pnl.r{padding-left:60px}
 .pnl .logo{top:36px;left:40px;height:19px}.pnl.r .logo{left:60px}
+.pnl>h2.title:first-of-type{margin-top:0}
 .pnl .runhead{top:39px;right:40px}.pnl.l .runhead{right:60px}
 .pnl .foot{left:40px;right:60px;bottom:28px}.pnl.r .foot{left:60px;right:40px}
 .coverp{padding:28px 40px 40px 60px}
 .coverp .hero{height:auto;flex:1;padding:32px 34px}
+.coverp .ctop{display:flex;justify-content:space-between;align-items:center}
+.coverp .cover-pill{position:static;box-shadow:none}
 .coverp .hero h1{font-size:46px;word-spacing:.09em}
 .coverp .hero .sub{font-size:19px}
 .coverp .stats3{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .coverp .stat{min-height:0;padding:14px 16px;gap:8px}
 .coverp .stat .fig{font-size:26px}
 .coverp .stat p{font-size:10px}
-.backp .closing{height:auto;flex:1;padding:34px}
+.backp .closing{height:auto;flex:1;padding:34px;justify-content:flex-end}
 .backp .closing h2{font-size:36px}
 .closing .btn{text-decoration:none}
 .closing .btn.o{background:rgba(255,255,255,.16);color:#FFFFFF;border:1px solid rgba(255,255,255,.6)}
 .backp .bgrid{grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 .backp .bgrid .stat p{font-size:10.5px}
-.brow{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid #E1E1E4}
+.brow{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:30px 0;border-bottom:1px solid #E1E1E4}
 .brow:last-child{border-bottom:none}
 .brow .k{font-family:var(--serif);font-size:19px;color:var(--blue);line-height:1.2;word-spacing:.09em}
 .brow p{font-size:12.5px;line-height:1.6;color:var(--ink)}
-.brief{margin-top:22px;padding:8px 24px}
-.srow{grid-template-columns:24px 140px 1fr;padding:22px 0}
+.brief{margin-top:30px;padding:8px 24px}
+.srow{grid-template-columns:24px 140px 1fr;padding:30px 0}
 .srow .fig{font-size:40px}
-.seven{margin-top:22px;padding:4px 24px}
+.seven{margin-top:30px;padding:4px 24px}
 .seven .srow p{font-size:12.5px}
 h2.title{text-wrap:balance}
-.pq{margin-top:16px;font-size:20px;line-height:1.25;padding:24px 26px}
+.pq{margin-top:20px;font-size:20px;line-height:1.25;padding:28px 28px}
 .pq cite{display:block;margin-top:10px;font-family:var(--sans);font-style:normal;font-size:10.5px;word-spacing:0;letter-spacing:0}
 </style>
 </head>
@@ -78,7 +81,6 @@ h2.title{text-wrap:balance}
   <div class="pnl l backp">
     <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
     <div class="closing spectrum2">
-      <div class="rpill" style="align-self:flex-start;background:#FFFFFF;color:var(--blue);border-radius:999px;padding:9px 15px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1">TRY LORIKEET</div>
       <div>
         <h2>If customers are leaving quietly, we should talk.</h2>
         <p style="font-size:12.5px;line-height:1.55;margin-top:14px;opacity:.95">Lorikeet offers a 30-day free trial. Sign up with a work email, and Coach, Lorikeet’s setup agent, guides you through setting up your first concierge.</p>
@@ -95,7 +97,7 @@ h2.title{text-wrap:balance}
   </div>
   <div class="pnl r coverp">
     <div class="hero spectrum">
-      <img src="../../assets/logos/lorikeet-logo-white.svg" alt="Lorikeet" style="height:26px;align-self:flex-start">
+      <div class="ctop"><img src="../../assets/logos/lorikeet-logo-white.svg" alt="Lorikeet" style="height:26px"><span class="cover-pill">Company overview</span></div>
       <div>
         <h1>The AI Customer Concierge for complex companies.</h1>
         <div class="sub">FAQ bots talk. Lorikeet delivers.</div>
@@ -114,7 +116,6 @@ h2.title{text-wrap:balance}
   <div class="pnl l">
     <img class="logo" src="../../assets/logos/lorikeet-logo-primary.svg" alt="Lorikeet">
     <div class="runhead">Lorikeet &middot; November 2026</div>
-    <span class="eyepill" style="align-self:flex-start">Introduction</span>
     <h2 class="title" style="font-size:32px">FAQ bots talk. Lorikeet delivers.</h2>
     <p class="lead" style="font-size:14px">FAQ bots know the articles, not the answers. When things go sideways they stall, deflect, or vanish. Lorikeet follows your SOPs, taps into your systems, and handles your highest-stakes workflows, without the bluff.</p>
     <div class="panel brief">
@@ -126,7 +127,6 @@ h2.title{text-wrap:balance}
   </div>
   <div class="pnl r">
     <div class="runhead">Ghosted &middot; November 2026</div>
-    <span class="eyepill" style="align-self:flex-start">Research</span>
     <h2 class="title" style="font-size:32px">Customers give weeks of warning</h2>
     <div class="panel seven">
       <div class="srow"><div class="no">01</div><div class="fig">72%</div><p>took a week or longer to leave. 40% took more than a month.</p></div>

@@ -18,6 +18,9 @@ same file published at https://www.lorikeetcx.ai/brand.md); `reference/tokens.js
 - Logo minimum: 24px tall on screen; in print 15mm wide for the logo lockup, 5mm wide for the icon alone.
 - UTM parameters on every outbound link (utm_source, utm_medium, utm_campaign, utm_content).
 - One idea per slide or graphic.
+- The eyebrow/date pill (white, Blue Ginto text, e.g. "November 2026 Report") appears ONLY on the hero or cover, top
+  right (class `cover-pill`). Never above section titles, on other slides, brochure or one-pager pages, cards, social
+  graphics or email. `check.py` fails any other pill.
 - Source lines: a small footer source line only on deck slides that present data (stat, duo, chart, findings,
   verbatims; the deck template adds it from the top-level "source"); none on cover, section, statement, quote, product
   or closing slides, and never on social images (the source goes in the post text).

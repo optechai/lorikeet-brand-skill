@@ -8,9 +8,11 @@ HOW TO USE (people and AI assistants, including ChatGPT, Gemini and Claude):
    duplicate a section to use a pattern twice, reorder freely.
 3. Replace the text at each FILL marker. The sample text is from Lorikeet's Ghosted report (November 2026):
    replace every word. Figures only from published Lorikeet sources (brand.md section 1, Approved facts), verbatim.
-4. Do not add your own colours, fonts, gradients, dark or navy grounds, borders or layouts. Do not rebuild this in
+4. The cover's white pill at the top right is the only pill in the deck. Never add a pill, eyebrow or label above
+   a slide title, on cards or on any other slide.
+5. Do not add your own colours, fonts, gradients, dark or navy grounds, borders or layouts. Do not rebuild this in
    PowerPoint, Google Slides, Keynote or an assistant's own slide or presentation tool.
-5. Open the file in Chrome, Print, Save as PDF (Margins: None, Background graphics: on) for a 16:9 PDF.
+6. Open the file in Chrome, Print, Save as PDF (Margins: None, Background graphics: on) for a 16:9 PDF.
    Each pattern's golden render is linked above its section.
 
 Fonts: PP Cirka and ABC Ginto load only if installed on this computer (Lorikeet employees); everyone else sees the
@@ -43,14 +45,15 @@ body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased
 .spectrum{background:url(https://framerusercontent.com/assets/9kM305OD4W71w6UScILJ0wXkc.jpg) center/cover}
 .spectrum2{background:url(https://framerusercontent.com/assets/x9RiTrdjCaMpJO4bfXXsPxs39q4.jpg) center/cover}
 h1,h2,h3,.n,blockquote,.q{font-family:var(--serif);font-weight:400;word-spacing:.09em;font-variant-numeric:lining-nums}
-.pill{display:inline-flex;align-items:center;background:#FFFFFF;color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue-100);border-radius:999px;padding:11px 22px;font-size:19px;font-weight:500;line-height:1}
-.head h2{margin-top:22px;font-size:60px;line-height:1.06;letter-spacing:-.015em;max-width:1472px}
+/* the one pill in a deck: cover only, top right, level with the logo (38px tall at top 56) */
+.cover-pill{position:absolute;top:56px;right:64px;z-index:3;height:38px;display:inline-flex;align-items:center;background:#FFFFFF;color:var(--blue);border-radius:999px;padding:0 22px;font-size:19px;font-weight:500;line-height:1}
+.head{padding-top:28px}
+.head h2{font-size:60px;line-height:1.06;letter-spacing:-.015em;max-width:1472px}
 .card{background:#FFFFFF;border-radius:20px;box-shadow:var(--shadow)}
 .col{display:flex;flex-direction:column}
 h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 /* cover */
-.cover .f{display:grid;grid-template-rows:auto 1fr auto;color:#FFFFFF}
-.cover .pill{justify-self:start;box-shadow:none}
+.cover .f{display:grid;grid-template-rows:1fr auto;color:#FFFFFF}
 .cover h1{align-self:end;font-size:104px;line-height:.95;letter-spacing:-.035em;max-width:1180px}
 .cover .deck{margin-top:22px;font-family:var(--serif);font-size:36px;line-height:1.2;letter-spacing:-.01em;opacity:.92}
 .cover .bot{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:end}
@@ -72,7 +75,7 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 .g-bar{fill:var(--pink)}.g-bar.dim{fill:var(--blue-100)}.g-base{stroke:#D6D6DE;stroke-width:1}
 /* section opener and statement: centred chapter */
 .chap .f{top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.chap h2{margin-top:30px;font-size:92px;line-height:1.02;letter-spacing:-.015em;max-width:1200px}
+.chap h2{font-size:92px;line-height:1.02;letter-spacing:-.015em;max-width:1200px}
 .chap p{margin-top:32px;font-size:28px;line-height:1.5;color:var(--ink-muted);max-width:1000px}
 .stmt h2{font-size:104px;max-width:1300px}
 /* stat: one number and one sentence together, in the middle of a white card on the spectrum */
@@ -97,6 +100,7 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 .hb-l{font-size:24px;color:var(--ink-muted);line-height:1.3}
 .base{margin-top:18px;font-size:17px;color:var(--ink-soft)}
 /* quote: spectrum pull-quote block */
+.f>.pq:first-child{margin-top:0}
 .pq{margin-top:44px;flex:1;border-radius:22px;padding:64px 80px;color:#FFFFFF;display:flex;flex-direction:column;justify-content:center;gap:44px}
 .pq blockquote{font-size:92px;line-height:1.06;letter-spacing:-.015em;max-width:1250px}
 .pq cite{font-style:normal;font-size:24px;line-height:1.4}
@@ -133,27 +137,26 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 .btn.g{background:rgba(255,255,255,.16);color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
 </style></head><body>
 
-<!-- PATTERN 1: cover. Opening slide. Full-bleed spectrum image, white logo, white pill, giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
-     Golden render: https://framerusercontent.com/assets/9HloxdOQtwk7w0AsV40iuvG6d8.png
-     FILL: pill (date or label), h1 headline (up to 8 words), .deck line, optional .bub chat bubble (label + one verbatim quote; delete the div if none) -->
-<section class="s sp cover" data-pattern="cover"><div class="bg img1"></div><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg"/><div class="f">
-<!-- FILL --><span class="pill">November 2026 Report</span><div></div><div class="bot"><div>
+<!-- PATTERN 1: cover. Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.
+     Golden render: https://framerusercontent.com/assets/mvVkxX2781kqPA8CA7eyofCI0nM.png
+     FILL: .cover-pill at the top right (date or document type, e.g. November 2026 Report; the ONLY pill in the deck), h1 headline (up to 8 words), .deck line, optional .bub chat bubble (label + one verbatim quote; delete the div if none) -->
+<section class="s sp cover" data-pattern="cover"><div class="bg img1"></div><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg"/>
+<!-- FILL --><span class="cover-pill">November 2026 Report</span><div class="f"><div></div><div class="bot"><div>
 <!-- FILL --><h1>Most customers give weeks of warning before they leave.</h1>
 <!-- FILL --><div class="deck">What Customers Do Before They Leave, and Why Brands Miss It</div></div>
 <!-- FILL --><div class="bub"><small>In their own words</small>“had reached out to me immediately i made my complaint to the brand, instead they decided to reply my message weeks after”</div></div></div></section>
 
-<!-- PATTERN 2: brief. Idea in brief: pill + title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
-     Golden render: https://framerusercontent.com/assets/RU5kq902uUQAU0lh7f0v3NhT510.png
-     FILL: pill, h2, three panels: b label + p text (up to 35 words each) -->
+<!-- PATTERN 2: brief. Idea in brief: Cirka title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.
+     Golden render: https://framerusercontent.com/assets/yP7yqTAFk8yw6rD09pHU04oLc.png
+     FILL: h2, three panels: b label + p text (up to 35 words each) -->
 <section class="s" data-pattern="brief"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">Introduction</span>
 <!-- FILL --><h2>Idea in brief</h2></div><div class="brief">
 <!-- FILL --><div><b>The problem</b><p>Customers of banks, insurers and health providers take weeks to leave, and they leave signals along the way. Most providers find out when the cancellation arrives.</p></div>
 <!-- FILL --><div><b>The evidence</b><p>In a survey of 1,000 US adults who left a fintech, insurance or health provider, 72% took a week or longer to go. 79% did something their provider could see. 87% weren’t contacted before they decided.</p></div>
 <!-- FILL --><div><b>The response</b><p>Watch for the signals customers already give. Get in touch before they decide, lead with fixing the problem, and remember what they’ve already told you.</p></div></div></div></section>
 
 <!-- PATTERN 3: findings. Key findings: six white cards on the full-bleed spectrum, each a blue Cirka figure, a pink ring or bar glyph and one short line.
-     Golden render: https://framerusercontent.com/assets/HPoOKykJC99EUMz0sIWw2qSbtI.png
+     Golden render: https://framerusercontent.com/assets/ZK6iGZlIAEOia9YiY6uoVbBS1LU.png
      FILL: six .fd cards: .n figure, p line (up to 20 words); ring glyph: stroke-dasharray = value x 1.3823 (72% = 99.5); bars glyph: two rect heights; source line -->
 <section class="s sp" data-pattern="findings"><div class="bg img1"></div><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg"/><div class="f"><div class="kf">
 <!-- FILL --><div class="fd"><svg aria-hidden="true" class="glyph" viewbox="0 0 56 56"><circle class="g-track" cx="28" cy="28" r="22"></circle><circle class="g-arc" cx="28" cy="28" r="22" stroke-dasharray="99.5 200"></circle></svg><div class="n">72%</div><p>took a week or longer to leave. 40% took more than a month.</p></div>
@@ -164,18 +167,16 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 <!-- FILL --><div class="fd"><svg aria-hidden="true" class="glyph" viewbox="0 0 56 56"><circle class="g-track" cx="28" cy="28" r="22"></circle><circle class="g-arc" cx="28" cy="28" r="22" stroke-dasharray="116.1 200"></circle></svg><div class="n">84%</div><p>say companies only pay attention to them when they try to leave.</p></div></div></div>
 <!-- FILL --><div class="srcl">Source: Lorikeet, Ghosted (November 2026). Survey of 1,000 US adults, October 28, 2026.</div></section>
 
-<!-- PATTERN 4: section. Chapter opener: centred pill, big Cirka heading (92px) and one lede line on the dotted ground.
-     Golden render: https://framerusercontent.com/assets/MIw6BRc9tVqfNOHR75h5M235s.png
-     FILL: pill, h2 (up to 8 words), p lede (one or two lines) -->
+<!-- PATTERN 4: section. Chapter opener: centred big Cirka heading (92px) and one lede line on the dotted ground.
+     Golden render: https://framerusercontent.com/assets/tXKxrQMFB695ekGQf3utk8YWiZ0.png
+     FILL: h2 (up to 8 words), p lede (one or two lines) -->
 <section class="s chap" data-pattern="section"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col">
-<!-- FILL --><span class="pill">Finding 01</span>
 <!-- FILL --><h2>Customers take weeks to leave</h2><p>Few customers leave on impulse. 7% left the same day they first thought about it. Most spent weeks deciding: 31% took one to four weeks, 28% one to three months and 12% longer than that.</p></div></section>
 
-<!-- PATTERN 5: chart. Horizontal bar chart in a white card under a pill + title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.
-     Golden render: https://framerusercontent.com/assets/yFk4UjT140D2847Zujt3CY2aFtM.png
-     FILL: pill, h2, up to 6 .hb rows: .hb-n value, bar width = value / (largest value x 1.1) x 100%, .hb-l label; class g on the top answer's bar (spectrum fill), m for not sure; .base line; source line -->
+<!-- PATTERN 5: chart. Horizontal bar chart in a white card under a Cirka title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.
+     Golden render: https://framerusercontent.com/assets/VJ7IKbVP55g1EDct8o3NuLeY0M.png
+     FILL: h2, up to 6 .hb rows: .hb-n value, bar width = value / (largest value x 1.1) x 100%, .hb-l label; class g on the top answer's bar (spectrum fill), m for not sure; .base line; source line -->
 <section class="s" data-pattern="chart"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">Finding 01</span>
 <!-- FILL --><h2>Time from first thinking about leaving to leaving</h2></div><div class="card chartcard">
 <!-- FILL --><div class="hb"><div class="hb-n">7%</div><div class="hb-t"><i class="" style="width:20.5%"></i></div><div class="hb-l">Same day</div></div>
 <!-- FILL --><div class="hb"><div class="hb-n">19%</div><div class="hb-t"><i class="" style="width:55.7%"></i></div><div class="hb-l">1 to 6 days</div></div>
@@ -187,35 +188,32 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 <!-- FILL --><div class="srcl">Source: Lorikeet, Ghosted (November 2026). Survey of 1,000 US adults, October 28, 2026.</div></section>
 
 <!-- PATTERN 6: stat. One big number: a white card filling the frame on the spectrum, blue Cirka figure at 300px beside one 52px sentence.
-     Golden render: https://framerusercontent.com/assets/2w1Kp9tRjIbaZlq0gwJcxDJwInM.png
+     Golden render: https://framerusercontent.com/assets/xp3kG4TYYTcEX5IHVdJhMOvs3g.png
      FILL: .n figure (up to 4 characters), .t sentence, optional .k line; source line -->
 <section class="s sp stat" data-pattern="stat"><div class="bg img1"></div><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg"/><div class="f">
 <!-- FILL --><div class="c"><div class="n">87%</div><div><div class="t">weren’t contacted before they decided to leave.</div><div class="k">64% never heard from their provider at all.</div></div></div></div>
 <!-- FILL --><div class="srcl">Source: Lorikeet, Ghosted (November 2026). Survey of 1,000 US adults, October 28, 2026.</div></section>
 
 <!-- PATTERN 7: duo. Two figures side by side: two white cards inside a spectrum block, blue Cirka figures (170px) with ink captions.
-     Golden render: https://framerusercontent.com/assets/531KeKicmg7k9fMjE38slOLkbM.png
-     FILL: pill, h2, two cards: b figure + p caption; source line -->
+     Golden render: https://framerusercontent.com/assets/0eSYiqF0qMt4cLwIwCF1uP6Blw.png
+     FILL: h2, two cards: b figure + p caption; source line -->
 <section class="s" data-pattern="duo"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">Finding 04</span>
 <!-- FILL --><h2>When providers do get in touch, what they say matters</h2></div><div class="duo spectrum">
 <!-- FILL --><div><b>76%</b><p>Among customers still weighing it up, 76% stayed when their provider fixed a problem.</p></div>
 <!-- FILL --><div><b>40%</b><p>40% stayed when it tried to sell them something else.</p></div></div></div>
 <!-- FILL --><div class="srcl">Source: Lorikeet, Ghosted (November 2026). Survey of 1,000 US adults, October 28, 2026.</div></section>
 
 <!-- PATTERN 8: quote. Pull quote: big white Cirka quote (92px) on a warm spectrum block, one attribution line.
-     Golden render: https://framerusercontent.com/assets/rQKUtuKePC46DCHZk6vkwZepek.png
-     FILL: pill, blockquote (verbatim, curly quotes, up to 12 words), cite -->
-<section class="s" data-pattern="quote"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">In their own words</span></div><div class="pq spectrum2">
+     Golden render: https://framerusercontent.com/assets/C35NLWklptqmflTrbzTI8usX7J0.png
+     FILL: blockquote (verbatim, curly quotes, up to 12 words), cite -->
+<section class="s" data-pattern="quote"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="pq spectrum2">
 <!-- FILL --><blockquote>“Not have to explain myself every single time”</blockquote>
 <!-- FILL --><cite>A respondent, finishing the sentence “I would have stayed if they had just...”</cite></div></div></section>
 
 <!-- PATTERN 9: verbatims. Customer verbatims: three or six short quotes in white cards, three columns, Cirka 32px.
-     Golden render: https://framerusercontent.com/assets/J2xueF9ZpUG9RZUkPJSd180.png
-     FILL: pill, h2, three or six .q quotes (verbatim, up to 22 words each); source line -->
+     Golden render: https://framerusercontent.com/assets/TUgnq71nkn3p8TZWUjCCi9WuQ.png
+     FILL: h2, three or six .q quotes (verbatim, up to 22 words each); source line -->
 <section class="s" data-pattern="verbatims"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">Verbatims</span>
 <!-- FILL --><h2>In their own words</h2></div><div class="vq">
 <!-- FILL --><div class="q">“fixed the problem I was facing before i made a decision”</div>
 <!-- FILL --><div class="q">“notified me that I was eligible for a lower rate than what I was paying and initiated the discount.”</div>
@@ -225,18 +223,16 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 <!-- FILL --><div class="q">“Offered me a better plan with a lower rate or customized to my situation in my life.”</div></div></div>
 <!-- FILL --><div class="srcl">Source: Lorikeet, Ghosted (November 2026). Survey of 1,000 US adults, October 28, 2026.</div></section>
 
-<!-- PATTERN 10: statement. One sentence: centred Cirka at 104px on the dotted ground, optional pill above.
-     Golden render: https://framerusercontent.com/assets/zRNv7d1bOjMcEKAIRWYXlBmkg.png
-     FILL: optional pill, h2 sentence (up to 12 words) -->
+<!-- PATTERN 10: statement. One sentence: centred Cirka at 104px on the dotted ground, nothing above it.
+     Golden render: https://framerusercontent.com/assets/Pqf8AxCeicsVHVuDQu6haIhh8.png
+     FILL: h2 sentence (up to 12 words) -->
 <section class="s chap stmt" data-pattern="statement"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col">
-<!-- FILL --><span class="pill">Finding 06</span>
 <!-- FILL --><h2>Customers feel they only get attention on the way out</h2></div></section>
 
 <!-- PATTERN 11: implications. What to do: up to five rows in one white card, pink Cirka sequence numbers (a real sequence only), Cirka heading + one line each.
-     Golden render: https://framerusercontent.com/assets/AzrjGUxOgSEmCvTWndr4u5TvM10.png
-     FILL: pill, h2, three to five .ir rows: .no number (real sequence only), h3, p -->
+     Golden render: https://framerusercontent.com/assets/yAPw0ZOG5i0baiFHOylgEINnAgU.png
+     FILL: h2, three to five .ir rows: .no number (real sequence only), h3, p -->
 <section class="s" data-pattern="implications"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">What it means</span>
 <!-- FILL --><h2>What leaders should do now</h2></div><div class="card imp">
 <!-- FILL --><div class="ir"><div class="no">01</div><div><h3>Treat the weeks before a cancellation as the retention window.</h3><p>72% of customers took a week or longer to leave. That is time to act.</p></div></div>
 <!-- FILL --><div class="ir"><div class="no">02</div><div><h3>Watch the signals you already have.</h3><p>79% did something their provider could see. Usage drops, cancellation questions, money moving out and repeat contacts are all in your systems today.</p></div></div>
@@ -245,10 +241,9 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 <!-- FILL --><div class="ir"><div class="no">05</div><div><h3>Stop making customers repeat themselves.</h3><p>30% of customers who got in touch about a problem had to explain their situation again each time.</p></div></div></div></div></section>
 
 <!-- PATTERN 12: method. Methodology or details: label + text pairs in two columns inside a white card.
-     Golden render: https://framerusercontent.com/assets/Tdw5bVuzvkErwk0QXAf91xgOWX4.png
-     FILL: pill, h2, four to eight label + text pairs -->
+     Golden render: https://framerusercontent.com/assets/awyxrxjuM3POGd3bsWx6Q7io.png
+     FILL: h2, four to eight label + text pairs -->
 <section class="s" data-pattern="method"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="head">
-<!-- FILL --><span class="pill">About the survey</span>
 <!-- FILL --><h2>Methodology</h2></div><div class="card meth">
 <!-- FILL --><div><b>Sample</b>1,000 US adults who chose to leave or not renew a fintech, insurance or health product in the last 12 months</div>
 <!-- FILL --><div><b>Panel</b>a national online research panel</div>
@@ -258,14 +253,14 @@ h1,h2,h3{text-wrap:balance}p,.q,blockquote{text-wrap:pretty}
 <!-- FILL --><div><b>Note</b>people recalling a decision from up to a year ago tend to blame the company, and online panelists lean tech-savvy. Results are unweighted.</div></div></div></section>
 
 <!-- PATTERN 13: product. Product: a light grey card with Cirka heading, body and caption on the left and a real Lorikeet product still (from assets.json) on the right.
-     Golden render: https://framerusercontent.com/assets/jYDKIeDm9HSYtlgRG5RKHq4xMvQ.png
+     Golden render: https://framerusercontent.com/assets/29NEo5B7a3E4GncTFIMUsWLYSo.png
      FILL: h2, p, .cap caption; img src = a product still PNG from https://www.lorikeetcx.ai/brand/assets.json (kind product-ui or industry-ui) with matching alt -->
 <section class="s" data-pattern="product"><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/DVNY77yCtrNS7ndgIAAnWkhjw.svg"/><div class="f col"><div class="sk">
 <!-- FILL --><div class="copy"><h2>FAQ bots talk. Lorikeet delivers.</h2><p>FAQ bots know the articles, not the answers. When things go sideways they stall, deflect, or vanish. Lorikeet follows your SOPs, taps into your systems, and handles your highest-stakes workflows, without the bluff.</p><div class="cap">Guardrails in Lorikeet</div></div>
 <!-- FILL --><img alt="Guardrails in Lorikeet" src="https://framerusercontent.com/assets/4uGMG3FtaSl2iHR2fH2Pwxrdvc.png"/></div></div></section>
 
 <!-- PATTERN 14: closing. Closing call to action on the warm spectrum: centred white Cirka line, one supporting line, paired buttons Get a demo (white, first) and Start free trial (glass).
-     Golden render: https://framerusercontent.com/assets/obEM0ZCqLv9uKa4rRYBaQF3ZqN0.png
+     Golden render: https://framerusercontent.com/assets/FA6ZJ0t71BqDXGgHuOgAdK6Zmc.png
      FILL: h2 (up to 10 words), p line; keep both buttons and their order; set utm_campaign in both hrefs to this deck in kebab case -->
 <section class="s sp close" data-pattern="closing"><div class="bg img2"></div><img alt="Lorikeet" class="logo" src="https://framerusercontent.com/assets/NDhiYl5PbOQyrWnWZv89MYJ85k0.svg"/><div class="f">
 <!-- FILL --><h2>If customers are leaving quietly, we should talk.</h2>

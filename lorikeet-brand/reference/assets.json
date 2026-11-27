@@ -1,7 +1,7 @@
 {
  "name": "Lorikeet brand assets",
  "version": "0.1.0",
- "updated": "2026-11-26",
+ "updated": "2026-11-27",
  "brand_md": "https://www.lorikeetcx.ai/brand.md",
  "fonts": "Font files are not distributed. See brand.md section 6 (Typography) for the fallback stacks and the employee Drive folder.",
  "hosted_note": "Every file is hosted. framerusercontent.com URLs serve the file under a content-hash name: save it under its `file` name.",
@@ -1345,12 +1345,12 @@
   {
    "id": "slide-pattern-cover",
    "kind": "slide-pattern",
-   "use": "Opening slide. Full-bleed spectrum image, white logo, white pill, giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.",
+   "use": "Opening slide. Full-bleed spectrum image, white logo top left, white date pill top right (the only pill in a deck), giant Cirka headline (104px), Cirka deck line, optional white chat bubble with a verbatim quote.",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
      "file": "lorikeet-slide-cover.png",
-     "url": "https://framerusercontent.com/assets/9HloxdOQtwk7w0AsV40iuvG6d8.png",
+     "url": "https://framerusercontent.com/assets/mvVkxX2781kqPA8CA7eyofCI0nM.png",
      "format": "png",
      "px": [
       1600,
@@ -1364,12 +1364,12 @@
   {
    "id": "slide-pattern-brief",
    "kind": "slide-pattern",
-   "use": "Idea in brief: pill + title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.",
+   "use": "Idea in brief: Cirka title, then three grey panels (#F2F2F2) with a blue label and 30px text, on the dotted ground.",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
      "file": "lorikeet-slide-brief.png",
-     "url": "https://framerusercontent.com/assets/RU5kq902uUQAU0lh7f0v3NhT510.png",
+     "url": "https://framerusercontent.com/assets/yP7yqTAFk8yw6rD09pHU04oLc.png",
      "format": "png",
      "px": [
       1600,
@@ -1388,7 +1388,7 @@
    "files": [
     {
      "file": "lorikeet-slide-findings.png",
-     "url": "https://framerusercontent.com/assets/HPoOKykJC99EUMz0sIWw2qSbtI.png",
+     "url": "https://framerusercontent.com/assets/ZK6iGZlIAEOia9YiY6uoVbBS1LU.png",
      "format": "png",
      "px": [
       1600,
@@ -1402,12 +1402,12 @@
   {
    "id": "slide-pattern-section",
    "kind": "slide-pattern",
-   "use": "Chapter opener: centred pill, big Cirka heading (92px) and one lede line on the dotted ground.",
+   "use": "Chapter opener: centred big Cirka heading (92px) and one lede line on the dotted ground.",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
      "file": "lorikeet-slide-section.png",
-     "url": "https://framerusercontent.com/assets/MIw6BRc9tVqfNOHR75h5M235s.png",
+     "url": "https://framerusercontent.com/assets/tXKxrQMFB695ekGQf3utk8YWiZ0.png",
      "format": "png",
      "px": [
       1600,
@@ -1421,12 +1421,12 @@
   {
    "id": "slide-pattern-chart",
    "kind": "slide-pattern",
-   "use": "Horizontal bar chart in a white card under a pill + title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.",
+   "use": "Horizontal bar chart in a white card under a Cirka title; the top answer's bar is filled with a slice of the spectrum image, the rest lavender.",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
      "file": "lorikeet-slide-chart.png",
-     "url": "https://framerusercontent.com/assets/yFk4UjT140D2847Zujt3CY2aFtM.png",
+     "url": "https://framerusercontent.com/assets/VJ7IKbVP55g1EDct8o3NuLeY0M.png",
      "format": "png",
      "px": [
       1600,
@@ -1445,7 +1445,7 @@
    "files": [
     {
      "file": "lorikeet-slide-stat.png",
-     "url": "https://framerusercontent.com/assets/2w1Kp9tRjIbaZlq0gwJcxDJwInM.png",
+     "url": "https://framerusercontent.com/assets/xp3kG4TYYTcEX5IHVdJhMOvs3g.png",
      "format": "png",
      "px": [
       1600,
@@ -1464,7 +1464,7 @@
    "files": [
     {
      "file": "lorikeet-slide-duo.png",
-     "url": "https://framerusercontent.com/assets/531KeKicmg7k9fMjE38slOLkbM.png",
+     "url": "https://framerusercontent.com/assets/0eSYiqF0qMt4cLwIwCF1uP6Blw.png",
      "format": "png",
      "px": [
       1600,
@@ -1483,7 +1483,7 @@
    "files": [
     {
      "file": "lorikeet-slide-quote.png",
-     "url": "https://framerusercontent.com/assets/rQKUtuKePC46DCHZk6vkwZepek.png",
+     "url": "https://framerusercontent.com/assets/C35NLWklptqmflTrbzTI8usX7J0.png",
      "format": "png",
      "px": [
       1600,
@@ -1502,7 +1502,7 @@
    "files": [
     {
      "file": "lorikeet-slide-verbatims.png",
-     "url": "https://framerusercontent.com/assets/J2xueF9ZpUG9RZUkPJSd180.png",
+     "url": "https://framerusercontent.com/assets/TUgnq71nkn3p8TZWUjCCi9WuQ.png",
      "format": "png",
      "px": [
       1600,
@@ -1516,12 +1516,12 @@
   {
    "id": "slide-pattern-statement",
    "kind": "slide-pattern",
-   "use": "One sentence: centred Cirka at 104px on the dotted ground, optional pill above.",
+   "use": "One sentence: centred Cirka at 104px on the dotted ground, nothing above it.",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
      "file": "lorikeet-slide-statement.png",
-     "url": "https://framerusercontent.com/assets/zRNv7d1bOjMcEKAIRWYXlBmkg.png",
+     "url": "https://framerusercontent.com/assets/Pqf8AxCeicsVHVuDQu6haIhh8.png",
      "format": "png",
      "px": [
       1600,
@@ -1540,7 +1540,7 @@
    "files": [
     {
      "file": "lorikeet-slide-implications.png",
-     "url": "https://framerusercontent.com/assets/AzrjGUxOgSEmCvTWndr4u5TvM10.png",
+     "url": "https://framerusercontent.com/assets/yAPw0ZOG5i0baiFHOylgEINnAgU.png",
      "format": "png",
      "px": [
       1600,
@@ -1559,7 +1559,7 @@
    "files": [
     {
      "file": "lorikeet-slide-method.png",
-     "url": "https://framerusercontent.com/assets/Tdw5bVuzvkErwk0QXAf91xgOWX4.png",
+     "url": "https://framerusercontent.com/assets/awyxrxjuM3POGd3bsWx6Q7io.png",
      "format": "png",
      "px": [
       1600,
@@ -1578,7 +1578,7 @@
    "files": [
     {
      "file": "lorikeet-slide-product.png",
-     "url": "https://framerusercontent.com/assets/jYDKIeDm9HSYtlgRG5RKHq4xMvQ.png",
+     "url": "https://framerusercontent.com/assets/29NEo5B7a3E4GncTFIMUsWLYSo.png",
      "format": "png",
      "px": [
       1600,
@@ -1597,7 +1597,7 @@
    "files": [
     {
      "file": "lorikeet-slide-closing.png",
-     "url": "https://framerusercontent.com/assets/obEM0ZCqLv9uKa4rRYBaQF3ZqN0.png",
+     "url": "https://framerusercontent.com/assets/FA6ZJ0t71BqDXGgHuOgAdK6Zmc.png",
      "format": "png",
      "px": [
       1600,
