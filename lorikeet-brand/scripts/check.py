@@ -226,7 +226,7 @@ class Checker:
             for c in (HERE.parent / "reference/assets.json", HERE.parent / "dist/assets.json"):
                 if c.exists():
                     hosted |= set(re.findall(r'https://framerusercontent\.com/assets/[\w-]+\.(?:svg|png)', c.read_text())); break
-        if re.search(r'<body', text, re.I) and not (re.search(r'lorikeet-(logo|icon|app-icon)[\w@.-]*\.(svg|png|jpg)|id="lk-logo"', re.sub(r'<!--.*?-->', '', text, flags=re.S)) or any(u in text for u in hosted)):
+        if re.search(r'<body', text, re.I) and not (re.search(r'lorikeet-(logo|icon|app-icon)[\w@.-]*\.(svg|png|jpg)|id="lk-logo"|<svg[^>]*aria-label="Lorikeet"', re.sub(r'<!--.*?-->', '', text, flags=re.S)) or any(u in text for u in hosted)):
             self.r.add("WARN", f, "no Lorikeet logo file referenced")
 
     PILL_CLS = re.compile(r'(?i)(pill|eyebrow|kicker|badge|chip)')
@@ -281,10 +281,12 @@ class Checker:
 
     # ---------- per type ----------
     def text_file(self, f, text, kind):
+        self.check_fontdata(f, text)
+        # embedded images (self-contained starters): check everything except the base64 payloads
+        text = re.sub(r'(data:image/[\w.+-]+;base64,)[A-Za-z0-9+/=]+', r'\1', text)
         prof = self.profile(text)
         self.check_dashes(f, text, kind == "html")
         self.check_placeholders(f, text)
-        self.check_fontdata(f, text)
         if kind in ("html", "css", "svg"):
             self.check_hex(f, text, prof)
             self.check_css(f, text, prof)
@@ -351,6 +353,7 @@ class Checker:
         if ext in FONT_EXT: self.r.add("FAIL", p, "font file present: licensed fonts never ship"); return
         if ext in (".html", ".htm"): self.text_file(p, p.read_text(errors="ignore"), "html")
         elif ext in (".css", ".svg"): self.text_file(p, p.read_text(errors="ignore"), ext[1:])
+        elif ext == ".txt" and "<!DOCTYPE html" in p.read_text(errors="ignore")[:200]: self.text_file(p, p.read_text(errors="ignore"), "html")  # HTML served as text
         elif ext in (".md", ".txt", ".json", ".py", ".yml", ".yaml"):
             t = p.read_text(errors="ignore"); self.check_dashes(p, t); self.check_fontdata(p, t)
             if ext == ".json":

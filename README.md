@@ -28,6 +28,8 @@ Claude.ai: upload `lorikeet-brand-skill.zip` under Settings, Capabilities, Skill
 | `lorikeet-brand/assets/` | Logos (SVG, PNG), gradient grounds and product UI stills. Full-size files and MP4 loops are listed in `reference/assets.json` |
 | `lorikeet-brand-skill.zip` | The same folder, zipped |
 
+No code? The self-contained starters (every image embedded, so they work offline and in sandboxes that block image downloads) are hosted as text: deck https://www.lorikeetcx.ai/brand/slides/starter-deck.txt, one-pager https://www.lorikeetcx.ai/brand/docs/starter-one-pager.txt, brochure https://www.lorikeetcx.ai/brand/docs/starter-brochure.txt. The same files are in `lorikeet-brand/templates/` (starter-deck.html, starter-one-pager.html, starter-brochure.html).
+
 ## Fonts
 
 No font files are included, and none may be added. PP Cirka and ABC Ginto are licensed fonts. The templates use them

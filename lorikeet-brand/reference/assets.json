@@ -1290,7 +1290,7 @@
   {
    "id": "slides-starter-deck",
    "kind": "slide-starter",
-   "use": "Self-contained HTML starter deck (1600 x 900, all 14 slide patterns, FILL markers). Every Lorikeet deck starts from this file; output HTML, print to a 16:9 PDF.",
+   "use": "Self-contained HTML starter deck (1600 x 900, all 14 slide patterns, FILL markers, every image embedded so it needs no downloads). Every Lorikeet deck starts from this file; output HTML, print to a 16:9 PDF.",
    "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
    "files": [
     {
@@ -1303,6 +1303,51 @@
      ],
      "hosted": true,
      "note": "served as text/plain; save it as starter-deck.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-starter-one-pager",
+   "kind": "doc-starter",
+   "use": "Self-contained A4 company one-pager starter (1 page, every image embedded). Replace the text, print to an A4 PDF.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "starter-one-pager.html",
+     "url": "https://www.lorikeetcx.ai/brand/docs/starter-one-pager.txt",
+     "format": "html",
+     "hosted": true,
+     "note": "served as text/plain; save it as starter-one-pager.html"
+    }
+   ]
+  },
+  {
+   "id": "doc-starter-brochure",
+   "kind": "doc-starter",
+   "use": "Self-contained A4 brochure starter (7 pages, every image embedded). Replace the text, print to an A4 PDF.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "starter-brochure.html",
+     "url": "https://www.lorikeetcx.ai/brand/docs/starter-brochure.txt",
+     "format": "html",
+     "hosted": true,
+     "note": "served as text/plain; save it as starter-brochure.html"
+    }
+   ]
+  },
+  {
+   "id": "drive-brand-assets",
+   "kind": "folder",
+   "use": "Lorikeet employees only: Google Drive folder with the original logos, gradients, product stills and starters.",
+   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
+   "files": [
+    {
+     "file": "Brand assets (Google Drive folder)",
+     "url": "https://drive.google.com/drive/folders/1isos7b-GaOAaCPAH_vbS5TFvmTEjQmlB",
+     "format": "folder",
+     "hosted": true,
+     "note": "Lorikeet Google Workspace accounts only"
     }
    ]
   },

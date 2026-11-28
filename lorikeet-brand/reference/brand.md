@@ -6,8 +6,8 @@ This section is the brief for any AI assistant (ChatGPT, Gemini, Claude or anoth
 
 **Slides and decks**
 
-1. Fetch the starter deck: https://www.lorikeetcx.ai/brand/slides/starter-deck.txt (HTML source served as plain text; https://www.lorikeetcx.ai/brand/slides/starter-deck.html redirects to it). It is one self-contained HTML file with all 14 Lorikeet slide patterns at 1600 x 900 px, the real spectrum images and logos by absolute URL, the brand font stacks and FILL markers.
-2. Output one complete HTML file built from it: keep its `<style>` block, class names and image URLs exactly; choose one pattern per slide; replace the text at the FILL markers; delete the sections you do not use.
+1. Fetch the starter deck: https://www.lorikeetcx.ai/brand/slides/starter-deck.txt (HTML source served as plain text; https://www.lorikeetcx.ai/brand/slides/starter-deck.html redirects to it). It is one self-contained HTML file with all 14 Lorikeet slide patterns at 1600 x 900 px, the brand font stacks and FILL markers. Every image is embedded in the file (spectrum grounds and blocks as WebP data, logos as inline SVG, all 11 product stills in a template at the end), so it works offline and in sandboxes that cannot download images: nothing else needs fetching.
+2. Output one complete HTML file built from it: keep its `<style>` blocks, class names, inline logo SVGs and embedded images exactly; choose one pattern per slide; replace the text at the FILL markers; delete the slide sections you do not use. Never replace an embedded image with an external image URL and never delete the EMBEDDED IMAGES block at the end of the file. If you can run code, download the file and edit the text with code rather than retyping it.
 3. Do not use your own slide or presentation tool, theme or templates (built-in slide generators, PowerPoint, Google Slides, Keynote, Canva, and the built-in slide features of ChatGPT, Gemini, Claude and Copilot): decks made there do not match the Lorikeet brand and are not approved for use. Lorikeet decks exist only as this HTML. If the user asks for slides or a deck, give them the HTML file and tell them: save it as deck.html, open it in Chrome, then Print, Save as PDF (Margins: None, Background graphics: on) for a 16:9 PDF.
 4. Content: Lorikeet's own words and figures only (brand.md section 1, Approved facts, and published lorikeetcx.ai pages), verbatim, with a source line on data slides. No invented numbers, customers or quotes.
 
@@ -69,6 +69,11 @@ A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, 
 | Labels | Ginto 600, Blue | 22px |
 | Cover pill (cover only, top right) | Ginto 500, Blue on white | 19px, 38px tall |
 | Source line, chart base line | Ginto, Muted #555555 (Ink on the spectrum) | 16 to 17px (the only text under 21px) |
+
+**A4 one-pagers and brochures.** Start from the self-contained A4 starters, built the same way (every image embedded): one-pager https://www.lorikeetcx.ai/brand/docs/starter-one-pager.txt, brochure (7 pages) https://www.lorikeetcx.ai/brand/docs/starter-brochure.txt. Replace the text, keep the styles and embedded images, print to an A4 PDF from Chrome.
+
+**Lorikeet employees** (assistants with access to the Lorikeet Google Drive): the original files are in the Marketing shared drive, 01 Brand > Brand assets: https://drive.google.com/drive/folders/1isos7b-GaOAaCPAH_vbS5TFvmTEjQmlB (Logos: SVG and 4x PNG; Gradients: spectrum and slide grounds; Product UI: the 11 stills; Templates: the self-contained starters). Fonts are in 01 Brand > Typeface.
+
 
 **Other material.** One-pagers, brochures, press releases and reports are A4 HTML pages printed to PDF on the same system (dotted ground, white cards, spectrum blocks, the same fonts): see brand.md section 12, Output recipes. Social cards are rendered images on the same system. Tools that can run code can use the full template set in the skill: https://www.lorikeetcx.ai/brand/lorikeet-brand-skill.zip. Tokens: https://www.lorikeetcx.ai/brand/tokens.json. Every asset URL: https://www.lorikeetcx.ai/brand/assets.json.
 
@@ -626,7 +631,7 @@ Each recipe names its template in the lorikeet-brand skill (zip above) and the c
 
 Template: `templates/slides/deck.html`
 
-1. No code? Start from the hosted starter deck (https://www.lorikeetcx.ai/brand/slides/starter-deck.html, also templates/slides/starter-deck.html in the skill): copy it, keep the style block, fill the FILL slots, open in Chrome and print to a 16:9 PDF. With the skill and Python, use the JSON-driven deck.html below.
+1. No code? Start from the hosted starter deck (https://www.lorikeetcx.ai/brand/slides/starter-deck.txt, also templates/slides/starter-deck.html in the skill). It is self-contained (every image embedded, no downloads): copy it, keep the style blocks and the embedded images, fill the FILL slots, open in Chrome and print to a 16:9 PDF. With the skill and Python, use the JSON-driven deck.html below.
 2. Start a working copy: python3 templates/lib/render.py init deck work/ (template, report.css and assets in one folder you can hand over).
 3. Edit the JSON block inside deck.html: one object per slide. Patterns from the report components: cover (spectrum, date pill top right, giant Cirka headline, serif deck, chat bubble), brief (idea-in-brief panels), findings (key findings grid on the spectrum, blue numbers, pink ring or bar glyphs), section (chapter opener), statement, stat (one Cirka number + one Ginto sentence together in the middle of a white card on the spectrum), duo (two figures on white cards inside a spectrum block, Blue Cirka figures and ink captions), chart (report bars, top answers in a spectrum fill), quote (spectrum pull-quote block), verbatims (3-column verbatim cards), implications, method (methodology), product (real product still in a skill-card layout), closing (spectrum2 CTA with paired pills).
 4. One idea per slide. Every figure verbatim from its published source; quotes verbatim in curly quotes.
@@ -640,20 +645,22 @@ Template: `templates/slides/deck.html`
 
 Template: `templates/pdf/one-pager.html`
 
-1. Start a working copy: python3 templates/lib/render.py init one-pager work/ (self-contained folder you can hand over).
-2. Keep the structure: logo, hero panel on the spectrum image with one Cirka headline, lead, three points, three fact tiles, a quote card, the paired CTA, the legal line. The quote card holds one of the published customer quotes in section 1, or, if none fits, a Blue 900 statement card with one approved fact in Cirka (no quote marks).
-3. Render (A4 only): python3 templates/lib/render.py pdf one-pager.html out.pdf [--bleed 3].
-4. Run check.py on the PDF and the HTML; the PDF must be exactly one page.
+1. No code? Start from the hosted self-contained starter (https://www.lorikeetcx.ai/brand/docs/starter-one-pager.txt, every image embedded): replace the text, keep the styles and embedded images, print to an A4 PDF from Chrome.
+2. Start a working copy: python3 templates/lib/render.py init one-pager work/ (self-contained folder you can hand over).
+3. Keep the structure: logo, hero panel on the spectrum image with one Cirka headline, lead, three points, three fact tiles, a quote card, the paired CTA, the legal line. The quote card holds one of the published customer quotes in section 1, or, if none fits, a Blue 900 statement card with one approved fact in Cirka (no quote marks).
+4. Render (A4 only): python3 templates/lib/render.py pdf one-pager.html out.pdf [--bleed 3].
+5. Run check.py on the PDF and the HTML; the PDF must be exactly one page.
 
 ### Brochure (A4 pages on the report system)
 
 Template: `templates/brochure/brochure.html`
 
-1. Start a working copy: python3 templates/lib/render.py init brochure work/. A product or sales brochure (no research figures) uses cover, intro with side panel, the product and security page (page 6b: a real product still beside four trust rows, three fact tiles and a Blue 900 callout, every line from section 1), and the closing back page; the key findings and finding pages are for research brochures. Delete the sample pages you do not use.
-2. Page types, each <section class="page">: cover (hero block on the spectrum + 3 stat tiles), intro with side panel, key findings rows (pink numbers, blue Cirka figures, ring or bar glyphs), finding page (spectrum figure block, chart card, finding highlight, interpretation), implications, customer story card, product and security (product still beside trust fact rows, three fact tiles, Blue 900 callout; approved facts only), closing back page (spectrum2 block, paired CTA, contact).
-3. Each page: serif title, lead, card (no eyebrow pill: the cover pill, top right, is the only pill). Furniture (logo, running head, footer with page number) is in the template; page numbers are filled in automatically.
-4. No box-shadows in print; Cirka gets word-spacing .09em; build on macOS Chrome when the page has tracked uppercase.
-5. Render: python3 templates/lib/render.py pdf brochure.html out.pdf [--bleed 3]; check the page count equals the number of sections, then run check.py.
+1. No code? Start from the hosted self-contained starter (https://www.lorikeetcx.ai/brand/docs/starter-brochure.txt, 7 A4 pages, every image embedded): replace the text, keep the styles and embedded images, print to an A4 PDF from Chrome.
+2. Start a working copy: python3 templates/lib/render.py init brochure work/. A product or sales brochure (no research figures) uses cover, intro with side panel, the product and security page (page 6b: a real product still beside four trust rows, three fact tiles and a Blue 900 callout, every line from section 1), and the closing back page; the key findings and finding pages are for research brochures. Delete the sample pages you do not use.
+3. Page types, each <section class="page">: cover (hero block on the spectrum + 3 stat tiles), intro with side panel, key findings rows (pink numbers, blue Cirka figures, ring or bar glyphs), finding page (spectrum figure block, chart card, finding highlight, interpretation), implications, customer story card, product and security (product still beside trust fact rows, three fact tiles, Blue 900 callout; approved facts only), closing back page (spectrum2 block, paired CTA, contact).
+4. Each page: serif title, lead, card (no eyebrow pill: the cover pill, top right, is the only pill). Furniture (logo, running head, footer with page number) is in the template; page numbers are filled in automatically.
+5. No box-shadows in print; Cirka gets word-spacing .09em; build on macOS Chrome when the page has tracked uppercase.
+6. Render: python3 templates/lib/render.py pdf brochure.html out.pdf [--bleed 3]; check the page count equals the number of sections, then run check.py.
 
 ### Bifold brochure (A4 landscape, folds to A5)
 
@@ -731,6 +738,7 @@ A piece is ready to hand over when every line holds:
 
 ## Changelog
 
+- 2026-11-28: Starters are self-contained: the starter deck, one-pager and brochure embed every image (WebP data, inline SVG logos), so they work in sandboxes that block image downloads. New hosted one-pager and brochure starters. Brand assets folder in Drive for Lorikeet employees.
 - 2026-11-27: Pill rule: the white date or document-type pill appears only on the hero or cover, top right. Every eyebrow pill removed from slides, brochure, bifold and report.css; check.py fails any other pill.
 - 2026-11-27: For AI assistants brief at the top, hosted starter deck and pattern renders, slide type scale, Never list, Blue 900 limited to the one-pager and brochure (after an off-brand ChatGPT deck).
 - 2026-11-26: v0.1.0 first build from the press kit, Figma tokens, reports system, Rive docs, tone skill and design rules.
