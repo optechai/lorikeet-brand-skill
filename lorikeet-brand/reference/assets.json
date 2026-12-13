@@ -1337,21 +1337,6 @@
    ]
   },
   {
-   "id": "drive-brand-assets",
-   "kind": "folder",
-   "use": "Lorikeet employees only: Google Drive folder with the original logos, gradients, product stills and starters.",
-   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
-   "files": [
-    {
-     "file": "Brand assets (Google Drive folder)",
-     "url": "https://drive.google.com/drive/folders/1isos7b-GaOAaCPAH_vbS5TFvmTEjQmlB",
-     "format": "folder",
-     "hosted": true,
-     "note": "Lorikeet Google Workspace accounts only"
-    }
-   ]
-  },
-  {
    "id": "slide-ground-spectrum",
    "kind": "slide-ground",
    "use": "Full-bleed slide ground (spectrum image blurred 18px with 16% grain baked in), used by the starter deck's spectrum slides.",

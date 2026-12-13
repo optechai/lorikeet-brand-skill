@@ -88,8 +88,7 @@ Lorikeet uses PP Cirka (display) and ABC Ginto (text). They are licensed and are
 - **Not a Lorikeet employee? Always pass `--fallback-fonts`** to `render.py` and `social/render.py`, even when
   `render.py fonts` says the fonts are installed (a shared or agency machine may have them without a licence for you).
   Fallback numbers use lining figures (a local Times New Roman alias), so figures sit level.
-- Lorikeet employees install the fonts from https://drive.google.com/drive/folders/1M47LZq8kPJuzj9urM0JFdCh_obkF45gx
-  (opens with a lorikeetcx.ai Google account; brand.md section 6), or pass a local folder
+- Lorikeet employees install the fonts from Lorikeet's internal brand folder (brand.md section 6), or pass a local folder
   of the font files at render time with `--fontdir /path/to/fonts` (used only for that render; never copy the files
   into outputs, repos or zips). `--fallback-fonts` previews the outsider view.
 - PDFs: Chrome embeds a subset of each font used, as every PDF does; that is how Lorikeet's published reports ship

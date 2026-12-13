@@ -34,7 +34,7 @@ No code? The self-contained starters (every image embedded, so they work offline
 
 No font files are included, and none may be added. PP Cirka and ABC Ginto are licensed fonts. The templates use them
 when they are installed and fall back to Georgia (for Cirka) and Helvetica or Arial (for Ginto) otherwise. Lorikeet
-employees install the fonts from the shared Drive folder named in `brand.md`. Everyone else uses the fallbacks or buys
+employees install the fonts from Lorikeet's internal brand folder. Everyone else uses the fallbacks or buys
 a licence from the foundries: [PP Cirka](https://pangrampangram.com/products/cirka), [ABC Ginto](https://abcdinamo.com/typefaces/ginto).
 
 ## Source

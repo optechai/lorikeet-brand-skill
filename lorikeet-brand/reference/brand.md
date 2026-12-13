@@ -72,7 +72,7 @@ A typical 5-slide Lorikeet deck: cover, statement or section, product (or stat, 
 
 **A4 one-pagers and brochures.** Start from the self-contained A4 starters, built the same way (every image embedded): one-pager https://www.lorikeetcx.ai/brand/docs/starter-one-pager.txt, brochure (7 pages) https://www.lorikeetcx.ai/brand/docs/starter-brochure.txt. Replace the text, keep the styles and embedded images, print to an A4 PDF from Chrome.
 
-**Lorikeet employees** (assistants with access to the Lorikeet Google Drive): the original files are in the Marketing shared drive, 01 Brand > Brand assets: https://drive.google.com/drive/folders/1isos7b-GaOAaCPAH_vbS5TFvmTEjQmlB (Logos: SVG and 4x PNG; Gradients: spectrum and slide grounds; Product UI: the 11 stills; Templates: the self-contained starters). Fonts are in 01 Brand > Typeface.
+**Lorikeet employees**: the original files (logos as SVG and 4x PNG, gradient grounds, the 11 product UI stills and the self-contained starters) and the fonts are in Lorikeet's internal brand folder. Ask the brand team for the link.
 
 
 **Other material.** One-pagers, brochures, press releases and reports are A4 HTML pages printed to PDF on the same system (dotted ground, white cards, spectrum blocks, the same fonts): see brand.md section 12, Output recipes. Social cards are rendered images on the same system. Tools that can run code can use the full template set in the skill: https://www.lorikeetcx.ai/brand/lorikeet-brand-skill.zip. Tokens: https://www.lorikeetcx.ai/brand/tokens.json. Every asset URL: https://www.lorikeetcx.ai/brand/assets.json.
@@ -481,7 +481,7 @@ The algorithm: each hue is a field centred at (x, y) with reach r; colours mix b
 **Fonts and licensing.** PP Cirka and ABC Ginto are licensed, purchased fonts. Lorikeet employees install them from the shared Drive folder. The font files are never embedded in, attached to or redistributed with anything shared outside Lorikeet (no public repos, zips, web uploads or emailed files). Rendered PDFs carry font subsets, as every PDF does; that is allowed. Everyone else renders with the fallback stacks (the skill's --fallback-fonts flag, even on a machine that happens to have the fonts), or buys a licence from the foundry.
 
 
-- Lorikeet employees: install the fonts from the Google Drive folder https://drive.google.com/drive/folders/1M47LZq8kPJuzj9urM0JFdCh_obkF45gx (`Shared drives/Marketing/01 Brand/Typeface/ (PPCirka Regular.zip, Dinamo Order 2025.zip)`; shared with the all@lorikeetcx.ai group: every Lorikeet employee opens it with their lorikeetcx.ai Google account; outsiders cannot). Unzip both files and install every .otf.
+- Lorikeet employees: install the fonts from Lorikeet's internal brand folder (ask the brand team for the link). Unzip both font archives and install every .otf.
 - Never redistribute or embed the font files publicly.
 - Everyone else: the fallback stacks above (Georgia for Cirka, Helvetica or Arial for Ginto), or a licence from the foundries: [PP Cirka](https://pangrampangram.com/products/cirka), [ABC Ginto](https://abcdinamo.com/typefaces/ginto).
 
