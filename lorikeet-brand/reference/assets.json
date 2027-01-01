@@ -24,7 +24,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-logo-primary@4x.png",
+     "file": "lorikeet-logo-primary-4x.png",
      "url": "https://framerusercontent.com/assets/EZZprdKKIgMrCE35gHbbD4AdY.png",
      "format": "png",
      "px": [
@@ -35,7 +35,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-logo-primary@4x.jpg",
+     "file": "lorikeet-logo-primary-4x.jpg",
      "url": "https://framerusercontent.com/assets/ZKDtOmjdrwizMU09kFvt5Qz8JA.jpg",
      "format": "jpg",
      "px": [
@@ -81,7 +81,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-logo-white@4x.png",
+     "file": "lorikeet-logo-white-4x.png",
      "url": "https://framerusercontent.com/assets/CzJviQBJxBcSRQMc6o3jpsaesg.png",
      "format": "png",
      "px": [
@@ -92,7 +92,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-logo-white@4x.jpg",
+     "file": "lorikeet-logo-white-4x.jpg",
      "url": "https://framerusercontent.com/assets/K1S7C70o9sALHlo3y27ivV6qGA.jpg",
      "format": "jpg",
      "px": [
@@ -130,7 +130,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-icon-color@4x.png",
+     "file": "lorikeet-icon-color-4x.png",
      "url": "https://framerusercontent.com/assets/ynBAX9Lt3Pon8ewq45PGzUbijE.png",
      "format": "png",
      "px": [
@@ -141,7 +141,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-icon-color@4x.jpg",
+     "file": "lorikeet-icon-color-4x.jpg",
      "url": "https://framerusercontent.com/assets/mFwJaacIxm22JXVojBMI3kxH4.jpg",
      "format": "jpg",
      "px": [
@@ -179,7 +179,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-icon-white@4x.png",
+     "file": "lorikeet-icon-white-4x.png",
      "url": "https://framerusercontent.com/assets/VCcjGwcP8f4FbQkRZZLGz6YEb6c.png",
      "format": "png",
      "px": [
@@ -190,7 +190,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-icon-white@4x.jpg",
+     "file": "lorikeet-icon-white-4x.jpg",
      "url": "https://framerusercontent.com/assets/uPuSzS4vXvuEnhvWotTwk0Fpf6I.jpg",
      "format": "jpg",
      "px": [
@@ -228,7 +228,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-app-icon-color@4x.png",
+     "file": "lorikeet-app-icon-color-4x.png",
      "url": "https://framerusercontent.com/assets/mbj1R2cyVHI16A4w6OMdHkkxGH8.png",
      "format": "png",
      "px": [
@@ -239,7 +239,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-app-icon-color@4x.jpg",
+     "file": "lorikeet-app-icon-color-4x.jpg",
      "url": "https://framerusercontent.com/assets/6MFnkQIwZSl1fIh2Um1bIZ8E8.jpg",
      "format": "jpg",
      "px": [
@@ -277,7 +277,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-app-icon-black@4x.png",
+     "file": "lorikeet-app-icon-black-4x.png",
      "url": "https://framerusercontent.com/assets/ySvaSE4hDtalC4Jkbrass9AUrk.png",
      "format": "png",
      "px": [
@@ -288,7 +288,7 @@
      "hosted": true
     },
     {
-     "file": "lorikeet-app-icon-black@4x.jpg",
+     "file": "lorikeet-app-icon-black-4x.jpg",
      "url": "https://framerusercontent.com/assets/WlNyORFmSBDLtZwxZbUUoJOZNU.jpg",
      "format": "jpg",
      "px": [
@@ -1333,21 +1333,6 @@
      "format": "html",
      "hosted": true,
      "note": "served as text/plain; save it as starter-brochure.html"
-    }
-   ]
-  },
-  {
-   "id": "drive-brand-assets",
-   "kind": "folder",
-   "use": "Lorikeet employees only: Google Drive folder with the original logos, gradients, product stills and starters.",
-   "licence": "Lorikeet example layout. Reference for layout and style; the figures belong to the Ghosted report (lorikeetcx.ai/content/ghosted).",
-   "files": [
-    {
-     "file": "Brand assets (Google Drive folder)",
-     "url": "https://drive.google.com/drive/folders/1isos7b-GaOAaCPAH_vbS5TFvmTEjQmlB",
-     "format": "folder",
-     "hosted": true,
-     "note": "Lorikeet Google Workspace accounts only"
     }
    ]
   },
